@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 218,
+  "lastUpdated": "2026-11-29",
+  "totalServers": 219,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Security",
@@ -4337,6 +4337,30 @@
         "hosting"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://ginta.app/mcp with OAuth 2.1 sign-in; free plan, custom domains on paid plans. The linked repository holds the public connector configs (MIT); the server itself is closed source."
+    },
+    {
+      "id": "logbrew",
+      "name": "LogBrew MCP",
+      "category": "Monitoring",
+      "github": "https://github.com/LogBrewCo/mcp",
+      "stars": 5,
+      "description": "Hosted MCP server for LogBrew error tracking. Search production issues and read the stack trace, logs, trace, and release behind each one; resolving or assigning issues needs a separate write scope.",
+      "install": "claude mcp add --transport http logbrew https://logbrew.co/mcp",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://docs.logbrew.co/guides/mcp",
+      "lastUpdated": "2026-11-29",
+      "tags": [
+        "remote",
+        "oauth",
+        "error-tracking",
+        "logs",
+        "observability"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
     }
   ]
 }
