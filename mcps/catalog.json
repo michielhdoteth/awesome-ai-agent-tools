@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-11-30",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Monitoring",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "mozg-ai-relay",
+      "name": "mozg-ai-relay",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/DoctorMozg/mozg-ai-relay",
+      "stars": 1,
+      "description": "Local broker and MCP server that lets Claude Code, Codex, Pi and OpenCode agents message each other by name, with route rules, hop limits and human approval for corporate-to-personal messages",
+      "install": "claude plugin marketplace add DoctorMozg/mozg-ai-relay && claude plugin install mz-relay@mz-relay",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "multi-agent",
+        "claude-code",
+        "codex",
+        "opencode",
+        "local",
+        "stdio"
+      ],
+      "notes": "Linux only, Python 3.12+ standard library. Needs a roster.toml and the mz-relay launcher on PATH (see README Quick start). Codex config is printed by `mz-relay snippet codex`; Pi and OpenCode adapters install with `mz-relay install pi|opencode`. Installs from the repository's default branch (unpinned)."
     }
   ]
 }
