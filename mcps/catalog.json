@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 244,
+  "totalServers": 236,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Browser Automation",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Databases",
-      "count": 11
+      "count": 9
     },
     {
       "name": "Cloud Platforms",
@@ -36,11 +36,11 @@
     },
     {
       "name": "Search",
-      "count": 21
+      "count": 20
     },
     {
       "name": "AI & Machine Learning",
-      "count": 17
+      "count": 15
     },
     {
       "name": "Agent Orchestration",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Design",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Data Engineering",
@@ -552,28 +552,6 @@
       ]
     },
     {
-      "id": "scribase",
-      "name": "Scribase MCP",
-      "category": "Databases",
-      "github": "https://github.com/caelum0x/scribase-agents",
-      "stars": 0,
-      "description": "Remote MCP server for a hosted backend (Postgres, GoTrue-based auth, storage, realtime, edge functions) that a coding agent can both write code against and actually provision, speaking the supabase-js API",
-      "install": "claude mcp add --transport http scribase https://api.scribase.com/mcp",
-      "license": "Unknown",
-      "verified": false,
-      "source": "github",
-      "sourceType": "official",
-      "lastUpdated": "2026-11-03",
-      "tags": [
-        "postgres",
-        "backend",
-        "auth",
-        "storage",
-        "realtime"
-      ],
-      "notes": "Hosted and early access; the underlying backend fork is private, self-hosting is enterprise BYOC by request today, not a public download. Flat $25/project/month, no project cap."
-    },
-    {
       "id": "mongodb",
       "name": "MongoDB MCP",
       "category": "Databases",
@@ -919,24 +897,6 @@
         "image",
         "video",
         "voice"
-      ]
-    },
-    {
-      "id": "ui-tars",
-      "name": "UI-TARS Desktop",
-      "category": "AI & Machine Learning",
-      "github": "https://github.com/bytedance/UI-TARS-desktop",
-      "stars": 30000,
-      "description": "Desktop GUI agent using vision-language model to click, type, and reason about arbitrary GUIs",
-      "install": "Download from GitHub releases",
-      "license": "Apache-2.0",
-      "verified": true,
-      "tags": [
-        "ui-tars",
-        "gui",
-        "vision",
-        "desktop",
-        "bytedance"
       ]
     },
     {
@@ -1398,7 +1358,7 @@
       "id": "zapier-mcp",
       "name": "Zapier MCP",
       "category": "Agent Orchestration",
-      "github": "https://github.com/zapier/zapier-mcp",
+      "github": "https://github.com/zapier/mcp",
       "stars": 2000,
       "description": "Universal integration layer. Connect to 9,000+ apps through Zapier's MCP server for automation.",
       "install": "npx -y zapier-mcp",
@@ -1599,23 +1559,6 @@
       ]
     },
     {
-      "id": "snowflake-mcp",
-      "name": "Snowflake MCP Server",
-      "category": "Databases",
-      "github": "https://github.com/Snowflake-Labs/mcp",
-      "stars": 292,
-      "description": "Official Snowflake MCP server. Query and manage Snowflake data warehouse through MCP protocol.",
-      "install": "npx -y @anthropic/snowflake-mcp",
-      "license": "Apache-2.0",
-      "verified": true,
-      "tags": [
-        "snowflake",
-        "data-warehouse",
-        "sql",
-        "official"
-      ]
-    },
-    {
       "id": "shopify-mcp",
       "name": "Shopify MCP Server",
       "category": "Finance",
@@ -1674,23 +1617,6 @@
         "13f",
         "oauth",
         "remote"
-      ]
-    },
-    {
-      "id": "langfuse-mcp-server",
-      "name": "Langfuse Prompt MCP",
-      "category": "AI & Machine Learning",
-      "github": "https://github.com/langfuse/mcp-server-langfuse",
-      "stars": 166,
-      "description": "Langfuse prompt management through MCP. Version, test, and deploy prompts with observability.",
-      "install": "npx -y langfuse-mcp",
-      "license": "MIT",
-      "verified": true,
-      "tags": [
-        "langfuse",
-        "prompts",
-        "observability",
-        "versioning"
       ]
     },
     {
@@ -2168,24 +2094,6 @@
         "discovery",
         "registry",
         "catalog"
-      ]
-    },
-    {
-      "id": "nexus-mcp",
-      "name": "Nexus-MCP",
-      "category": "Developer Tools",
-      "github": "https://github.com/jaggernaut007/nexus-mcp",
-      "stars": 0,
-      "description": "Unified local MCP server with hybrid search, code graph, and semantic memory. 15 tools, under 350MB RAM, no API keys required. Supports 25+ languages.",
-      "install": "uvx nexus-mcp",
-      "license": "MIT",
-      "verified": false,
-      "tags": [
-        "code-intelligence",
-        "hybrid-search",
-        "semantic-memory",
-        "local-first",
-        "code-graph"
       ]
     },
     {
@@ -2862,29 +2770,6 @@
         "research"
       ],
       "lastUpdated": "2026-11-08"
-    },
-    {
-      "id": "buywhere",
-      "name": "BuyWhere MCP",
-      "category": "Search",
-      "github": "https://github.com/BuyWhere/buywhere-mcp",
-      "website": "https://buywhere.ai",
-      "documentation": "https://docs.buywhere.ai",
-      "stars": 15,
-      "description": "Hosted shopping and product-search MCP for comparing prices across merchants.",
-      "install": "npx -y @buywhere/mcp-server",
-      "license": "MIT",
-      "verified": false,
-      "source": "github",
-      "sourceType": "official",
-      "tags": [
-        "shopping",
-        "search",
-        "ecommerce",
-        "prices"
-      ],
-      "lastUpdated": "2026-10-08",
-      "notes": "Remote MCP: https://api.buywhere.ai/mcp"
     },
     {
       "id": "tanod",
@@ -3787,29 +3672,6 @@
       ]
     },
     {
-      "id": "mailveri-mcp",
-      "name": "MailVeri MCP",
-      "category": "Marketing",
-      "github": "https://github.com/mailveri/mailveri-mcp",
-      "website": "https://mailveri.com/docs/mcp/",
-      "stars": 0,
-      "description": "Verify single emails and bulk lists from AI agents via the MailVeri API: SMTP, catch-all, disposable and role detection.",
-      "install": "uvx --from git+https://github.com/mailveri/mailveri-mcp mailveri-mcp (stdio; env MAILVERI_API_KEY)",
-      "license": "MIT",
-      "verified": false,
-      "source": "github",
-      "sourceType": "official",
-      "lastUpdated": "2026-11-06",
-      "tags": [
-        "email-verification",
-        "email-validation",
-        "smtp",
-        "bulk",
-        "stdio"
-      ],
-      "notes": "Pay-as-you-go API from $9 per 10,000 credits, 1,000 free credits, no subscription."
-    },
-    {
       "id": "wavegrain",
       "name": "Wavegrain",
       "category": "Marketing",
@@ -4027,24 +3889,6 @@
       ]
     },
     {
-      "id": "ichi-mcp",
-      "name": "ICHI MCP Server",
-      "category": "Security",
-      "github": "https://github.com/bernik-bot/ichi-mcp",
-      "stars": 0,
-      "description": "Internet Cyber Health Index MCP server — query the daily internet-wide cyber-health band, critical vulnerability advisories, and feed source health from AI agents",
-      "install": "uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp",
-      "license": "MIT",
-      "verified": false,
-      "tags": [
-        "security",
-        "threat-intelligence",
-        "cyber-health",
-        "monitoring",
-        "alerts"
-      ]
-    },
-    {
       "id": "plushsource-mcp",
       "name": "PlushSource MCP",
       "category": "Research & Data",
@@ -4153,7 +3997,7 @@
       "id": "vaneform",
       "name": "Vaneform MCP",
       "category": "Search",
-      "github": "https://github.com/jiangqizheng/vaneform-mcp",
+      "github": "https://github.com/vaneform/vaneform-mcp",
       "stars": 0,
       "description": "Hosted MCP for free website traffic lookups: estimated monthly visits, trends, and traffic sources for any domain.",
       "install": "Remote MCP: https://vaneform.com/mcp",
