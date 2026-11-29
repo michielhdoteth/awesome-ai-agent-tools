@@ -2,7 +2,7 @@
 
 Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 
-**62** entries across **11** categories.
+**63** entries across **11** categories.
 
 ## Categories
 
@@ -14,11 +14,11 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 - **Windsurf** (4)
 - **JetBrains** (4)
 - **Copilot** (3)
+- **Codex** (2)
 - **Aider** (1)
-- **Codex** (1)
 - **Hermes Agent** (1)
 
-## All 62 plugins
+## All 63 plugins
 
 | Name                              | Category     | Description                                                                                                                                                                                                     | Source                                                                                                                      | Badges                                                                                                                                                                                                                                                     |
 | --------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -84,6 +84,7 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 | Kling AI for Claude Code          | Claude Code  | Generate images and videos through the hosted Kling MCP using OAuth and paid credits.                                                                                                                           | [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin)                                                 | ![Stars](https://img.shields.io/github/stars/klingai-tech/claude-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/klingai-tech/claude-plugin?style=flat)                                                 |
 | Agentik                           | Claude Code  | Claude Code plugin for the hosted Agentik MCP gateway: 3,500+ third-party tools from 165 providers, each call at the provider's price, with the price shown before each call.                                   | [agent-tool-router/agentik](https://github.com/agent-tool-router/agentik)                                                   | ![Stars](https://img.shields.io/github/stars/agent-tool-router/agentik?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/agent-tool-router/agentik?style=flat)                                                   |
 | Akii: SEO & AI Search Optimizer   | Claude Code  | A free Claude Code plugin that audits sites, checks links, plans content and creates JSON-LD.                                                                                                                   | [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![Stars](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=flat) |
+| OmniForge Launch Audit Plugin     | Codex        | Pre-deploy security, SPF/DKIM/DMARC email DNS, llms.txt citation, and 78-TLD RDAP domain auditor plugin with 4 skills and remote MCP connector.                                                                 | [zColdWater/omniforge-codex-plugin](https://github.com/zColdWater/omniforge-codex-plugin)                                   | ![Stars](https://img.shields.io/github/stars/zColdWater/omniforge-codex-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/zColdWater/omniforge-codex-plugin?style=flat)                                   |
 
 ---
 
