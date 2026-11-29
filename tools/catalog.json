@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 98,
+  "totalTools": 102,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 20
+      "count": 23
     },
     {
       "name": "Agent Memory",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 2
+      "count": 3
     }
   ],
   "tools": [
@@ -1068,6 +1068,53 @@
       "website": "https://byagent.dev",
       "source": "github",
       "sourceType": "official"
+    },
+    {
+      "id": "watch-session-handoff",
+      "name": "Watch",
+      "category": "AI Coding CLIs",
+      "description": "Local CLI and desktop app for handing saved coding-agent sessions to another agent.",
+      "url": "https://github.com/can4hou6joeng4/Watch",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/can4hou6joeng4/Watch.git && cd Watch && npm install",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Install clones the repository and runs npm install, so the code is not version-pinned at install time."
+    },
+    {
+      "id": "folkbench-switch",
+      "name": "Folkbench Switch",
+      "category": "AI Coding CLIs",
+      "description": "Desktop app (macOS/Windows, beta) that writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff.",
+      "url": "https://github.com/Folkbench/folkbench",
+      "stars": 3349,
+      "crossPlatform": true,
+      "install": "Download from GitHub Releases (macOS / Windows installers)",
+      "notes": "Writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff. The repository declares no detectable license, so review the source before use."
+    },
+    {
+      "id": "checkwash",
+      "name": "checkwash",
+      "category": "Agent Security",
+      "description": "Local, no-LLM CLI that flags loosened asserts, skipped tests, and weakened CI checks in a Git diff. Optional Claude Code hooks; never executes your code.",
+      "url": "https://github.com/taipei49314/checkwash",
+      "stars": 2,
+      "crossPlatform": true,
+      "install": "pipx install checkwash==0.13.2",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
+      "id": "lake-meter",
+      "name": "Lake Meter",
+      "category": "AI Coding CLIs",
+      "description": "Cost range and model pick for each step of a Claude Code plan, plus a run cap that stops and asks. Local, no telemetry.",
+      "url": "https://github.com/getlake/lake-meter",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "npx lake-meter@latest init",
+      "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
     }
   ]
 }

@@ -2,11 +2,11 @@
 
 Essential CLI tools and utilities that enhance AI coding agent capabilities
 
-**98** entries across **15** categories.
+**102** entries across **15** categories.
 
 ## Categories
 
-- **AI Coding CLIs** (20)
+- **AI Coding CLIs** (23)
 - **Code Analysis** (13)
 - **Formatting & Linting** (8)
 - **Cloud & DevOps** (7)
@@ -20,9 +20,9 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 - **Monitoring** (4)
 - **Terminal Enhancement** (4)
 - **AI APIs** (3)
-- **Agent Security** (2)
+- **Agent Security** (3)
 
-## All 98 tools
+## All 102 tools
 
 | Name                       | Category              | Description                                                                                                                                                                                                                          | Source                                                                                           | Badges                                                                                                                                                                                                                 |
 | -------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -124,6 +124,10 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 | AGENTS.md Check            | Formatting & Linting  | Offline checks for mechanical issues in AGENTS.md files.                                                                                                                                                                             | [yangdoh/agents-md-check](https://github.com/yangdoh/agents-md-check)                            | ![Stars](https://img.shields.io/github/stars/yangdoh/agents-md-check?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/yangdoh/agents-md-check?style=flat)                   |
 | Sno Station                | AI Coding CLIs        | Runs Claude Code, Codex and Cursor as one team: sno reach pair puts a builder and a challenger on a task, and work moves to another agent at a usage limit.                                                                          | [sno-ai/sno-station](https://github.com/sno-ai/sno-station)                                      | ![Stars](https://img.shields.io/github/stars/sno-ai/sno-station?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/sno-ai/sno-station?style=flat)                             |
 | byagent                    | AI Coding CLIs        | Turns Markdown or HTML an agent makes into a shareable link, with versions and line comments.                                                                                                                                        | [anup-a/byagent](https://github.com/anup-a/byagent)                                              | ![Stars](https://img.shields.io/github/stars/anup-a/byagent?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/anup-a/byagent?style=flat)                                     |
+| Watch                      | AI Coding CLIs        | Local CLI and desktop app for handing saved coding-agent sessions to another agent.                                                                                                                                                  | [can4hou6joeng4/Watch](https://github.com/can4hou6joeng4/Watch)                                  | ![Stars](https://img.shields.io/github/stars/can4hou6joeng4/Watch?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/can4hou6joeng4/Watch?style=flat)                         |
+| Folkbench Switch           | AI Coding CLIs        | Desktop app (macOS/Windows, beta) that writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff.                                                                                      | [Folkbench/folkbench](https://github.com/Folkbench/folkbench)                                    | ![Stars](https://img.shields.io/github/stars/Folkbench/folkbench?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Folkbench/folkbench?style=flat)                           |
+| checkwash                  | Agent Security        | Local, no-LLM CLI that flags loosened asserts, skipped tests, and weakened CI checks in a Git diff. Optional Claude Code hooks; never executes your code.                                                                            | [taipei49314/checkwash](https://github.com/taipei49314/checkwash)                                | ![Stars](https://img.shields.io/github/stars/taipei49314/checkwash?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/taipei49314/checkwash?style=flat)                       |
+| Lake Meter                 | AI Coding CLIs        | Cost range and model pick for each step of a Claude Code plan, plus a run cap that stops and asks. Local, no telemetry.                                                                                                              | [getlake/lake-meter](https://github.com/getlake/lake-meter)                                      | ![Stars](https://img.shields.io/github/stars/getlake/lake-meter?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/getlake/lake-meter?style=flat)                             |
 
 ---
 
