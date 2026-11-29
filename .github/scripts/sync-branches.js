@@ -145,7 +145,7 @@ async function main() {
       const newSha = after.head && after.head.sha;
       if (newSha) await ensureGateRun(pr.number, newSha);
     } catch (e) {
-      if (e.status === 422 || e.status === 409) {
+      if (e.status === 403 || e.status === 422 || e.status === 409) {
         console.log(`PR #${pr.number}: cannot update automatically (${e.message.slice(0, 160)}); needs the author to rebase`);
         skipped += 1;
         await markNeedsAuthor(pr.number);
