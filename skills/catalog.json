@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 108,
+  "totalSkills": 113,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 18
+      "count": 21
     },
     {
       "name": "Content",
@@ -36,11 +36,11 @@
     },
     {
       "name": "Data",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Security",
-      "count": 2
+      "count": 3
     }
   ],
   "sources": [
@@ -2061,6 +2061,91 @@
         "email-verification",
         "mcp",
         "verification-results"
+      ]
+    },
+    {
+      "id": "taskhold",
+      "name": "Taskhold",
+      "source": "gettaskhold/taskhold-plugin",
+      "category": "Productivity",
+      "description": "Plans tasks in steps, reports live progress and asks questions on a shared task list.",
+      "install": "npx skills add gettaskhold/taskhold-plugin --skill taskhold",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "tasks",
+        "progress",
+        "mcp",
+        "planning"
+      ]
+    },
+    {
+      "id": "perq",
+      "name": "Perq",
+      "source": "f-o-x11/perq-skill",
+      "category": "Productivity",
+      "description": "Looks up verified free AI credits, startup programs and perks (with source links and last-verified dates) from the perq.sh directory; also ships the perq.sh MCP server. Free, no account.",
+      "install": "npx skills add f-o-x11/perq-skill",
+      "license": "MIT",
+      "tags": [
+        "credits",
+        "startup-perks",
+        "free-tier",
+        "mcp"
+      ]
+    },
+    {
+      "id": "questionpunk-research-skills",
+      "name": "QuestionPunk Research Skills",
+      "source": "questionpunk/research-skills",
+      "category": "Data",
+      "description": "22 skills for questionnaire design, sample sizing, pricing research and survey crosstabs.",
+      "install": "npx skills add questionpunk/research-skills",
+      "license": "MIT",
+      "githubUrl": "https://github.com/questionpunk/research-skills",
+      "sourceType": "official",
+      "tags": [
+        "surveys",
+        "market-research",
+        "pricing-research",
+        "statistics",
+        "user-research"
+      ]
+    },
+    {
+      "id": "apify-find-hiring-manager",
+      "name": "Find Hiring Manager",
+      "source": "johnisanerd/claude-skill-find-hiring-manager",
+      "category": "Productivity",
+      "installs": 0,
+      "description": "Finds the likely hiring manager, recruiter and referral contacts for a job posting from public LinkedIn data, with evidence and outreach drafts; needs an Apify account (paid per result).",
+      "install": "npx skills add johnisanerd/claude-skill-find-hiring-manager --skill apify-find-hiring-manager",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "job-search",
+        "recruiting",
+        "linkedin",
+        "outreach",
+        "apify"
+      ]
+    },
+    {
+      "id": "omniforge-skills",
+      "name": "OmniForge Pre-Deploy Security & DNS Audit Skills",
+      "source": "zColdWater/omniforge-skills",
+      "category": "Security",
+      "description": "40 pre-deploy audit skills for client JS secret scanning, Supabase RLS, CSP/HSTS headers, SPF/DKIM/DMARC deliverability, llms.txt readiness, and 78-TLD RDAP checks.",
+      "install": "npx skills add zColdWater/omniforge-skills",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "supabase",
+        "dns",
+        "dmarc",
+        "llms-txt"
       ]
     }
   ]

@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**731** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**770** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -25,31 +25,27 @@ Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI to
 - [Tools](#tools)
 - [Claude Code Mods](#claude-code-mods)
 
-## Sponsor
-
-This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
-
 ## Skills
 
-107 skills across 9 categories: Development (33) · Productivity (18) · Design (13) · Content (11) · DevOps (9) · Marketing (8) · Data (7) · Testing (6) · Security (2)
+113 skills across 9 categories: Development (33) · Productivity (21) · Design (13) · Content (11) · DevOps (9) · Marketing (9) · Data (8) · Testing (6) · Security (3)
 
-**[Browse all 107 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
+**[Browse all 113 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
 
 Top 5 shown:
 
-| Name                        | Description                                                                                                   | Source                     |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| Executing Plans             | Executes implementation plans with verification at each step.                                                 | `obra/superpowers`         |
-| Frontend Design             | Creates distinctive, production-grade frontend interfaces with high design quality.                           | `anthropics/skills`        |
-| Grill Me                    | Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.      | `mattpocock/skills`        |
-| Vercel React Best Practices | React and Next.js performance optimization guidelines from Vercel Engineering. 40+ rules across 8 categories. | `vercel-labs/agent-skills` |
-| Find Skills                 | Discover and install new skills for your agent.                                                               | `vercel-labs/skills`       |
+| Name                         | Description                                                                                                   | Source                       |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| FairValid Email Verification | Verifies emails and reads job results via FairValid MCP; account and credits required.                        | `moonlitnayeem/fairvalid-ai` |
+| Executing Plans              | Executes implementation plans with verification at each step.                                                 | `obra/superpowers`           |
+| Frontend Design              | Creates distinctive, production-grade frontend interfaces with high design quality.                           | `anthropics/skills`          |
+| Grill Me                     | Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.      | `mattpocock/skills`          |
+| Vercel React Best Practices  | React and Next.js performance optimization guidelines from Vercel Engineering. 40+ rules across 8 categories. | `vercel-labs/agent-skills`   |
 
 ## MCPs
 
-218 mcps across 20 categories: Research & Data (26) · Developer Tools (25) · Search (20) · Agent Orchestration (17) · Marketing (16) · AI & Machine Learning (16) · Communication (15) · Databases (11) · Security (11) · Finance (9) · Design (9) · Browser Automation (8) · DevOps (8) · Monitoring (7) · Official Reference (6) · Cloud Platforms (5) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
+244 mcps across 20 categories: Research & Data (33) · Developer Tools (28) · Search (21) · Communication (17) · Marketing (17) · AI & Machine Learning (17) · Agent Orchestration (17) · Design (14) · Security (13) · Databases (11) · Finance (10) · Browser Automation (9) · DevOps (8) · Monitoring (8) · Official Reference (6) · Cloud Platforms (6) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
 
-**[Browse all 218 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
+**[Browse all 244 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 
 Top 5 shown:
 
@@ -95,9 +91,9 @@ Top 5 shown:
 
 ## Hooks
 
-26 hooks across 7 categories: Security (6) · Session Management (5) · Automation (4) · Quality (3) · Safety (3) · Utility (3) · Notifications (2)
+27 hooks across 7 categories: Security (6) · Session Management (6) · Automation (4) · Quality (3) · Safety (3) · Utility (3) · Notifications (2)
 
-**[Browse all 26 hooks in hooks/](hooks/)** · [catalog.json](hooks/catalog.json)
+**[Browse all 27 hooks in hooks/](hooks/)** · [catalog.json](hooks/catalog.json)
 
 Top 5 shown:
 
@@ -111,9 +107,9 @@ Top 5 shown:
 
 ## Plugins
 
-62 plugins across 11 categories: Claude Code (18) · Cross-Tool (10) · OpenCode (9) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Aider (1) · Codex (1) · Hermes Agent (1)
+63 plugins across 11 categories: Claude Code (18) · Cross-Tool (10) · OpenCode (9) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Codex (2) · Aider (1) · Hermes Agent (1)
 
-**[Browse all 62 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
+**[Browse all 63 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
 
 Top 5 shown:
 
@@ -143,9 +139,9 @@ Top 5 shown:
 
 ## Tools
 
-98 tools across 15 categories: AI Coding CLIs (20) · Code Analysis (13) · Formatting & Linting (8) · Cloud & DevOps (7) · Agent Training & Eval (7) · Git Utilities (6) · Package Managers (6) · Docker & Containers (5) · API Testing (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · Terminal Enhancement (4) · AI APIs (3) · Agent Security (2)
+102 tools across 15 categories: AI Coding CLIs (23) · Code Analysis (13) · Formatting & Linting (8) · Cloud & DevOps (7) · Agent Training & Eval (7) · Git Utilities (6) · Package Managers (6) · Docker & Containers (5) · API Testing (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · Terminal Enhancement (4) · AI APIs (3) · Agent Security (3)
 
-**[Browse all 98 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
+**[Browse all 102 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
 
 Top 5 shown:
 
@@ -159,15 +155,19 @@ Top 5 shown:
 
 ## Claude Code Mods
 
-0 mods; no entries have been added yet.
+1 mods across 1 categories: Security (1)
 
-**[Browse all 0 mods in mods/](mods/)** · [catalog.json](mods/catalog.json)
+**[Browse all 1 mods in mods/](mods/)** · [catalog.json](mods/catalog.json)
 
 Top 5 shown:
 
-| Name | Description | Source |
-| ---- | ----------- | ------ |
+| Name                                 | Description                                                                                                                                                                  | Source                             |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| VibeShield Secret-Leak Guardrail Mod | Zero-network Claude Code function-hooks mod that blocks writing secrets into NEXT_PUBLIC_/VITE_ client variables, hardcoded live keys in frontend bundles, and git add .env. | `zColdWater/vibeshield-claude-mod` |
 
+## Sponsor
+
+This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
 
 ## Contributing
 
