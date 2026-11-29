@@ -59,8 +59,16 @@ async function sleepMs(ms) { return new Promise((r) => setTimeout(r, ms)); }
 async function ensureGateRun(prNumber, headSha) {
   for (let i = 0; i < 3; i += 1) {
     const { data } = await request(`/repos/${BASE}/commits/${headSha}/check-runs?per_page=100`);
-    const hit = (data.check_runs || []).some((c) => c.name === 'catalog-validation');
-    if (hit) return true;
+    const runs = (data.check_runs || []).filter((c) => c.name === 'catalog-validation');
+    // Only a successful run satisfies the required check. A cancelled run
+    // (concurrency) or a missing run leaves the PR blocked forever.
+    if (runs.some((c) => c.status === 'completed' && c.conclusion === 'success')) return true;
+    // A completed failure is a real verdict on this commit; reopening would
+    // only repeat it. Leave the PR blocked so the report stands.
+    if (runs.some((c) => c.status === 'completed' && c.conclusion === 'failure')) {
+      console.log(`PR #${prNumber}: catalog-validation failed on ${headSha.slice(0, 7)}; not reopening`);
+      return false;
+    }
     await sleepMs(10000);
   }
   await request(`/repos/${BASE}/pulls/${prNumber}`, { method: 'PATCH', body: { state: 'closed' }, allowStatus: [422] });
