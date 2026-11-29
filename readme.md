@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**770** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**762** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -43,9 +43,9 @@ Top 5 shown:
 
 ## MCPs
 
-244 mcps across 20 categories: Research & Data (33) · Developer Tools (28) · Search (21) · Communication (17) · Marketing (17) · AI & Machine Learning (17) · Agent Orchestration (17) · Design (14) · Security (13) · Databases (11) · Finance (10) · Browser Automation (9) · DevOps (8) · Monitoring (8) · Official Reference (6) · Cloud Platforms (6) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
+236 mcps across 20 categories: Research & Data (33) · Developer Tools (27) · Search (20) · Communication (17) · Agent Orchestration (17) · Marketing (16) · AI & Machine Learning (15) · Design (14) · Security (12) · Finance (10) · Browser Automation (9) · Databases (9) · DevOps (8) · Monitoring (8) · Official Reference (6) · Cloud Platforms (6) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
 
-**[Browse all 244 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
+**[Browse all 236 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 
 Top 5 shown:
 

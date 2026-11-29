@@ -803,7 +803,7 @@
       "name": "SkyRL",
       "category": "Agent Training & Eval",
       "description": "Full-stack RL library for LLMs (skyrl-train, skyrl-agent, skyrl-gym) with SWE-Bench multi-turn tool-use and Harbor terminal-use training.",
-      "url": "https://github.com/NovaSky-AI/SkyRL",
+      "url": "https://github.com/skyrl-project/SkyRL",
       "stars": 2179,
       "crossPlatform": true,
       "install": "See https://docs.skyrl.ai/docs"
