@@ -23,6 +23,20 @@ const TITLE = `Automation failure: ${WORKFLOW}`;
 const LABEL = { name: 'automation', color: 'b60205', description: 'Automated workflow health alert' };
 
 const FAILURE = ['failure', 'timed_out', 'startup_failure'];
+const WORKFLOW_ID = process.env.WORKFLOW_ID || '';
+// One flaky run is not worth a public issue; two in a row is.
+const ALERT_AFTER = 2;
+
+async function failureStreak() {
+  if (!WORKFLOW_ID) return ALERT_AFTER;
+  const { data } = await request(`/repos/${BASE}/actions/workflows/${WORKFLOW_ID}/runs?status=completed&per_page=10`);
+  let streak = 0;
+  for (const run of data.workflow_runs || []) {
+    if (!FAILURE.includes(run.conclusion)) break;
+    streak += 1;
+  }
+  return streak;
+}
 
 async function ensureLabel() {
   const { status } = await request(`/repos/${BASE}/labels/${encodeURIComponent(LABEL.name)}`, { allowStatus: [404] });
@@ -45,6 +59,11 @@ async function main() {
   const existing = await findIssue();
 
   if (FAILURE.includes(CONCLUSION)) {
+    const streak = await failureStreak();
+    if (streak < ALERT_AFTER) {
+      console.log(`${WORKFLOW}: failure streak ${streak}; waiting for ${ALERT_AFTER} consecutive failures before opening an issue`);
+      return;
+    }
     const body = [
       MARKER,
       `**${WORKFLOW}** failed.`,
@@ -69,10 +88,6 @@ async function main() {
   }
 
   if (existing && CONCLUSION === 'success') {
-    await request(`/repos/${BASE}/issues/${existing.number}/comments`, {
-      method: 'POST',
-      body: { body: `Recovered: **${WORKFLOW}** succeeded at ${RUN_AT} (${RUN_URL}). Closing.` },
-    });
     await request(`/repos/${BASE}/issues/${existing.number}`, { method: 'PATCH', body: { state: 'closed' } });
     console.log(`Closed automation failure issue #${existing.number} for ${WORKFLOW}`);
     return;

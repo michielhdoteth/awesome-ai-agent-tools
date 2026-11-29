@@ -10,7 +10,9 @@ name: PR Maintenance
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    # Every six hours. The daily triage run covers the same two scripts, so an
+    # hourly cadence only added API churn.
+    - cron: '0 */6 * * *'
   workflow_dispatch:
   push:
     branches: [main]

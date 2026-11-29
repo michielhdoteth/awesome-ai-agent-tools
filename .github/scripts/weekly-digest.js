@@ -77,9 +77,21 @@ async function fetchBrokenLinks() {
 }
 
 async function fetchMergedCount() {
-  const since = new Date(Date.now() - WINDOW_MS).toISOString().slice(0, 10);
-  const { data } = await request(`/search/issues?q=${encodeURIComponent(`repo:${BASE} is:pr is:merged merged:>=${since}`)}&per_page=1`);
-  return data.total_count || 0;
+  // The search API indexes merges with a delay and previously reported zero
+  // while merges were landing. Walk the closed list instead, newest first, and
+  // stop once a page falls entirely outside the window.
+  const since = Date.now() - WINDOW_MS;
+  let count = 0;
+  for (let page = 1; page <= 5; page += 1) {
+    const { data } = await request(`/repos/${BASE}/pulls?state=closed&sort=updated&direction=desc&per_page=100&page=${page}`);
+    if (!Array.isArray(data) || !data.length) break;
+    for (const pr of data) {
+      if (pr.merged_at && new Date(pr.merged_at).getTime() >= since) count += 1;
+    }
+    const oldest = data[data.length - 1];
+    if (oldest && new Date(oldest.updated_at).getTime() < since) break;
+  }
+  return count;
 }
 
 async function ensureLabel() {

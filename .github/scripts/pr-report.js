@@ -24,8 +24,7 @@ const LABELS = {
   failed: { name: 'validation:failed', color: 'd73a4a', description: 'Deterministic catalog validation failed' },
   human: { name: 'needs-maintainer', color: 'fbca04', description: 'Changes outside catalog-only auto-merge scope' },
   conflict: { name: 'merge-conflict', color: 'b60205', description: 'Conflicts with the base branch' },
-  executable: { name: 'risk:executable', color: 'd93f0b', description: 'Listing installs or references executable code; inspect before use' },
-  riskSkill: { name: 'risk:skill', color: 'e4e669', description: 'Agent skill contains instructions that may influence tool use' },
+  executable: { name: 'risk:executable', color: 'd93f0b', description: 'Listing runs code in the agent session; inspect before use' },
 };
 
 function readReport() {
@@ -113,9 +112,13 @@ function buildBody(report) {
   return lines.join('\n');
 }
 
-async function upsertComment(number, body) {
+async function findComment(number) {
   const comments = await paginate(`/repos/${BASE}/issues/${number}/comments`, { maxPages: 5, perPage: 100 });
-  const existing = comments.find((c) => c && typeof c.body === 'string' && c.body.includes(MARKER));
+  return comments.find((c) => c && typeof c.body === 'string' && c.body.includes(MARKER)) || null;
+}
+
+async function upsertComment(number, body) {
+  const existing = await findComment(number);
   if (existing) {
     const { data } = await request(`/repos/${BASE}/issues/comments/${existing.id}`, { method: 'PATCH', body: { body } });
     console.log(`Updated existing validation comment ${existing.id}`);
@@ -152,8 +155,16 @@ async function main() {
   const report = readReport();
   const number = String(PR);
 
-  const comment = await upsertComment(number, buildBody(report));
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `comment_id=${comment.id}\n`);
+  // A clean pass needs no public comment: the green required check and the
+  // validation:passed label already say it. Still update an existing report so
+  // a stale failure never lingers on a PR that has since been fixed.
+  const clean = report.valid && !report.humanReview && (report.warnings || []).length === 0;
+  if (!clean || await findComment(number)) {
+    const comment = await upsertComment(number, buildBody(report));
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `comment_id=${comment.id}\n`);
+  } else {
+    console.log(`PR #${number}: validation passed cleanly; no comment created`);
+  }
 
   const hasConflict = (report.errors || []).some((e) => /merge conflict/i.test(e));
 
@@ -166,10 +177,11 @@ async function main() {
   if (report.humanReview) {
     await setLabel(number, LABELS.human, []);
   }
-  const executableRisk = (report.added || []).some((entry) => /mods\/catalog\.json|hooks\/catalog\.json|plugins\/catalog\.json|tools\/catalog\.json|skills\/catalog\.json/.test(entry.file));
+  // Only catalogs whose install path runs inside the agent session get the
+  // executable label. Skills and tools are instructions or user-run installs,
+  // so labelling every one of them carried no signal.
+  const executableRisk = (report.added || []).some((entry) => /mods\/catalog\.json|hooks\/catalog\.json|plugins\/catalog\.json/.test(entry.file));
   if (executableRisk) await setLabel(number, LABELS.executable, []);
-  const skillRisk = (report.added || []).some((entry) => entry.file === 'skills/catalog.json');
-  if (skillRisk) await setLabel(number, LABELS.riskSkill, []);
   if (hasConflict) {
     await setLabel(number, LABELS.conflict, []);
   }
