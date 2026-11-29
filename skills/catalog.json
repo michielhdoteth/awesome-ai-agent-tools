@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "lastUpdated": "2026-11-29",
+  "totalSkills": 114,
   "categories": [
     {
       "name": "Development",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Productivity",
@@ -2146,6 +2146,24 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "100x-engineer",
+      "name": "100x Engineer",
+      "source": "DeadInternetStudios/100x-engineer-skill",
+      "category": "Development",
+      "installs": 0,
+      "description": "Plan-first engineering skills that check the work with tests and bounded formal checks before calling it done.",
+      "install": "npx skills add DeadInternetStudios/100x-engineer-skill",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "planning",
+        "verification",
+        "testing",
+        "workflow"
       ]
     }
   ]
