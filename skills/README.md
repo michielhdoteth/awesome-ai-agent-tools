@@ -2,7 +2,7 @@
 
 Reusable AI agent skills following the SKILL.md standard
 
-**107** entries across **9** categories.
+**108** entries across **9** categories.
 
 ## Categories
 
@@ -11,12 +11,12 @@ Reusable AI agent skills following the SKILL.md standard
 - **Design** (13)
 - **Content** (11)
 - **DevOps** (9)
-- **Marketing** (8)
+- **Marketing** (9)
 - **Data** (7)
 - **Testing** (6)
 - **Security** (2)
 
-## All 107 skills
+## All 108 skills
 
 | Name                                            | Category     | Description                                                                                                                                                                                               | Source                                                                                                | Badges                                                                                                                                                                                                                               |
 | ----------------------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -127,6 +127,7 @@ Reusable AI agent skills following the SKILL.md standard
 | Resume Claim Guard                              | Productivity | Agent skill that tailors a resume to a job description from confirmed facts only and blocks invented metrics or inflated verbs.                                                                           | [korey2028-prog/resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard)             | ![Stars](https://img.shields.io/github/stars/korey2028-prog/resume-claim-guard?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/korey2028-prog/resume-claim-guard?style=flat)             |
 | whatishipped                                    | Design       | A Claude Code skill that recreates a mobile app's UI as it ships: every screen, state, component and journey of an iOS or Android app, drawn from its code and checked against the app's own screenshots. | [selan-ai/whatishipped](https://github.com/selan-ai/whatishipped)                                     | ![Stars](https://img.shields.io/github/stars/selan-ai/whatishipped?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/selan-ai/whatishipped?style=flat)                                     |
 | HoneyVid                                        | Content      | Five skills for making AI videos and images through HoneyVid: trending templates from a photo, Kling/Veo/Seedance generation, batches; HoneyVid account and paid credits required.                        | [HoneyVid/skills](https://github.com/HoneyVid/skills)                                                 | ![Stars](https://img.shields.io/github/stars/HoneyVid/skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/HoneyVid/skills?style=flat)                                                 |
+| FairValid Email Verification                    | Marketing    | Verifies emails and reads job results via FairValid MCP; account and credits required.                                                                                                                    | [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai)                           | ![Stars](https://img.shields.io/github/stars/moonlitnayeem/fairvalid-ai?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/moonlitnayeem/fairvalid-ai?style=flat)                           |
 
 ---
 

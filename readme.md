@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**731** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**732** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -25,25 +25,21 @@ Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI to
 - [Tools](#tools)
 - [Claude Code Mods](#claude-code-mods)
 
-## Sponsor
-
-This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
-
 ## Skills
 
-107 skills across 9 categories: Development (33) · Productivity (18) · Design (13) · Content (11) · DevOps (9) · Marketing (8) · Data (7) · Testing (6) · Security (2)
+108 skills across 9 categories: Development (33) · Productivity (18) · Design (13) · Content (11) · DevOps (9) · Marketing (9) · Data (7) · Testing (6) · Security (2)
 
-**[Browse all 107 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
+**[Browse all 108 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
 
 Top 5 shown:
 
-| Name                        | Description                                                                                                   | Source                     |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| Executing Plans             | Executes implementation plans with verification at each step.                                                 | `obra/superpowers`         |
-| Frontend Design             | Creates distinctive, production-grade frontend interfaces with high design quality.                           | `anthropics/skills`        |
-| Grill Me                    | Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.      | `mattpocock/skills`        |
-| Vercel React Best Practices | React and Next.js performance optimization guidelines from Vercel Engineering. 40+ rules across 8 categories. | `vercel-labs/agent-skills` |
-| Find Skills                 | Discover and install new skills for your agent.                                                               | `vercel-labs/skills`       |
+| Name                         | Description                                                                                                   | Source                       |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| FairValid Email Verification | Verifies emails and reads job results via FairValid MCP; account and credits required.                        | `moonlitnayeem/fairvalid-ai` |
+| Executing Plans              | Executes implementation plans with verification at each step.                                                 | `obra/superpowers`           |
+| Frontend Design              | Creates distinctive, production-grade frontend interfaces with high design quality.                           | `anthropics/skills`          |
+| Grill Me                     | Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.      | `mattpocock/skills`          |
+| Vercel React Best Practices  | React and Next.js performance optimization guidelines from Vercel Engineering. 40+ rules across 8 categories. | `vercel-labs/agent-skills`   |
 
 ## MCPs
 
@@ -168,6 +164,9 @@ Top 5 shown:
 | Name | Description | Source |
 | ---- | ----------- | ------ |
 
+## Sponsor
+
+This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
 
 ## Contributing
 
