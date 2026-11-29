@@ -68,6 +68,20 @@ See [contributing.md](contributing.md) for full details. It is also the agent co
 - `loops/catalog.json` - Machine-readable loops catalog
 - `mods/catalog.json` - Machine-readable Claude Code mods catalog
 
+## Maintainer weekly pass
+
+Land catalog submissions in one batch, not one by one. Every entry edits the same `count` line, so serial merges re-conflict the rest and the strict up-to-date rule re-blocks them.
+
+1. `gh pr list --state open`; keep PRs whose validation passed and whose entry you have reviewed.
+2. Read each entry from the PR head: `gh api -H "Accept: application/vnd.github.raw" "repos/<owner>/<repo>/contents/<catalog>?ref=<sha>"`. Add only ids missing from the current catalog; never replace the file.
+3. Read executable entries before accepting. Hooks and mods run inside the agent session, so read their scripts. For installs, record unpinned `@latest`, git installs, credential handling and telemetry in `notes`.
+4. Recompute and regenerate: `node .github/scripts/sync-catalog-metadata.js`, then `node .github/scripts/generate-readme.js`, then `node .github/scripts/validate-catalogs.js`. The last must print `All catalogs valid.`
+5. Open one PR touching only `*/catalog.json`, `readme.md` and `*/README.md`, with a per-PR credit list and a security section. Merge it after the required check passes.
+6. Close each source PR with the credit comment used in #258 and #316.
+7. Close the generated-docs PR and let catalog maintenance open a fresh one from the new `main`.
+
+To force the required check for a PR whose branch the bot updated, run `gh workflow run pr-validation.yml -f pr=<number>`. Do not close and reopen the PR.
+
 Merge policy: catalog-only PRs auto-merge after the trusted catalog validation check passes and GitHub reports the branch is mergeable. Keep the required catalog validation check enabled in GitHub branch protection; do not require human approvals for catalog contributions. Changes to workflows, scripts, or unrelated files require maintainer handling.
 
 Claude Code mods are executable plugins and run with the user's Claude Code access. Require clear source attribution and available install, compatibility, and license details; do not describe listing as a security audit.

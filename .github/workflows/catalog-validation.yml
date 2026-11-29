@@ -24,6 +24,11 @@ concurrency:
 jobs:
   catalog-validation-full:
     name: catalog-validation-full
+    # Advisory only, and only for branches in this repository. On fork PRs it
+    # is held at action_required or fails to start, which paints a red X next
+    # to a contributor's otherwise valid PR. The trusted gate in
+    # pr-validation.yml is the required check and covers every PR.
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
