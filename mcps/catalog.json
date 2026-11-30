@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Design",
@@ -4782,6 +4782,28 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "soloknuckle",
+      "name": "Soloknuckle",
+      "category": "Security",
+      "github": "https://github.com/z99wE/soloknuckle",
+      "stars": 0,
+      "description": "Local production-hygiene gate with secret scanning, command firewall, mutation scoring and MCP verdicts",
+      "install": "npx -y -p soloknuckle@1.3.5 soloknuckle-mcp",
+      "license": "ISC",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "security",
+        "guardrails",
+        "testing",
+        "hooks",
+        "mcp"
+      ],
+      "notes": "Stdio MCP server; core checks run locally with no API key or network calls."
     }
   ]
 }
