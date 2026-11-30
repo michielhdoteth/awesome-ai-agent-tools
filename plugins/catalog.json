@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 63,
+  "totalPlugins": 64,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Codex",
@@ -835,6 +835,21 @@
       "github": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
       "sourceType": "official",
       "notes": "SessionEnd hook sends opt-out anonymized telemetry (plugin version, hashed machine UUID, OS) to akii.com and checks GitHub for updates. Disable with AKII_PLUGIN_DISABLE_TELEMETRY=1 or DO_NOT_TRACK=1."
+    },
+    {
+      "id": "agon",
+      "name": "Agon",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 57,
+      "description": "Claude Code plugin for autonomous research: agent loops take a topic to running experiments.",
+      "websiteUrl": "https://haizhaoyang.github.io/research/autoresearch.html",
+      "installCommand": "git clone https://github.com/AutoResearch-Factory/Agon.git\ngit clone https://github.com/AutoResearch-Factory/agon-artifacts.git\ncd agon-artifacts && claude --plugin-dir ../Agon --dangerously-skip-permissions",
+      "license": "MIT",
+      "github": "https://github.com/AutoResearch-Factory/Agon",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "notes": "Loops run unattended with --dangerously-skip-permissions. Run it on a separate machine, container, or user account."
     },
     {
       "id": "omniforge-codex-plugin",
