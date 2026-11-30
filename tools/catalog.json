@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-11-30",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Agent Memory",
@@ -1115,6 +1115,20 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "gdn",
+      "name": "GDN",
+      "category": "AI Coding CLIs",
+      "description": "Python CLI for scoped AI-assisted code changes, tests, separate review and evidence auditing.",
+      "url": "https://github.com/timothyanderson096-ocdealcheck/gdn-standalone",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "Download the v0.4.5rc11 wheel, verify SHA-256, and install with python -m pip install gdn_standalone-0.4.5rc11-py3-none-any.whl",
+      "source": "github",
+      "sourceType": "official",
+      "license": "Apache-2.0",
+      "notes": "Developer preview; not for production or a security sandbox. Review SECURITY.md; use a disposable non-root Linux VM for real jobs."
     }
   ]
 }
