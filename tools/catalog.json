@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 3
+      "count": 4
     }
   ],
   "tools": [
@@ -1115,6 +1115,19 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "category": "Agent Security",
+      "description": "Holds a coding agent's plan until a teammate approves that exact version; a hook blocks edits and a GitHub check can block the merge.",
+      "url": "https://github.com/getlake/lake",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "npx lake-gate init",
+      "website": "https://getlake.dev",
+      "source": "github",
+      "sourceType": "official"
     }
   ]
 }
