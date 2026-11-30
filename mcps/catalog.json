@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Marketing",
@@ -4782,6 +4782,30 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "mcp-ip2location-io",
+      "name": "IP2Location.io MCP Server",
+      "category": "Research & Data",
+      "github": "https://github.com/ip2location/mcp-ip2location-io",
+      "stars": 18,
+      "description": "IP geolocation MCP server to serve IP geolocation, proxy and ASN data.",
+      "install": "uvx mcp-ip2location-io",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "ip-geolocation",
+        "ip-security",
+        "ip2location",
+        "asn",
+        "network-data",
+        "geolocation",
+        "proxy"
+      ],
+      "notes": "There is also a hosted endpoint at https://mcp.ip2location.io/."
     }
   ]
 }
