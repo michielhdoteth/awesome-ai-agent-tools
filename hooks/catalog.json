@@ -473,7 +473,7 @@
       "matcher": "Bash|Read|Write|Edit",
       "script": "lasso-security.js",
       "language": "node",
-      "stars": 273,
+      "stars": 272,
       "tags": [
         "security",
         "prompt-injection",
