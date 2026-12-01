@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Browser Automation",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "viasocket",
+      "name": "viaSocket",
+      "category": "Developer Tools",
+      "github": "https://github.com/walkover-mcp/viasocket",
+      "stars": 0,
+      "description": "Hosted MCP server for viaSocket: infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+      "install": "Remote MCP https://connect.viasocket.com/mcp (streamable HTTP, OAuth)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://viasocket.com/",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "oauth",
+        "integrations",
+        "automation"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://connect.viasocket.com/mcp; OAuth (protected-resource metadata published). Tools include search_viasocket_docs, get_viasocket_api_docs, call_any_api_of_viasocket, list_plugins, run_app_action, search_apps."
     }
   ]
 }
