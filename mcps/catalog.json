@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-01",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Browser Automation",
@@ -4782,6 +4782,31 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "lordevo-shop",
+      "name": "Lordevo Shop MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/forbot26/lordevo-shop-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with 64 website, SEO, DNS, email and data check tools for agents, paid per call with x402 (USDC on Base)",
+      "install": "claude mcp add --transport http lordevo-shop https://shop.lordevo.com/mcp",
+      "license": "Unknown",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://shop.lordevo.com",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "x402",
+        "seo",
+        "website-checks",
+        "dns",
+        "pay-per-call"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://shop.lordevo.com/mcp, no account or API key. 58 quick checks, a site report and 5 free helpers. Paid per call: quick checks from $0.0021, site report $0.005, SEO audit $1, safe scan $0.50, deep scan $2.50. Free trial of 3 calls per IP per UTC day on tools up to $0.0022. The linked repository holds the client config and docs, not the server source. Docs: https://shop.lordevo.com/llms.txt . Submitted by the maintainer (Lordevo Team)."
     }
   ]
 }
