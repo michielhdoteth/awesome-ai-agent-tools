@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-02",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Agent Orchestration",
@@ -2641,6 +2641,26 @@
         "audio-generation",
         "editing",
         "remote"
+      ]
+    },
+    {
+      "id": "modelflare-mcp",
+      "name": "Modelflare",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/modelflare-ai/modelflare-mcp",
+      "website": "https://modelflare.dev",
+      "stars": 2,
+      "description": "Lists image and video models available to a Modelflare account, and generates or edits images and creates, checks, and downloads video tasks",
+      "install": "npx -y @modelflare/mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-24",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "mcp-server"
       ]
     },
     {
