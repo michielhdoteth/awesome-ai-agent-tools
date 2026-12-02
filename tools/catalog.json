@@ -1120,7 +1120,7 @@
       "id": "devlab-mcp-scanner",
       "name": "DevLab MCP Scanner",
       "category": "Agent Security",
-      "description": "Scans MCP servers (source, npm/PyPI packages, live) for injection, SSRF and unauthenticated access",
+      "description": "MCP server scanner: injection and SSRF in source and npm/PyPI packages, auth checks on live servers",
       "url": "https://github.com/devlab-group/mcp-scanner",
       "stars": 45,
       "crossPlatform": true,
