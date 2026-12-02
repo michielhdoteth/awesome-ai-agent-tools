@@ -1120,7 +1120,7 @@
       "id": "sandscale",
       "name": "Sandscale CLI",
       "category": "Cloud & DevOps",
-      "description": "Runs sandboxes, cloud workspaces and build hosts for coding agents, each in its own Firecracker microVM.",
+      "description": "Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
       "url": "https://github.com/sandscale/cli",
       "stars": 0,
       "crossPlatform": true,
