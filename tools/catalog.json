@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-12-02",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 3
+      "count": 4
     }
   ],
   "tools": [
@@ -1115,6 +1115,16 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "devlab-mcp-scanner",
+      "name": "DevLab MCP Scanner",
+      "category": "Agent Security",
+      "description": "MCP server scanner: injection and SSRF in source and npm/PyPI packages, auth checks on live servers",
+      "url": "https://github.com/devlab-group/mcp-scanner",
+      "stars": 45,
+      "crossPlatform": true,
+      "install": "go install github.com/devlab-group/mcp-scanner/cmd/mcp-scanner@latest"
     }
   ]
 }
