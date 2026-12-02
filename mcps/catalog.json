@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-02",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Search",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "mailtrap-mcp",
+      "name": "Mailtrap MCP",
+      "category": "Communication",
+      "github": "https://github.com/mailtrap/mailtrap-mcp",
+      "stars": 66,
+      "description": "Send transactional and bulk email, read logs and stats, and reply to inbound email via Mailtrap",
+      "install": "npx -y mcp-mailtrap",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://docs.mailtrap.io/for-ai-agents/tools/mcp-server",
+      "lastUpdated": "2026-12-02",
+      "tags": [
+        "email",
+        "transactional-email",
+        "inbound",
+        "webhooks",
+        "email-logs"
+      ],
+      "notes": "Official Mailtrap server, published on npm as mcp-mailtrap (also as the mcp/mailtrap Docker image). Needs a Mailtrap account, an API token and a verified sending domain. Also manages templates, sending domains, webhooks and suppressions."
     }
   ]
 }
