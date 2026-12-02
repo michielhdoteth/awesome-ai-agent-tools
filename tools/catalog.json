@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud & DevOps",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI Coding CLIs",
@@ -1115,6 +1115,17 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "sandscale",
+      "name": "Sandscale CLI",
+      "category": "Cloud & DevOps",
+      "description": "Runs sandboxes, cloud workspaces and build hosts for coding agents, each in its own Firecracker microVM.",
+      "url": "https://github.com/sandscale/cli",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "brew install sandscale/tap/sandscale",
+      "notes": "Hosted service; sign in with a Sandscale account (Free plan available)."
     }
   ]
 }
