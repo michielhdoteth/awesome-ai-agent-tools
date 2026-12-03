@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Agent Security",
@@ -1115,6 +1115,17 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "keenable-cli",
+      "name": "Keenable CLI",
+      "category": "AI APIs",
+      "description": "Terminal client for Keenable web search: search the web, fetch pages as markdown, and add Keenable's MCP server to Claude Code, Cursor or Codex with one command.",
+      "url": "https://github.com/keenableai/keenable-cli",
+      "stars": 9,
+      "crossPlatform": true,
+      "install": "brew install keenableai/tap/keenable-cli",
+      "notes": "Also installable with the shell or PowerShell installer from the releases page, or cargo install --git. Search and fetch work without an account; an API key from Keenable raises the limits. MIT licensed."
     }
   ]
 }
