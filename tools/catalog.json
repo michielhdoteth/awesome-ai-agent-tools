@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-12-04",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Agent Memory",
@@ -1115,6 +1115,18 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "punchtape",
+      "name": "punchtape",
+      "category": "AI Coding CLIs",
+      "description": "External state machine that runs the declared checks of an AI coding agent's work itself and records the finish only when all pass. Offline, MIT.",
+      "url": "https://github.com/neurophant/punchtape",
+      "stars": 8,
+      "crossPlatform": true,
+      "install": "curl -fsSL https://github.com/neurophant/punchtape/releases/latest/download/get-punchtape.sh | bash",
+      "source": "github",
+      "sourceType": "official"
     }
   ]
 }
