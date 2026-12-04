@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 63,
+  "totalPlugins": 64,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Codex",
@@ -848,6 +848,20 @@
       "installCommand": "npx skills add zColdWater/omniforge-codex-plugin",
       "license": "MIT",
       "github": "https://github.com/zColdWater/omniforge-codex-plugin",
+      "sourceType": "community"
+    },
+    {
+      "id": "scriptkitty",
+      "name": "ScriptKitty",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 0,
+      "installs": null,
+      "description": "Sets a ScriptKitty bookmark before Claude Code first runs a command or writes a file, so sk back can put the covered folders back to that point. Needs ScriptKitty installed; in testing.",
+      "websiteUrl": "https://sk.scriptkitty.info",
+      "installCommand": "/plugin marketplace add getscriptkitty/scriptkitty-source && /plugin install scriptkitty@scriptkitty",
+      "license": "Apache-2.0",
+      "github": "https://github.com/getscriptkitty/scriptkitty-source",
       "sourceType": "community"
     }
   ]
