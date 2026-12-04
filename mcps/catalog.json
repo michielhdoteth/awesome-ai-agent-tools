@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-04",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Browser Automation",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "xbox-codemode",
+      "name": "xbox-codemode",
+      "category": "Developer Tools",
+      "github": "https://github.com/0xBreadguy/xbox-codemode",
+      "stars": 0,
+      "description": "Local-first Code Mode MCP server for Xbox GDK, xbox CLI, Xbox docs, and 763 PlayFab APIs via two tools (search and execute).",
+      "install": "npx -y xbox-codemode",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-04",
+      "tags": [
+        "xbox",
+        "gdk",
+        "playfab",
+        "gamedev",
+        "mcp",
+        "code-mode"
+      ],
+      "notes": "Unofficial community project; not affiliated with Microsoft or Xbox. Local stdio via npx (Node 20+, QuickJS WASM sandbox, read-only by default) plus an optional bring-your-own Cloudflare Worker in worker/. Submitted by author 0xBreadguy."
     }
   ]
 }

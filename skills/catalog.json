@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "lastUpdated": "2026-12-04",
+  "totalSkills": 114,
   "categories": [
     {
       "name": "Development",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Productivity",
@@ -2146,6 +2146,24 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "xbox-codemode",
+      "name": "Xbox Code Mode",
+      "source": "0xBreadguy/xbox-codemode",
+      "category": "Development",
+      "description": "Workflow skill for using xbox-codemode (search and execute) across Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab REST APIs.",
+      "install": "npx skills add 0xBreadguy/xbox-codemode --skill xbox-codemode",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "xbox",
+        "gdk",
+        "playfab",
+        "gamedev",
+        "mcp"
       ]
     }
   ]
