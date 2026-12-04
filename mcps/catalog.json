@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Communication",
@@ -1976,6 +1976,24 @@
         "mouse",
         "keyboard",
         "gui"
+      ]
+    },
+    {
+      "id": "emisar",
+      "name": "Emisar",
+      "category": "DevOps",
+      "github": "https://github.com/AndrewDryga/emisar",
+      "stars": 473,
+      "description": "Policy-checked infrastructure actions over MCP, with approvals, self-hosted runners, and audit records",
+      "install": "Follow https://emisar.dev/docs/connect-cli-agent",
+      "license": "Apache-2.0 AND BSL-1.1",
+      "verified": false,
+      "tags": [
+        "devops",
+        "infrastructure",
+        "policy",
+        "approvals",
+        "audit"
       ]
     },
     {
