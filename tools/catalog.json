@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-12-04",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud & DevOps",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI Coding CLIs",
@@ -427,6 +427,15 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "npm install -g @moltbotden/cli / brew install moltbot-den/tap/mbd"
+    },
+    {
+      "id": "progon",
+      "name": "progon",
+      "category": "Cloud & DevOps",
+      "description": "Runs project tests on shared VMs in one command and returns concise results to coding agents.",
+      "url": "https://github.com/rebaseandpanic/progon",
+      "stars": 0,
+      "install": "uv tool install progon"
     },
     {
       "id": "claude-code",
