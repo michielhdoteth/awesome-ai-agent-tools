@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-05",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Databases",
@@ -4782,6 +4782,32 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "capturekit",
+      "name": "CaptureKit",
+      "category": "Browser Automation",
+      "github": "https://github.com/capturekitdev/capturekit-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the CaptureKit API: website screenshots and PDFs, page content and HTML extraction",
+      "install": "claude mcp add --transport http capturekit https://mcp.capturekit.dev/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @capturekitdev/mcp (CAPTUREKIT_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.capturekit.dev",
+      "npmPackage": "@capturekitdev/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "screenshot",
+        "pdf",
+        "web-capture",
+        "content-extraction",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.capturekit.dev/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools: capture (PNG, JPEG, WebP or PDF), content (metadata, links, HTML or Markdown), website_crawler (raw HTML), analyze (page summary), plus usage and stats. Requires a CaptureKit API key; calls consume credits. Submitted by the CaptureKit team."
     }
   ]
 }
