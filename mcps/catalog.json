@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-05",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Agent Orchestration",
@@ -4782,6 +4782,26 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/cooldk/kunavo-mcp",
+      "stars": 0,
+      "description": "Discover model prices, generate text and media, poll tasks, and inspect per-key usage.",
+      "install": "npx -y kunavo-mcp@0.1.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "llm",
+        "media",
+        "usage"
+      ],
+      "notes": "Operated by Kunavo. Node.js >=20.3 and a Kunavo API key are required for API calls; generation spends prepaid balance. Tools send supplied prompts/media to Kunavo. Stdio and Streamable HTTP are documented. Source/install metadata reviewed, without a live client or paid API test."
     }
   ]
 }
