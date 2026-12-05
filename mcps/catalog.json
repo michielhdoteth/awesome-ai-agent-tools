@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-05",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 20
+      "count": 21
     },
     {
       "name": "AI & Machine Learning",
@@ -4782,6 +4782,32 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "autom",
+      "name": "Autom",
+      "category": "Search",
+      "github": "https://github.com/automdev/autom-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Autom SERP API: Google, Bing, Brave, Yahoo and DuckDuckGo results as JSON",
+      "install": "claude mcp add --transport http autom https://mcp.autom.dev/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @automdev/mcp (AUTOM_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.autom.dev",
+      "npmPackage": "@automdev/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "serp",
+        "google",
+        "bing",
+        "search",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.autom.dev/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools cover Google web, maps, news, shopping, images, videos, jobs, autocomplete and AI Mode, plus Bing, Brave, Yahoo and DuckDuckGo search. Requires an Autom API key; calls consume credits. Submitted by the Autom team."
     }
   ]
 }
