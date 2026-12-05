@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "pipeyield",
+      "name": "Pipeyield",
+      "category": "Marketing",
+      "github": "https://github.com/Pipeyield/pipeyield-review",
+      "website": "https://pipeyield.com",
+      "stars": 0,
+      "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
+      "install": "Remote endpoint: https://app.pipeyield.com/mcp (streamable HTTP, OAuth sign-in)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "google-ads",
+        "ppc",
+        "marketing",
+        "remote",
+        "oauth"
+      ],
+      "notes": "The server is hosted. The GitHub repository holds the MIT-licensed Claude plugin and setup. We make Pipeyield."
     }
   ]
 }
