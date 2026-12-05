@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-05",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Marketing",
@@ -4782,6 +4782,30 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "piloterr",
+      "name": "Piloterr",
+      "category": "Research & Data",
+      "github": "https://github.com/piloterr/piloterr-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Piloterr web scraping API: structured JSON from 300+ websites",
+      "install": "claude mcp add --transport http piloterr https://mcp.piloterr.com/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @piloterr/mcp (PILOTERR_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.piloterr.com",
+      "npmPackage": "@piloterr/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "web-scraping",
+        "structured-data",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.piloterr.com/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Four tools: search_endpoints, get_endpoint and call_endpoint cover the 391 Piloterr endpoints (Amazon, LinkedIn, Google, Zillow, Crunchbase and more), plus usage. Requires a Piloterr API key; calls consume credits. Submitted by the Piloterr team."
     }
   ]
 }
