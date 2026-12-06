@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "totalSkills": 115,
   "categories": [
     {
       "name": "Development",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Design",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Testing",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Data",
@@ -2146,6 +2146,37 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "cinematic-ui",
+      "name": "Cinematic UI",
+      "source": "akseolabs-seo/cinematic-ui",
+      "category": "Design",
+      "description": "Plans a website like a film: casts a director and a reference film, writes a shot list per section, builds on a scroll-driven kit and screens the rendered frames.",
+      "install": "git clone https://github.com/akseolabs-seo/cinematic-ui ~/.claude/skills/cinematic-ui",
+      "license": "MIT",
+      "tags": [
+        "design",
+        "frontend",
+        "landing-page",
+        "gsap",
+        "web-design"
+      ]
+    },
+    {
+      "id": "seo-coach",
+      "name": "SEO Coach",
+      "source": "akseolabs-seo/seo-coach",
+      "category": "Marketing",
+      "description": "Teaches beginners SEO on their own website one verified step at a time and checks changes against Search Console data, without paid SEO tools.",
+      "install": "git clone https://github.com/akseolabs-seo/seo-coach ~/.claude/skills/seo-coach",
+      "license": "MIT",
+      "tags": [
+        "seo",
+        "marketing",
+        "search-console",
+        "education"
       ]
     }
   ]
