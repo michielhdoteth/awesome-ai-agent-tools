@@ -4782,6 +4782,28 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "youtube-advanced-suite",
+      "name": "Youtube Advanced Suite",
+      "category": "Marketing",
+      "github": "https://github.com/nicklaunches/youtube-advanced-suite",
+      "stars": 2,
+      "description": "Read-only MCP over your own YouTube channel analytics (overview, videos, traffic sources with impressions and CTR, retention, audience, comments) from a local SQLite history captured from YouTube Studio. Unofficial, not affiliated with YouTube or Google.",
+      "install": "claude mcp add youtube-advanced-suite -- npx -y plaudo-yt mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-06",
+      "tags": [
+        "youtube",
+        "analytics",
+        "local-first",
+        "sqlite",
+        "read-only"
+      ],
+      "notes": "Runs locally over stdio (Node.js 24+, npm package plaudo-yt). The MCP server opens the database read-only and never calls YouTube; run `plaudo-yt serve` once to sign in and capture."
     }
   ]
 }
