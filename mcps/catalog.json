@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 20
+      "count": 21
     },
     {
       "name": "AI & Machine Learning",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "knovum",
+      "name": "Knovum",
+      "category": "Search",
+      "github": "https://github.com/madebyzan/knovum",
+      "stars": 154,
+      "description": "Desktop knowledge base that transcribes audio, runs OCR and indexes notes on the machine, then answers agent queries with citations through its own MCP server.",
+      "install": "brew install --cask madebyzan/knovum/knovum",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-08",
+      "tags": [
+        "knowledge-base",
+        "memory",
+        "local-first",
+        "ocr",
+        "transcription",
+        "citations"
+      ],
+      "notes": "No separate process to install, the server is built into the app and listens on the loopback address 127.0.0.1 port 47821 path /mcp over Streamable HTTP, so only agents on the same machine connect. Each client gets its own bearer token created in Settings under Local Access and one of three access levels, read-only being the default. Transcription runs on whisper.cpp with Silero VAD, OCR on PP-OCR, embeddings on a local Qwen3 model in LanceDB, so capture and retrieval stay offline. macOS 14 or newer through the cask, Windows 10 2004 or newer x64 through the setup exe on the releases page, and no Linux build yet. Submitted by an assistant acting for the maintainer."
     }
   ]
 }
