@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-12-08",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Package Managers",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Docker & Containers",
@@ -1036,6 +1036,20 @@
       "license": "MIT",
       "source": "github",
       "sourceType": "official"
+    },
+    {
+      "id": "universal-agent-plugins",
+      "name": "Universal Agent Plugins",
+      "category": "Package Managers",
+      "description": "Cross-agent CLI for discovering, installing, updating, repairing, and removing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with project manifests and lockfiles.",
+      "url": "https://github.com/777genius/universal-agent-plugins",
+      "stars": 20,
+      "crossPlatform": true,
+      "install": "brew install 777genius/agentplugins/agentplugins / npm install -g universal-agent-plugins",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://universal-agent-plugins.com/"
     },
     {
       "id": "agents-md-check",
