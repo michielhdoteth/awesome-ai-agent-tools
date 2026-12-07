@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "totalHooks": 27,
-    "lastUpdated": "2026-11-03",
+    "totalHooks": 28,
+    "lastUpdated": "2026-12-07",
     "sources": [
       "https://github.com/karanb192/claude-code-hooks",
       "https://github.com/rohitg00/awesome-claude-code-toolkit",
@@ -14,7 +14,7 @@
       },
       {
         "name": "Automation",
-        "count": 4
+        "count": 5
       },
       {
         "name": "Quality",
@@ -591,6 +591,26 @@
       "sourceType": "community",
       "lastUpdated": "2026-11-25",
       "github": "https://github.com/paultuddenham/claude-collision-guard"
+    },
+    {
+      "id": "autosave-stop-hook",
+      "name": "Autosave Stop Hook",
+      "category": "Automation",
+      "description": "Commits all changes after each Claude Code reply, then pulls with rebase and pushes",
+      "eventType": "Stop",
+      "matcher": "",
+      "script": "hooks/autosave.sh",
+      "language": "bash",
+      "stars": 0,
+      "tags": [
+        "git",
+        "autosave",
+        "stop-hook"
+      ],
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-07",
+      "github": "https://github.com/TariqDev43/claude-code-skills-lite"
     }
   ]
 }
