@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "lastUpdated": "2026-12-07",
+  "totalTools": 103,
   "categories": [
     {
       "name": "Code Analysis",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Terminal Enhancement",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Training & Eval",
@@ -1115,6 +1115,16 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "pet-party-for-herdr",
+      "name": "Pet Party for Herdr",
+      "category": "Terminal Enhancement",
+      "description": "Terminal-only Herdr TUI add-on with pixel pets, live tab names, agent log, and model slots.",
+      "url": "https://github.com/kelsierbot/pet-party-for-herdr",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "herdr plugin install kelsierbot/pet-party-for-herdr"
     }
   ]
 }
