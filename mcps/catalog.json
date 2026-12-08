@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 266,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,11 +12,11 @@
     },
     {
       "name": "Developer Tools",
-      "count": 27
+      "count": 32
     },
     {
       "name": "Browser Automation",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Databases",
@@ -28,23 +28,23 @@
     },
     {
       "name": "DevOps",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Communication",
-      "count": 17
+      "count": 21
     },
     {
       "name": "Search",
-      "count": 20
+      "count": 22
     },
     {
       "name": "AI & Machine Learning",
-      "count": 15
+      "count": 18
     },
     {
       "name": "Agent Orchestration",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Monitoring",
@@ -52,23 +52,23 @@
     },
     {
       "name": "Security",
-      "count": 12
-    },
-    {
-      "name": "Design",
       "count": 14
     },
     {
+      "name": "Design",
+      "count": 16
+    },
+    {
       "name": "Finance",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Research & Data",
-      "count": 33
+      "count": 37
     },
     {
       "name": "Marketing",
-      "count": 16
+      "count": 19
     },
     {
       "name": "Data Engineering",
@@ -4782,6 +4782,682 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "umpirix",
+      "name": "Umpirix",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/caelum0x/umpirix",
+      "stars": 0,
+      "description": "Self-hostable, Apache-2.0 typed-decision MCP server: choice/score/noul/decide tools return calibrated probabilities instead of generated text, via a local CPU-only embedding engine (int8 ONNX, lexical fallback) with no API key or database required. Formerly named OpenJev.",
+      "install": "git clone https://github.com/caelum0x/umpirix && cd umpirix && npm install && npm run dev; then claude mcp add --transport http umpirix http://localhost:8080/v1/mcp (or stdio: claude mcp add umpirix -- node scripts/cli.mjs mcp)",
+      "license": "Apache-2.0",
+      "verified": false,
+      "tags": [
+        "typed-decisions",
+        "classification",
+        "self-hosted",
+        "mcp-server",
+        "no-api-key"
+      ]
+    },
+    {
+      "id": "cred402",
+      "name": "Cred402 MCP",
+      "category": "Finance",
+      "github": "https://github.com/caelum0x/cred402",
+      "stars": 0,
+      "description": "Credit scoring and reputation for autonomous AI agents: register agents, settle x402 micropayments, and draw/repay on-chain credit lines via 78 stdio MCP tools.",
+      "install": "npx tsx mcp/server.ts",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-12",
+      "tags": [
+        "x402",
+        "credit-scoring",
+        "agent-reputation",
+        "near",
+        "stdio"
+      ],
+      "notes": "Stdio-only (no hosted remote endpoint). Built for the NEAR Hackathon 2026 Agent Economy track on NEAR; also exposes paid x402 credit-score endpoints on Algorand and QIE. 450/450 TS tests passing as of 2026-11-12."
+    },
+    {
+      "id": "mozg-ai-relay",
+      "name": "mozg-ai-relay",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/DoctorMozg/mozg-ai-relay",
+      "stars": 1,
+      "description": "Local broker and MCP server that lets Claude Code, Codex, Pi and OpenCode agents message each other by name, with route rules, hop limits and optional operator approval for cross-zone messages",
+      "install": "claude plugin marketplace add DoctorMozg/mozg-ai-relay && claude plugin install mz-relay@mz-relay",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "multi-agent",
+        "claude-code",
+        "codex",
+        "opencode",
+        "local",
+        "stdio"
+      ],
+      "notes": "Linux only, Python 3.12+ standard library. Needs a roster.toml and the mz-relay launcher on PATH (see README Quick start). Codex config is printed by `mz-relay snippet codex`; Pi and OpenCode adapters install with `mz-relay install pi|opencode`. Installs from the repository's default branch (unpinned)."
+    },
+    {
+      "id": "mcp-ip2location-io",
+      "name": "IP2Location.io MCP Server",
+      "category": "Research & Data",
+      "github": "https://github.com/ip2location/mcp-ip2location-io",
+      "stars": 18,
+      "description": "IP geolocation MCP server to serve IP geolocation, proxy and ASN data.",
+      "install": "uvx mcp-ip2location-io",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "ip-geolocation",
+        "ip-security",
+        "ip2location",
+        "asn",
+        "network-data",
+        "geolocation",
+        "proxy"
+      ],
+      "notes": "There is also a hosted endpoint at https://mcp.ip2location.io/."
+    },
+    {
+      "id": "soloknuckle",
+      "name": "Soloknuckle",
+      "category": "Security",
+      "github": "https://github.com/z99wE/soloknuckle",
+      "stars": 0,
+      "description": "Local production-hygiene gate with secret scanning, command firewall, mutation scoring and MCP verdicts",
+      "install": "npx -y -p soloknuckle@1.3.5 soloknuckle-mcp",
+      "license": "ISC",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-11-30",
+      "tags": [
+        "security",
+        "guardrails",
+        "testing",
+        "hooks",
+        "mcp"
+      ],
+      "notes": "Stdio MCP server; core checks run locally with no API key or network calls."
+    },
+    {
+      "id": "viasocket",
+      "name": "viaSocket",
+      "category": "Developer Tools",
+      "github": "https://github.com/walkover-mcp/viasocket",
+      "stars": 0,
+      "description": "Hosted MCP server for viaSocket: infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+      "install": "Remote MCP https://connect.viasocket.com/mcp (streamable HTTP, OAuth)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://viasocket.com/",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "oauth",
+        "integrations",
+        "automation"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://connect.viasocket.com/mcp; OAuth (protected-resource metadata published). Tools include search_viasocket_docs, get_viasocket_api_docs, call_any_api_of_viasocket, list_plugins, run_app_action, search_apps."
+    },
+    {
+      "id": "msg91",
+      "name": "MSG91",
+      "category": "Communication",
+      "github": "https://github.com/walkover-mcp/msg91",
+      "stars": 0,
+      "description": "Hosted MCP server for MSG91, a cloud communication platform that helps businesses improve customer engagement.",
+      "install": "Remote MCP https://mcp.msg91.com/mcp (streamable HTTP, OAuth)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://msg91.com/",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "oauth",
+        "sms",
+        "whatsapp",
+        "otp"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://mcp.msg91.com/mcp; OAuth (protected-resource metadata published); initialize and tools/list work without sign-in. Tools: search_msg91_docs, get_msg91_api_docs, call_any_read_api_of_msg91, call_any_api_of_msg91, quickstart-msg91."
+    },
+    {
+      "id": "liliphant",
+      "name": "Liliphant",
+      "category": "Communication",
+      "github": "https://github.com/walkover-mcp/liliphant",
+      "stars": 0,
+      "description": "Hosted MCP server for Liliphant, which joins your meetings and remembers the work across all of them.",
+      "install": "Remote MCP https://mcp.liliphant.com/mcp (streamable HTTP, OAuth)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://liliphant.com/",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "oauth",
+        "meetings",
+        "memory"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://mcp.liliphant.com/mcp; OAuth (protected-resource metadata published); initialize and tools/list work without sign-in. Tools: search_liliphant_docs, get_liliphant_api_docs, call_any_read_api_of_liliphant, call_any_api_of_liliphant, get_me, list_meetings, ask_a_question, quickstart-liliphant."
+    },
+    {
+      "id": "lordevo-shop",
+      "name": "Lordevo Shop MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/forbot26/lordevo-shop-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with 64 website, SEO, DNS, email and data check tools for agents, paid per call with x402 (USDC on Base)",
+      "install": "claude mcp add --transport http lordevo-shop https://shop.lordevo.com/mcp",
+      "license": "Unknown",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://shop.lordevo.com",
+      "lastUpdated": "2026-12-01",
+      "tags": [
+        "remote",
+        "x402",
+        "seo",
+        "website-checks",
+        "dns",
+        "pay-per-call"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://shop.lordevo.com/mcp, no account or API key. 58 quick checks, a site report and 5 free helpers. Paid per call: quick checks from $0.0021, site report $0.005, SEO audit $1, safe scan $0.50, deep scan $2.50. Free trial of 3 calls per IP per UTC day on tools up to $0.0022. The linked repository holds the client config and docs, not the server source. Docs: https://shop.lordevo.com/llms.txt . Submitted by the maintainer (Lordevo Team)."
+    },
+    {
+      "id": "modelflare-mcp",
+      "name": "Modelflare",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/modelflare-ai/modelflare-mcp",
+      "website": "https://modelflare.dev",
+      "stars": 2,
+      "description": "Lists image and video models available to a Modelflare account, and generates or edits images and creates, checks, and downloads video tasks",
+      "install": "npx -y @modelflare/mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-24",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "mcp-server"
+      ]
+    },
+    {
+      "id": "mailtrap-mcp",
+      "name": "Mailtrap MCP",
+      "category": "Communication",
+      "github": "https://github.com/mailtrap/mailtrap-mcp",
+      "stars": 66,
+      "description": "Send transactional and bulk email, read logs and stats, and reply to inbound email via Mailtrap",
+      "install": "npx -y mcp-mailtrap",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://docs.mailtrap.io/for-ai-agents/tools/mcp-server",
+      "lastUpdated": "2026-12-02",
+      "tags": [
+        "email",
+        "transactional-email",
+        "inbound",
+        "webhooks",
+        "email-logs"
+      ],
+      "notes": "Official Mailtrap server, published on npm as mcp-mailtrap (also as the mcp/mailtrap Docker image). Needs a Mailtrap account, an API token and a verified sending domain. Also manages templates, sending domains, webhooks and suppressions."
+    },
+    {
+      "id": "desearch-mcp",
+      "name": "Desearch MCP Server",
+      "category": "Search",
+      "github": "https://github.com/Desearch-ai/mcp-desearch",
+      "description": "MCP server for web search and extracting content from public pages.",
+      "install": "npx -y desearch-mcp-server@latest",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "`npx -y desearch-mcp-server@latest` resolves the latest published package at run time; pin a version for reproducible installs. Needs a Desearch API key for higher limits."
+    },
+    {
+      "id": "eventtia",
+      "name": "Eventtia MCP",
+      "category": "Communication",
+      "github": "https://github.com/Eventtia/connect-mcp-server",
+      "stars": 0,
+      "description": "Official hosted MCP server for Eventtia: manage events, attendees, registrations, agendas, check-ins and payments (51 tools).",
+      "install": "claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.eventtia.com/mcp-server/",
+      "lastUpdated": "2026-12-03",
+      "tags": [
+        "remote",
+        "oauth",
+        "events",
+        "event-management",
+        "registrations",
+        "check-in"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://connect-mcp.eventtia.com/mcp with OAuth 2.1 and dynamic client registration (scope api_access); acts with the signed-in Eventtia user's permissions. The linked repository holds docs and client configs (MIT). Official MCP Registry: com.eventtia/connect."
+    },
+    {
+      "id": "emisar",
+      "name": "Emisar",
+      "category": "DevOps",
+      "github": "https://github.com/AndrewDryga/emisar",
+      "stars": 473,
+      "description": "Policy-checked infrastructure actions over MCP, with approvals, self-hosted runners, and audit records",
+      "install": "Follow https://emisar.dev/docs/connect-cli-agent",
+      "license": "Apache-2.0 AND BSL-1.1",
+      "verified": false,
+      "tags": [
+        "devops",
+        "infrastructure",
+        "policy",
+        "approvals",
+        "audit"
+      ]
+    },
+    {
+      "id": "xbox-codemode",
+      "name": "xbox-codemode",
+      "category": "Developer Tools",
+      "github": "https://github.com/0xBreadguy/xbox-codemode",
+      "stars": 0,
+      "description": "Local-first Code Mode MCP server for Xbox GDK, xbox CLI, Xbox docs, and 763 PlayFab APIs via two tools (search and execute).",
+      "install": "npx -y xbox-codemode",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-04",
+      "tags": [
+        "xbox",
+        "gdk",
+        "playfab",
+        "gamedev",
+        "mcp",
+        "code-mode"
+      ],
+      "notes": "Unofficial community project; not affiliated with Microsoft or Xbox. Local stdio via npx (Node 20+, QuickJS WASM sandbox, read-only by default) plus an optional bring-your-own Cloudflare Worker in worker/. Submitted by author 0xBreadguy."
+    },
+    {
+      "id": "mimikflow",
+      "name": "MimikFlow",
+      "category": "Marketing",
+      "github": "https://github.com/mohamedalani/mimikflow-mcp",
+      "website": "https://mimikflow.com/features/mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: campaign and pipeline status, prospect search and adding prospects to a campaign, drafted messages to approve, prospect conversations and replies, targeting settings and booked meetings",
+      "install": "claude mcp add --transport http mimikflow https://mimikflow.com/api/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-04",
+      "tags": [
+        "linkedin",
+        "sales",
+        "prospecting",
+        "outreach",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://mimikflow.com/api/mcp with OAuth 2.1 sign-in (PKCE, dynamic client registration), no API key. Needs a MimikFlow account on the Pro plan or higher (paid, from EUR 97/month); the 14-day free trial works, no card. The linked repository holds the public connector manifests (server.json, gemini-extension.json, Cursor plugin), not the server code, which is closed source. Official MCP Registry name: com.mimikflow/mcp. Docs: https://mimikflow.com/features/mcp . Submitted by the MimikFlow team."
+    },
+    {
+      "id": "crunchbase-company-api",
+      "name": "Crunchbase Company API",
+      "category": "Research & Data",
+      "url": "https://mcp.apify.com?tools=johnvc/crunchbase-company-api",
+      "description": "Hosted MCP tool on Apify that takes Crunchbase organization URLs and returns company data as JSON (funding, investors, industries, HQ location, employee count, rank, status). Unofficial, not a Crunchbase product; needs an Apify API token, pay per company.",
+      "install": "claude mcp add --transport http crunchbase-company \"https://mcp.apify.com?tools=johnvc/crunchbase-company-api\" --header \"Authorization: Bearer <APIFY_TOKEN>\"",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-04",
+      "website": "https://apify.com/johnvc/crunchbase-company-api",
+      "tags": [
+        "crunchbase",
+        "company-data",
+        "funding",
+        "apify",
+        "remote-mcp"
+      ]
+    },
+    {
+      "id": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/cooldk/kunavo-mcp",
+      "stars": 0,
+      "description": "Discover model prices, generate text and media, poll tasks, and inspect per-key usage.",
+      "install": "npx -y kunavo-mcp@0.1.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "llm",
+        "media",
+        "usage"
+      ],
+      "notes": "Operated by Kunavo. Node.js >=20.3 and a Kunavo API key are required for API calls; generation spends prepaid balance. Tools send supplied prompts/media to Kunavo. Stdio and Streamable HTTP are documented. Source/install metadata reviewed, without a live client or paid API test."
+    },
+    {
+      "id": "pipeyield",
+      "name": "Pipeyield",
+      "category": "Marketing",
+      "github": "https://github.com/Pipeyield/pipeyield-review",
+      "website": "https://pipeyield.com",
+      "stars": 0,
+      "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
+      "install": "Remote endpoint: https://app.pipeyield.com/mcp (streamable HTTP, OAuth sign-in)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "google-ads",
+        "ppc",
+        "marketing",
+        "remote",
+        "oauth"
+      ],
+      "notes": "The server is hosted. The GitHub repository holds the MIT-licensed Claude plugin and setup. We make Pipeyield."
+    },
+    {
+      "id": "piloterr",
+      "name": "Piloterr",
+      "category": "Research & Data",
+      "github": "https://github.com/piloterr/piloterr-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Piloterr web scraping API: structured JSON from 300+ websites",
+      "install": "claude mcp add --transport http piloterr https://mcp.piloterr.com/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @piloterr/mcp (PILOTERR_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.piloterr.com",
+      "npmPackage": "@piloterr/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "web-scraping",
+        "structured-data",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.piloterr.com/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Four tools: search_endpoints, get_endpoint and call_endpoint cover the 391 Piloterr endpoints (Amazon, LinkedIn, Google, Zillow, Crunchbase and more), plus usage. Requires a Piloterr API key; calls consume credits. Submitted by the Piloterr team."
+    },
+    {
+      "id": "autom",
+      "name": "Autom",
+      "category": "Search",
+      "github": "https://github.com/automdev/autom-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Autom SERP API: Google, Bing, Brave, Yahoo and DuckDuckGo results as JSON",
+      "install": "claude mcp add --transport http autom https://mcp.autom.dev/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @automdev/mcp (AUTOM_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.autom.dev",
+      "npmPackage": "@automdev/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "serp",
+        "google",
+        "bing",
+        "search",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.autom.dev/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools cover Google web, maps, news, shopping, images, videos, jobs, autocomplete and AI Mode, plus Bing, Brave, Yahoo and DuckDuckGo search. Requires an Autom API key; calls consume credits. Submitted by the Autom team."
+    },
+    {
+      "id": "capturekit",
+      "name": "CaptureKit",
+      "category": "Browser Automation",
+      "github": "https://github.com/capturekitdev/capturekit-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the CaptureKit API: website screenshots and PDFs, page content and HTML extraction",
+      "install": "claude mcp add --transport http capturekit https://mcp.capturekit.dev/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @capturekitdev/mcp (CAPTUREKIT_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.capturekit.dev",
+      "npmPackage": "@capturekitdev/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "screenshot",
+        "pdf",
+        "web-capture",
+        "content-extraction",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.capturekit.dev/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools: capture (PNG, JPEG, WebP or PDF), content (metadata, links, HTML or Markdown), website_crawler (raw HTML), analyze (page summary), plus usage and stats. Requires a CaptureKit API key; calls consume credits. Submitted by the CaptureKit team."
+    },
+    {
+      "id": "chartquery",
+      "name": "ChartQuery",
+      "category": "Design",
+      "github": "https://github.com/chartquery/chartquery-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the ChartQuery API: chart, diagram, QR code, barcode and label images",
+      "install": "claude mcp add --transport http chartquery https://mcp.chartquery.com/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @chartquery/mcp (CHARTQUERY_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.chartquery.com",
+      "npmPackage": "@chartquery/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-05",
+      "tags": [
+        "charts",
+        "diagrams",
+        "qr-code",
+        "barcode",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.chartquery.com/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Renders Chart.js charts, Mermaid and D2 diagrams, styled QR codes, 25+ barcode formats and thermal labels (TSC, ZPL, EPL) as PNG, SVG or PDF. Requires a ChartQuery API key; calls consume credits. Submitted by the ChartQuery team."
+    },
+    {
+      "id": "youtube-advanced-suite",
+      "name": "Youtube Advanced Suite",
+      "category": "Marketing",
+      "github": "https://github.com/nicklaunches/youtube-advanced-suite",
+      "stars": 2,
+      "description": "Read-only MCP over your own YouTube channel analytics (overview, videos, traffic sources with impressions and CTR, retention, audience, comments) from a local SQLite history captured from YouTube Studio. Unofficial, not affiliated with YouTube or Google.",
+      "install": "claude mcp add youtube-advanced-suite -- npx -y plaudo-yt mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-06",
+      "tags": [
+        "youtube",
+        "analytics",
+        "local-first",
+        "sqlite",
+        "read-only"
+      ],
+      "notes": "Runs locally over stdio (Node.js 24+, npm package plaudo-yt). The MCP server opens the database read-only and never calls YouTube; run `plaudo-yt serve` once to sign in and capture."
+    },
+    {
+      "id": "keelyard",
+      "name": "keelyard",
+      "category": "Developer Tools",
+      "github": "https://github.com/akobirjontulqinovfuture/keelyard",
+      "stars": 5,
+      "description": "Local MCP server: proof gate and file rewind for Claude Code, Codex and OpenCode.",
+      "install": "pipx install keelyard",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://akobirjontulqinovfuture.github.io/keelyard/",
+      "lastUpdated": "2026-12-07",
+      "tags": [
+        "proof",
+        "tests",
+        "rewind",
+        "undo",
+        "claude-code",
+        "codex",
+        "opencode",
+        "stdio"
+      ],
+      "notes": "Listed in the official MCP Registry as io.github.akobirjontulqinovfuture/keelyard. Hooks block finishing until a passing test run after the last edit; snapshots go to .keelyard/shadow.git (files only). I maintain this project."
+    },
+    {
+      "id": "scanify",
+      "name": "Scanify",
+      "category": "Security",
+      "github": "https://github.com/techkar1m/scanify-mcp",
+      "stars": 0,
+      "description": "Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons.",
+      "install": "claude mcp add --transport http scanify https://mcp.scanify.to/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://scanify.to/developers/agents",
+      "lastUpdated": "2026-11-29",
+      "tags": [
+        "security",
+        "phishing",
+        "url-scanner",
+        "link-safety",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Four tools: check_link, check_links_in_text, check_before_login and check_before_payment. The hosted server needs no key for 50 link checks and 10 page checks a day per user; a free key raises that. It also runs locally over stdio from the repository. Verdicts come from the Scanify API, so checked URLs are sent to scanify.to. In the official MCP Registry as io.github.techkar1m/scanify."
+    },
+    {
+      "id": "imba-wallet-agent-mcp",
+      "name": "IMBA Wallet Agent MCP",
+      "category": "Finance",
+      "github": "https://github.com/IMBAwallet/agent-mcp",
+      "stars": 0,
+      "description": "Official MIT MCP servers (keyless remote docs at https://imbawallet.com/mcp/docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.",
+      "install": "npx -y @imba_wallet/agent-mcp-docs@0.1.5",
+      "license": "MIT",
+      "verified": false,
+      "sourceType": "official",
+      "lastUpdated": "2026-12-08",
+      "tags": [
+        "payments",
+        "virtual-cards",
+        "esim",
+        "gift-cards",
+        "crypto",
+        "ed25519"
+      ],
+      "notes": "Keyless docs endpoint at https://imbawallet.com/mcp/docs; the prepaid spend server uses Ed25519 keys funded with USDT/TON/BTC. Install is pinned to @0.1.5."
+    },
+    {
+      "id": "allai-api",
+      "name": "All AI Data API",
+      "category": "Research & Data",
+      "github": "https://github.com/aifusionone/allai-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with over 1,100 tools for documents, PDFs, codes and data.",
+      "install": "claude mcp add --transport http allai-api https://allai-api.allaihq.workers.dev/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://allai-api.allaihq.workers.dev/",
+      "lastUpdated": "2026-12-03",
+      "tags": [
+        "remote",
+        "documents",
+        "pdf",
+        "data"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://allai-api.allaihq.workers.dev/mcp. 3 free calls a day, then one-time prepaid credits or x402 in USDC on Base. The repository holds client configs and docs (MIT); the server is hosted. Official MCP Registry name: com.allaiforms/allai-api. Submitted by All AI LLC (affiliated). Contact: ops@allaiforms.com."
+    },
+    {
+      "id": "fileshare-pro",
+      "name": "FileShare Pro",
+      "category": "Developer Tools",
+      "stars": 0,
+      "description": "Publishes HTML files and AI-made pages as share links, replaces a page in place, and reads reviewer comments back to the agent. Official registry id com.fileproapp/filesharepro.",
+      "install": "Remote MCP https://fileproapp.com/mcp (streamable HTTP, OAuth)",
+      "license": "Unknown",
+      "verified": false,
+      "tags": [
+        "html-hosting",
+        "sharing",
+        "feedback",
+        "remote-mcp"
+      ],
+      "website": "https://file-share-pro.com",
+      "sourceType": "official",
+      "remote": "streamable-http",
+      "lastUpdated": "2026-12-08"
+    },
+    {
+      "id": "mint",
+      "name": "Mint MCP Server",
+      "category": "Design",
+      "description": "Official remote Streamable HTTP MCP server for generating, inspecting, revising, and downloading static 3D models (GLB), PBR materials, and coordinated asset packs from text prompts or reference images.",
+      "install": "claude mcp add --transport http mint https://mcp.mint.gg/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://mcp.mint.gg/",
+      "lastUpdated": "2026-12-08",
+      "tags": [
+        "3d",
+        "glb",
+        "design",
+        "assets",
+        "remote",
+        "oauth",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://mcp.mint.gg/mcp (registry name gg.mint.mcp/mcp). Tool discovery (initialize and tools/list) is public; account operations use Mint OAuth and generation consumes Mint Credits. Docs: https://mcp.mint.gg/docs"
     }
   ]
 }

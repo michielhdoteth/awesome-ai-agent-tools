@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 102,
+  "totalTools": 112,
   "categories": [
     {
       "name": "Code Analysis",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Package Managers",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Docker & Containers",
@@ -24,11 +24,11 @@
     },
     {
       "name": "Cloud & DevOps",
-      "count": 7
+      "count": 9
     },
     {
       "name": "AI Coding CLIs",
-      "count": 23
+      "count": 26
     },
     {
       "name": "Agent Memory",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Terminal Enhancement",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Training & Eval",
@@ -60,11 +60,11 @@
     },
     {
       "name": "AI APIs",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Agent Security",
-      "count": 3
+      "count": 5
     }
   ],
   "tools": [
@@ -1115,6 +1115,126 @@
       "crossPlatform": false,
       "install": "npx lake-meter@latest init",
       "notes": "Installed with npx lake-meter@latest, which resolves to the newest published release at install time."
+    },
+    {
+      "id": "gdn",
+      "name": "GDN",
+      "category": "AI Coding CLIs",
+      "description": "Python CLI for scoped AI-assisted code changes, tests, separate review and evidence auditing.",
+      "url": "https://github.com/timothyanderson096-ocdealcheck/gdn-standalone",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "Download the v0.4.5rc11 wheel, verify SHA-256, and install with python -m pip install gdn_standalone-0.4.5rc11-py3-none-any.whl",
+      "source": "github",
+      "sourceType": "official",
+      "license": "Apache-2.0",
+      "notes": "Developer preview; not for production or a security sandbox. Review SECURITY.md; use a disposable non-root Linux VM for real jobs."
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "category": "Agent Security",
+      "description": "Holds a coding agent's plan until a teammate approves that exact version; a hook blocks edits and a GitHub check can block the merge.",
+      "url": "https://github.com/getlake/lake",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "npx lake-gate init",
+      "website": "https://getlake.dev",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
+      "id": "sandscale",
+      "name": "Sandscale CLI",
+      "category": "Cloud & DevOps",
+      "description": "Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
+      "url": "https://github.com/sandscale/cli",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "brew install sandscale/tap/sandscale",
+      "notes": "Hosted service; sign in with a Sandscale account (Free plan available)."
+    },
+    {
+      "id": "devlab-mcp-scanner",
+      "name": "DevLab MCP Scanner",
+      "category": "Agent Security",
+      "description": "MCP server scanner: injection and SSRF in source and npm/PyPI packages, auth checks on live servers",
+      "url": "https://github.com/devlab-group/mcp-scanner",
+      "stars": 45,
+      "crossPlatform": true,
+      "install": "go install github.com/devlab-group/mcp-scanner/cmd/mcp-scanner@latest",
+      "notes": "Installs the tip of the default branch with `go install ...@latest`; no release pin. MIT licence not declared in the catalog entry because GitHub reports none."
+    },
+    {
+      "id": "muxflow",
+      "name": "Muxflow",
+      "category": "AI Coding CLIs",
+      "description": "tmux IDE for Claude Code, Codex and pi on local and SSH hosts, with desktop and Android notifications.",
+      "url": "https://github.com/gal064/muxflow",
+      "stars": 122,
+      "crossPlatform": false,
+      "install": "curl -fsSL https://github.com/gal064/muxflow/releases/latest/download/install.sh | bash",
+      "website": "https://gal064.github.io/muxflow/",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Desktop app for macOS (Apple Silicon) and Linux, plus an Android client. The install script downloads the latest release at install time."
+    },
+    {
+      "id": "keenable-cli",
+      "name": "Keenable CLI",
+      "category": "AI APIs",
+      "description": "Terminal client for Keenable web search: search the web, fetch pages as markdown, and add Keenable's MCP server to Claude Code, Cursor or Codex with one command.",
+      "url": "https://github.com/keenableai/keenable-cli",
+      "stars": 9,
+      "crossPlatform": true,
+      "install": "brew install keenableai/tap/keenable-cli",
+      "notes": "Also installable with the shell or PowerShell installer from the releases page, or cargo install --git. Search and fetch work without an account; an API key from Keenable raises the limits. MIT licensed."
+    },
+    {
+      "id": "punchtape",
+      "name": "punchtape",
+      "category": "AI Coding CLIs",
+      "description": "External state machine that runs the declared checks of an AI coding agent's work itself and records the finish only when all pass. Offline, MIT.",
+      "url": "https://github.com/neurophant/punchtape",
+      "stars": 8,
+      "crossPlatform": true,
+      "install": "curl -fsSL https://github.com/neurophant/punchtape/releases/latest/download/get-punchtape.sh | bash",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "The installer downloads the latest GitHub release at install time (no pinned version or checksum)."
+    },
+    {
+      "id": "progon",
+      "name": "progon",
+      "category": "Cloud & DevOps",
+      "description": "Runs project tests on shared VMs in one command and returns concise results to coding agents.",
+      "url": "https://github.com/rebaseandpanic/progon",
+      "stars": 0,
+      "install": "uv tool install progon"
+    },
+    {
+      "id": "pet-party-for-herdr",
+      "name": "Pet Party for Herdr",
+      "category": "Terminal Enhancement",
+      "description": "Terminal-only Herdr TUI add-on with pixel pets, live tab names, agent log, and model slots.",
+      "url": "https://github.com/kelsierbot/pet-party-for-herdr",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "herdr plugin install kelsierbot/pet-party-for-herdr"
+    },
+    {
+      "id": "universal-agent-plugins",
+      "name": "Universal Agent Plugins",
+      "category": "Package Managers",
+      "description": "Cross-agent CLI for discovering, installing, updating, repairing, and removing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with project manifests and lockfiles.",
+      "url": "https://github.com/777genius/universal-agent-plugins",
+      "stars": 20,
+      "crossPlatform": true,
+      "install": "brew install 777genius/agentplugins/agentplugins / npm install -g universal-agent-plugins",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://universal-agent-plugins.com/"
     }
   ]
 }

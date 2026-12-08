@@ -2,11 +2,11 @@
 
 Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 
-**63** entries across **11** categories.
+**66** entries across **11** categories.
 
 ## Categories
 
-- **Claude Code** (18)
+- **Claude Code** (21)
 - **Cross-Tool** (10)
 - **OpenCode** (9)
 - **VS Code AI** (6)
@@ -18,7 +18,7 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 - **Aider** (1)
 - **Hermes Agent** (1)
 
-## All 63 plugins
+## All 66 plugins
 
 | Name                              | Category     | Description                                                                                                                                                                                                     | Source                                                                                                                      | Badges                                                                                                                                                                                                                                                     |
 | --------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -85,6 +85,9 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 | Agentik                           | Claude Code  | Claude Code plugin for the hosted Agentik MCP gateway: 3,500+ third-party tools from 165 providers, each call at the provider's price, with the price shown before each call.                                   | [agent-tool-router/agentik](https://github.com/agent-tool-router/agentik)                                                   | ![Stars](https://img.shields.io/github/stars/agent-tool-router/agentik?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/agent-tool-router/agentik?style=flat)                                                   |
 | Akii: SEO & AI Search Optimizer   | Claude Code  | A free Claude Code plugin that audits sites, checks links, plans content and creates JSON-LD.                                                                                                                   | [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | ![Stars](https://img.shields.io/github/stars/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/akii-technologies-ltd/akii-seo-ai-search-optimizer?style=flat) |
 | OmniForge Launch Audit Plugin     | Codex        | Pre-deploy security, SPF/DKIM/DMARC email DNS, llms.txt citation, and 78-TLD RDAP domain auditor plugin with 4 skills and remote MCP connector.                                                                 | [zColdWater/omniforge-codex-plugin](https://github.com/zColdWater/omniforge-codex-plugin)                                   | ![Stars](https://img.shields.io/github/stars/zColdWater/omniforge-codex-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/zColdWater/omniforge-codex-plugin?style=flat)                                   |
+| Agon                              | Claude Code  | Claude Code plugin for autonomous research: agent loops take a topic to running experiments.                                                                                                                    | [AutoResearch-Factory/Agon](https://github.com/AutoResearch-Factory/Agon)                                                   | ![Stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/Agon?style=flat)                                                   |
+| ScriptKitty                       | Claude Code  | Sets a ScriptKitty bookmark before Claude Code first runs a command or writes a file, so sk back can put the covered folders back to that point. Needs ScriptKitty installed; in testing.                       | [getscriptkitty/scriptkitty-source](https://github.com/getscriptkitty/scriptkitty-source)                                   | ![Stars](https://img.shields.io/github/stars/getscriptkitty/scriptkitty-source?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/getscriptkitty/scriptkitty-source?style=flat)                                   |
+| secuveri for Claude Code          | Claude Code  | Identity and age verification via the hosted secuveri MCP, with integration and workflow skills.                                                                                                                | [secuveri/claude-plugin](https://github.com/secuveri/claude-plugin)                                                         | ![Stars](https://img.shields.io/github/stars/secuveri/claude-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/secuveri/claude-plugin?style=flat)                                                         |
 
 ---
 
