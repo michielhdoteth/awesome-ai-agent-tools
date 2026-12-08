@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**809** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**810** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -143,9 +143,9 @@ Top 5 shown:
 
 ## Tools
 
-111 tools across 15 categories: AI Coding CLIs (25) · Code Analysis (13) · Cloud & DevOps (9) · Formatting & Linting (8) · Package Managers (7) · Agent Training & Eval (7) · Git Utilities (6) · Docker & Containers (5) · API Testing (5) · Terminal Enhancement (5) · Agent Security (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · AI APIs (4)
+112 tools across 15 categories: AI Coding CLIs (25) · Code Analysis (13) · Cloud & DevOps (9) · Formatting & Linting (8) · Package Managers (7) · Agent Training & Eval (7) · Git Utilities (6) · Agent Security (6) · Docker & Containers (5) · API Testing (5) · Terminal Enhancement (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · AI APIs (4)
 
-**[Browse all 111 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
+**[Browse all 112 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
 
 Top 5 shown:
 
