@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 112,
+  "totalTools": 111,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 6
+      "count": 5
     }
   ],
   "tools": [
@@ -1224,21 +1224,6 @@
       "source": "github",
       "sourceType": "official",
       "website": "https://universal-agent-plugins.com/"
-    },
-    {
-      "id": "thumbgate",
-      "name": "ThumbGate",
-      "category": "Agent Security",
-      "description": "Turns a specific agent correction into a testable rule and checks the proposed action before it runs; learned matches warn by default and stricter enforcement is configurable. Not a sandbox, and host coverage varies.",
-      "url": "https://github.com/IgorGanapolsky/ThumbGate",
-      "stars": 34,
-      "crossPlatform": true,
-      "install": "npx thumbgate init",
-      "website": "https://thumbgate.ai",
-      "license": "MIT",
-      "source": "github",
-      "sourceType": "official",
-      "notes": "MIT CLI with paid tiers (7-day trial, then a limited free rule count). npm postinstall prints a trial banner, and a global install refreshes a runtime copy under ~/.thumbgate. `init` writes local git and agent hooks into the current repository. Heavy dependency tree for a CLI (SQLite, LanceDB, Playwright core); run it in a disposable checkout first."
     }
   ]
 }
