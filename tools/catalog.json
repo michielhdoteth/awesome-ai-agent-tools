@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 111,
+  "totalTools": 112,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 5
+      "count": 6
     }
   ],
   "tools": [
@@ -1224,6 +1224,20 @@
       "source": "github",
       "sourceType": "official",
       "website": "https://universal-agent-plugins.com/"
+    },
+    {
+      "id": "browser-use-permission-layer",
+      "name": "Browser use Permission Layer",
+      "category": "Agent Security",
+      "description": "Lets a browser-driving agent's safe steps run and asks a person before steps that pay, send, delete, upload or accept terms. Works with Claude Code hooks, MCP, Playwright and agent-browser.",
+      "url": "https://github.com/49Agents/browser-use-permission-layer",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "pip install \"browser-agent-permissions @ git+https://github.com/49Agents/browser-use-permission-layer@v0.1.0\"",
+      "license": "Unlicense",
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://49agents.com/browser-permission-layer/"
     }
   ]
 }
