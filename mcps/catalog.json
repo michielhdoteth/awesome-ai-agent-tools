@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-08",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Design",
@@ -4782,6 +4782,25 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "shipvet",
+      "name": "shipvet",
+      "category": "Security",
+      "github": "https://github.com/bradley0710/shipvet",
+      "stars": 0,
+      "description": "Zero-dependency local-first pre-flight security, 7-ecosystem slopsquatting, BiDi prompt-injection, MCP config, and CycloneDX 1.5 SBOM scanner with 10 read-only stdio MCP tools",
+      "install": "npx -y shipvet@1.4.0 mcp",
+      "license": "MIT",
+      "verified": true,
+      "tags": [
+        "security",
+        "slopsquatting",
+        "sbom",
+        "secrets",
+        "mcp-security",
+        "static-analysis"
+      ]
     }
   ]
 }
