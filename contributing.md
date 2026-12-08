@@ -333,7 +333,6 @@ Keep generated documentation and metadata maintenance consolidated into maintain
 ## What NOT to Edit
 
 - **readme.md** - Auto-generated from catalog.json files
-- **AGENTS.md** - Only maintainers update this
 
 ## Code of Conduct
 
