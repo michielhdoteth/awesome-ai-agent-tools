@@ -57,6 +57,7 @@ See [contributing.md](contributing.md) for full details. It is also the agent co
 - Skills follow the [SKILL.md open standard](https://agentskills.io)
 - MCP servers follow the [Model Context Protocol](https://modelcontextprotocol.io)
 - All entries are validated by GitHub Actions on PR
+- Apply the inclusion boundaries in `contributing.md` before accepting an entry, and name the failed test when declining one
 
 ## Key Files
 
