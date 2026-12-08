@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Research & Data",
@@ -4782,6 +4782,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "imba-wallet-agent-mcp",
+      "name": "IMBA Wallet Agent MCP",
+      "category": "Finance",
+      "github": "https://github.com/IMBAwallet/agent-mcp",
+      "stars": 0,
+      "description": "Official MIT MCP servers (keyless remote docs at https://imbawallet.com/mcp/docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.",
+      "install": "npx -y @imba_wallet/agent-mcp-docs@0.1.5",
+      "license": "MIT",
+      "verified": false,
+      "source": "https://github.com/IMBAwallet/agent-mcp",
+      "sourceType": "",
+      "lastUpdated": "",
+      "tags": [
+        "payments",
+        "virtual-cards",
+        "esim",
+        "gift-cards",
+        "crypto",
+        "ed25519"
+      ],
+      "notes": ""
     }
   ]
 }
