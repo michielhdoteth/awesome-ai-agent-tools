@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Browser Automation",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Agent Orchestration",
@@ -3634,7 +3634,7 @@
       "id": "cloud-alter-ego",
       "name": "Cloud Alter Ego",
       "category": "AI & Machine Learning",
-      "github": "https://github.com/SebastiaanBoon/cloud-alter-ego",
+      "github": "https://github.com/SebastiaanBoon/alter-ego",
       "stars": 5,
       "description": "Hosted remote MCP connector with OAuth that gives every AI chat your rules, profile, per-project journals and playbooks, kept as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. The server does not store the content. The linked repo is the open source template.",
       "install": "claude mcp add --transport http cloud-alter-ego https://cloudalterego.cafeboon.com/mcp",
@@ -4601,7 +4601,7 @@
       "id": "groundsocial",
       "name": "Groundsocial",
       "category": "Research & Data",
-      "github": "https://github.com/shivanshmehendiratta/groundsocial-mcp",
+      "github": "https://github.com/groundsocial/groundsocial-mcp",
       "stars": 0,
       "description": "Remote MCP server for read-only public data from 77 platforms: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google Search and more.",
       "install": "Remote endpoint: https://api.groundsocial.dev/mcp",
@@ -4643,29 +4643,6 @@
         "x402"
       ],
       "notes": "Remote Streamable HTTP endpoint at https://tolsey.xyz/v1/mcp; the linked repository is the local stdio server (MIT). Free mode needs no setup; paid mode pays per call in USDG over x402 with local spend caps."
-    },
-    {
-      "id": "mcpstamp-check",
-      "name": "McpStamp Check",
-      "category": "Developer Tools",
-      "github": "https://github.com/theluckystrike/mcpstamp-check",
-      "stars": 0,
-      "description": "Open-source CLI, GitHub Action, and remote MCP server that audits any remote MCP endpoint across Claude, ChatGPT, Gemini, and MCP Registry readiness checks and generates README badges.",
-      "install": "claude mcp add --transport http mcpstamp-check https://mcp.zovo.one/stamp/mcp",
-      "license": "MIT",
-      "remote": "streamable-http",
-      "verified": false,
-      "source": "github",
-      "sourceType": "official",
-      "website": "https://www.mcpstamp.com/check/",
-      "lastUpdated": "2026-11-27",
-      "tags": [
-        "remote",
-        "no-auth",
-        "audit",
-        "testing",
-        "mcp-registry"
-      ]
     },
     {
       "id": "genaya-connect",
@@ -5458,6 +5435,29 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://mcp.mint.gg/mcp (registry name gg.mint.mcp/mcp). Tool discovery (initialize and tools/list) is public; account operations use Mint OAuth and generation consumes Mint Credits. Docs: https://mcp.mint.gg/docs"
+    },
+    {
+      "id": "ilook-face-analysis",
+      "name": "iLook Face Analysis",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/harshul1404/ilook-mcp",
+      "stars": 0,
+      "description": "Hosted remote MCP server for privacy-first face analysis of one user-provided photo: face-shape context, symmetry signals, proportions, Golden Ratio phi context, and hairstyle and colour direction. Free, no API key. It does not identify people, create biometric profiles or make medical decisions.",
+      "install": "claude mcp add --transport http ilook https://www.ilook.fit/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.ilook.fit/",
+      "lastUpdated": "2026-11-06",
+      "tags": [
+        "face-analysis",
+        "computer-vision",
+        "image",
+        "remote"
+      ],
+      "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
     }
   ]
 }

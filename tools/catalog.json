@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 26
+      "count": 25
     },
     {
       "name": "Agent Memory",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 5
+      "count": 6
     }
   ],
   "tools": [
@@ -1083,17 +1083,6 @@
       "notes": "Install clones the repository and runs npm install, so the code is not version-pinned at install time."
     },
     {
-      "id": "folkbench-switch",
-      "name": "Folkbench Switch",
-      "category": "AI Coding CLIs",
-      "description": "Desktop app (macOS/Windows, beta) that writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff.",
-      "url": "https://github.com/Folkbench/folkbench",
-      "stars": 3349,
-      "crossPlatform": true,
-      "install": "Download from GitHub Releases (macOS / Windows installers)",
-      "notes": "Writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff. The repository declares no detectable license, so review the source before use."
-    },
-    {
       "id": "checkwash",
       "name": "checkwash",
       "category": "Agent Security",
@@ -1235,6 +1224,21 @@
       "source": "github",
       "sourceType": "official",
       "website": "https://universal-agent-plugins.com/"
+    },
+    {
+      "id": "thumbgate",
+      "name": "ThumbGate",
+      "category": "Agent Security",
+      "description": "Turns a specific agent correction into a testable rule and checks the proposed action before it runs; learned matches warn by default and stricter enforcement is configurable. Not a sandbox, and host coverage varies.",
+      "url": "https://github.com/IgorGanapolsky/ThumbGate",
+      "stars": 34,
+      "crossPlatform": true,
+      "install": "npx thumbgate init",
+      "website": "https://thumbgate.ai",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "MIT CLI with paid tiers (7-day trial, then a limited free rule count). npm postinstall prints a trial banner, and a global install refreshes a runtime copy under ~/.thumbgate. `init` writes local git and agent hooks into the current repository. Heavy dependency tree for a CLI (SQLite, LanceDB, Playwright core); run it in a disposable checkout first."
     }
   ]
 }

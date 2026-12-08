@@ -4,7 +4,7 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 66,
+  "totalPlugins": 65,
   "categories": [
     {
       "name": "Claude Code",
@@ -29,10 +29,6 @@
     {
       "name": "Windsurf",
       "count": 4
-    },
-    {
-      "name": "Aider",
-      "count": 1
     },
     {
       "name": "VS Code AI",
@@ -409,19 +405,6 @@
       "websiteUrl": "https://chrome.google.com/webstore/detail/windsurf",
       "installCommand": "Install from Chrome Web Store",
       "license": "MIT"
-    },
-    {
-      "id": "aider-composer",
-      "name": "Aider Composer",
-      "category": "Aider",
-      "platform": "Aider",
-      "stars": 451,
-      "installs": null,
-      "description": "VS Code extension for Aider AI pair programming by lee88688",
-      "websiteUrl": null,
-      "installCommand": "code --install-extension lee88688.aider-composer",
-      "license": "MIT",
-      "github": "https://github.com/lee88688/aider-composer"
     },
     {
       "id": "kilo-code-ext",
