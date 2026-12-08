@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "lastUpdated": "2026-12-08",
+  "totalSkills": 114,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Design",
@@ -2146,6 +2146,22 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "source": "heygen-com/hyperframes",
+      "category": "Content",
+      "description": "Makes and edits videos as HTML, CSS and GSAP compositions and renders them to MP4 with the HyperFrames CLI: launch films, explainers, captions and motion graphics.",
+      "install": "npx skills add heygen-com/hyperframes --skill hyperframes",
+      "license": "Apache-2.0",
+      "tags": [
+        "video",
+        "hyperframes",
+        "html",
+        "gsap",
+        "motion-graphics"
       ]
     }
   ]
