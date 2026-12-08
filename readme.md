@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**762** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**811** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -27,9 +27,9 @@ Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI to
 
 ## Skills
 
-113 skills across 9 categories: Development (33) · Productivity (21) · Design (13) · Content (11) · DevOps (9) · Marketing (9) · Data (8) · Testing (6) · Security (3)
+119 skills across 9 categories: Development (34) · Productivity (22) · Design (14) · Content (13) · Marketing (10) · DevOps (9) · Data (8) · Testing (6) · Security (3)
 
-**[Browse all 113 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
+**[Browse all 119 skills in skills/](skills/)** · [catalog.json](skills/catalog.json)
 
 Top 5 shown:
 
@@ -43,9 +43,9 @@ Top 5 shown:
 
 ## MCPs
 
-236 mcps across 20 categories: Research & Data (33) · Developer Tools (27) · Search (20) · Communication (17) · Agent Orchestration (17) · Marketing (16) · AI & Machine Learning (15) · Design (14) · Security (12) · Finance (10) · Browser Automation (9) · Databases (9) · DevOps (8) · Monitoring (8) · Official Reference (6) · Cloud Platforms (6) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
+266 mcps across 20 categories: Research & Data (37) · Developer Tools (32) · Search (22) · Communication (21) · Marketing (19) · AI & Machine Learning (18) · Agent Orchestration (18) · Design (16) · Security (14) · Finance (12) · Browser Automation (10) · Databases (9) · DevOps (9) · Monitoring (8) · Official Reference (6) · Cloud Platforms (6) · Blockchain (4) · Mobile (3) · Data Engineering (1) · Travel (1)
 
-**[Browse all 236 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
+**[Browse all 266 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 
 Top 5 shown:
 
@@ -107,9 +107,9 @@ Top 5 shown:
 
 ## Plugins
 
-63 plugins across 11 categories: Claude Code (18) · Cross-Tool (10) · OpenCode (9) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Codex (2) · Aider (1) · Hermes Agent (1)
+66 plugins across 11 categories: Claude Code (21) · Cross-Tool (10) · OpenCode (9) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Codex (2) · Aider (1) · Hermes Agent (1)
 
-**[Browse all 63 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
+**[Browse all 66 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
 
 Top 5 shown:
 
@@ -139,9 +139,9 @@ Top 5 shown:
 
 ## Tools
 
-102 tools across 15 categories: AI Coding CLIs (23) · Code Analysis (13) · Formatting & Linting (8) · Cloud & DevOps (7) · Agent Training & Eval (7) · Git Utilities (6) · Package Managers (6) · Docker & Containers (5) · API Testing (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · Terminal Enhancement (4) · AI APIs (3) · Agent Security (3)
+112 tools across 15 categories: AI Coding CLIs (26) · Code Analysis (13) · Cloud & DevOps (9) · Formatting & Linting (8) · Package Managers (7) · Agent Training & Eval (7) · Git Utilities (6) · Docker & Containers (5) · API Testing (5) · Terminal Enhancement (5) · Agent Security (5) · Agent Memory (4) · Database CLIs (4) · Monitoring (4) · AI APIs (4)
 
-**[Browse all 102 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
+**[Browse all 112 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
 
 Top 5 shown:
 

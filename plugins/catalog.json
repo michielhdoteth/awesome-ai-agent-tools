@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 63,
+  "totalPlugins": 66,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 18
+      "count": 21
     },
     {
       "name": "Codex",
@@ -849,6 +849,52 @@
       "license": "MIT",
       "github": "https://github.com/zColdWater/omniforge-codex-plugin",
       "sourceType": "community"
+    },
+    {
+      "id": "agon",
+      "name": "Agon",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 57,
+      "description": "Claude Code plugin for autonomous research: agent loops take a topic to running experiments.",
+      "websiteUrl": "https://haizhaoyang.github.io/research/autoresearch.html",
+      "installCommand": "git clone https://github.com/AutoResearch-Factory/Agon.git\ngit clone https://github.com/AutoResearch-Factory/agon-artifacts.git\ncd agon-artifacts && claude --plugin-dir ../Agon --dangerously-skip-permissions",
+      "license": "MIT",
+      "github": "https://github.com/AutoResearch-Factory/Agon",
+      "sourceType": "official",
+      "lastUpdated": "2026-11-30",
+      "notes": "Loops run unattended with --dangerously-skip-permissions. Run it on a separate machine, container, or user account."
+    },
+    {
+      "id": "scriptkitty",
+      "name": "ScriptKitty",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 0,
+      "installs": null,
+      "description": "Sets a ScriptKitty bookmark before Claude Code first runs a command or writes a file, so sk back can put the covered folders back to that point. Needs ScriptKitty installed; in testing.",
+      "websiteUrl": "https://sk.scriptkitty.info",
+      "installCommand": "/plugin marketplace add getscriptkitty/scriptkitty-source && /plugin install scriptkitty@scriptkitty",
+      "license": "Apache-2.0",
+      "github": "https://github.com/getscriptkitty/scriptkitty-source",
+      "sourceType": "community"
+    },
+    {
+      "id": "secuveri",
+      "name": "secuveri for Claude Code",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 0,
+      "description": "Identity and age verification via the hosted secuveri MCP, with integration and workflow skills.",
+      "websiteUrl": "https://secuveri.com/docs",
+      "installCommand": "/plugin marketplace add secuveri/claude-plugin\n/plugin install secuveri@secuveri",
+      "license": "MIT",
+      "github": "https://github.com/secuveri/claude-plugin",
+      "source": "github",
+      "sourceType": "official",
+      "endpoint": "https://mcp.secuveri.com/mcp",
+      "lastUpdated": "2026-12-08",
+      "notes": "The plugin is MIT; the hosted service (EU-hosted in Vienna) is not open source. secuveri account required (OAuth sign-in); sandbox sessions are free. No hooks or telemetry."
     }
   ]
 }
