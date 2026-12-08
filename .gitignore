@@ -4,6 +4,10 @@
 .cursor/
 .windsurf/
 
+# Maintainer runbook and scratch space (private, not for repo)
+AGENTS.md
+.workspace/
+
 # Environment files
 .env
 .env.local
