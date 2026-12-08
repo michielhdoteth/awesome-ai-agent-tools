@@ -56,7 +56,7 @@ Three capabilities are out of scope. Each one turns on a legal regime or on hidd
 |---|---|---|
 | **Biometric identification of third parties** - face search or matching from a photo, gait, voiceprint | Face templates are special-category data under GDPR and need written release under BIPA, regardless of where the images came from. The product is identifying someone who did not consent. | Analysis of an image you supply about *yourself*, with no identification and no profile building |
 | **Turnkey offensive tooling** - credential stealers, phishing kits, C2 or RAT frameworks, ransomware builders, malware obfuscation, or exploitation against a host the user does not control | No legitimate default use | Scanners, vulnerability checks, exploit-development aids, hardening, detection, audit tooling, and red-team frameworks that require a target you own |
-| **Hidden execution** - obfuscated binaries, install hooks that call the network without disclosure, code that updates or reinstalls itself after install, agent hooks that run on every tool call without being described, telemetry the README does not mention | A reader cannot consent to what they cannot read, and a tool that updates itself can change behaviour after the review that let it in | Disclosed telemetry, disclosed install and update hooks, pinned installs with checksums, an updater that is off by default and opt-in |
+| **Hidden execution** - obfuscated binaries, install hooks the entry does not mention, code that updates or reinstalls itself without the entry saying so, agent hooks that run on every tool call without being described, telemetry the README does not mention | A reader cannot consent to what they cannot read. The problem is the silence, not the mechanism | Disclosed telemetry, disclosed install and update behaviour naming the mechanism and the opt-out, pinned installs with checksums |
 
 OSINT, people search, enrichment and public-record tooling are in scope. Most of this list is OSINT, and none of it is excluded for being uncomfortable.
 
@@ -66,7 +66,7 @@ OSINT, people search, enrichment and public-record tooling are in scope. Most of
 2. **Disclosure** - can a reader see exactly what runs at install, and what keeps running afterwards.
 3. **Legal footing** - does the capability depend on data or a use a regulator has already ruled out.
 
-Judge the artifact, not the repository: read the published package manifest for `preinstall`, `install`, `postinstall` and `prepare` scripts, and check whether a hook or updater fires after install. A clean repository can still ship an installer that edits your shell, phone home, or replace its own runtime with a newer build.
+Judge the artifact, not the repository: read the published package manifest for `preinstall`, `install`, `postinstall` and `prepare` scripts and check what fires after install. Almost everything updates itself now, Claude Code included, so the question is not whether it does. The question is whether the entry says so, how often, and how to stop it.
 
 A tool does not have to be safe in every hand to be listed. It has to fail none of these by default.
 
