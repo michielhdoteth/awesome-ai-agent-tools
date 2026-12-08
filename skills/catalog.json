@@ -4,23 +4,23 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "totalSkills": 119,
   "categories": [
     {
       "name": "Development",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Productivity",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Content",
-      "count": 11
+      "count": 13
     },
     {
       "name": "Design",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Testing",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Data",
@@ -2146,6 +2146,100 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "imagera-media",
+      "name": "Imagera",
+      "source": "alexadams6ix/imagera-skills",
+      "category": "Content",
+      "description": "Image, video, voice and music generation through the hosted Imagera MCP server, with skills for product photos, ads and reels; paid account required.",
+      "install": "npx skills add alexadams6ix/imagera-skills",
+      "license": "MIT",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "mcp",
+        "content"
+      ]
+    },
+    {
+      "id": "xbox-codemode",
+      "name": "Xbox Code Mode",
+      "source": "0xBreadguy/xbox-codemode",
+      "category": "Development",
+      "description": "Workflow skill for using xbox-codemode (search and execute) across Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab REST APIs.",
+      "install": "npx skills add 0xBreadguy/xbox-codemode --skill xbox-codemode",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "xbox",
+        "gdk",
+        "playfab",
+        "gamedev",
+        "mcp"
+      ]
+    },
+    {
+      "id": "cinematic-ui",
+      "name": "Cinematic UI",
+      "source": "akseolabs-seo/cinematic-ui",
+      "category": "Design",
+      "description": "Plans a website like a film: casts a director and a reference film, writes a shot list per section, builds on a scroll-driven kit and screens the rendered frames.",
+      "install": "git clone https://github.com/akseolabs-seo/cinematic-ui ~/.claude/skills/cinematic-ui",
+      "license": "MIT",
+      "tags": [
+        "design",
+        "frontend",
+        "landing-page",
+        "gsap",
+        "web-design"
+      ]
+    },
+    {
+      "id": "seo-coach",
+      "name": "SEO Coach",
+      "source": "akseolabs-seo/seo-coach",
+      "category": "Marketing",
+      "description": "Teaches beginners SEO on their own website one verified step at a time and checks changes against Search Console data, without paid SEO tools.",
+      "install": "git clone https://github.com/akseolabs-seo/seo-coach ~/.claude/skills/seo-coach",
+      "license": "MIT",
+      "tags": [
+        "seo",
+        "marketing",
+        "search-console",
+        "education"
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "source": "heygen-com/hyperframes",
+      "category": "Content",
+      "description": "Makes and edits videos as HTML, CSS and GSAP compositions and renders them to MP4 with the HyperFrames CLI: launch films, explainers, captions and motion graphics.",
+      "install": "npx skills add heygen-com/hyperframes --skill hyperframes",
+      "license": "Apache-2.0",
+      "tags": [
+        "video",
+        "hyperframes",
+        "html",
+        "gsap",
+        "motion-graphics"
+      ]
+    },
+    {
+      "id": "solaris-chief-of-staff",
+      "name": "Solaris Chief of Staff",
+      "source": "Shaisolaris/solaris-dev-shop",
+      "category": "Productivity",
+      "description": "Runs deterministic intake and emits one bounded assignment or a genuine escalation. Does not perform specialist work.",
+      "license": "MIT",
+      "local": false,
+      "tags": [
+        "intake",
+        "assignment",
+        "control-plane"
       ]
     }
   ]
