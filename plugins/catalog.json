@@ -841,12 +841,12 @@
       "stars": 57,
       "description": "Claude Code plugin for autonomous research: agent loops take a topic to running experiments.",
       "websiteUrl": "https://haizhaoyang.github.io/research/autoresearch.html",
-      "installCommand": "git clone https://github.com/AutoResearch-Factory/Agon.git\ngit clone https://github.com/AutoResearch-Factory/agon-artifacts.git\ncd agon-artifacts && claude --plugin-dir ../Agon --dangerously-skip-permissions",
+      "installCommand": "git clone https://github.com/AutoResearch-Factory/Agon.git\ngit clone https://github.com/AutoResearch-Factory/agon-artifacts.git\ncd agon-artifacts && claude --plugin-dir ../Agon",
       "license": "MIT",
       "github": "https://github.com/AutoResearch-Factory/Agon",
       "sourceType": "official",
       "lastUpdated": "2026-11-30",
-      "notes": "Loops run unattended with --dangerously-skip-permissions. Run it on a separate machine, container, or user account."
+      "notes": "The autoresearch loops only run with --dangerously-skip-permissions, which turns off every approval; add that flag yourself and only on a separate machine, container or user account. The plugin registers PostToolUse, SessionStart, Stop and UserPromptSubmit hooks that rewrite rate-limit output and auto-continue sessions."
     },
     {
       "id": "scriptkitty",
