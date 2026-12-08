@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 113,
+  "totalSkills": 114,
   "categories": [
     {
       "name": "Development",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Productivity",
@@ -2146,6 +2146,21 @@
         "dns",
         "dmarc",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "sightradar-face-recognition",
+      "name": "SightRadar Face Recognition Skills",
+      "source": "sightradar-hq/sightradar-skills",
+      "category": "Development",
+      "description": "Seven skills for the SightRadar face recognition API: find a person's photos from one selfie, compare two faces, detect faces, bulk-index galleries, delete face data and migrate off AWS Rekognition; needs a SightRadar API key (paid per photo, free starting credit).",
+      "install": "npx skills add sightradar-hq/sightradar-skills",
+      "license": "MIT",
+      "tags": [
+        "face-recognition",
+        "computer-vision",
+        "image-search",
+        "api"
       ]
     }
   ]
