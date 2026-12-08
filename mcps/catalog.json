@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Browser Automation",
@@ -4782,6 +4782,23 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "fileshare-pro",
+      "name": "FileShare Pro",
+      "category": "Developer Tools",
+      "github": "https://file-share-pro.com",
+      "stars": 0,
+      "description": "Publishes HTML files and AI-made pages as share links, replaces a page in place, and reads reviewer comments back to the agent. Official registry id com.fileproapp/filesharepro.",
+      "install": "Remote MCP https://fileproapp.com/mcp (streamable HTTP, OAuth)",
+      "license": "N/A",
+      "verified": true,
+      "tags": [
+        "html-hosting",
+        "sharing",
+        "feedback",
+        "remote-mcp"
+      ]
     }
   ]
 }
