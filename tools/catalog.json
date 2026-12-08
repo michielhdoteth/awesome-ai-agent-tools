@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 112,
+  "totalTools": 113,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 6
+      "count": 7
     }
   ],
   "tools": [
@@ -1238,6 +1238,21 @@
       "source": "github",
       "sourceType": "community",
       "website": "https://49agents.com/browser-permission-layer/"
+    },
+    {
+      "id": "thumbgate",
+      "name": "ThumbGate",
+      "category": "Agent Security",
+      "description": "Turns a specific agent correction into a testable rule and checks the proposed action before it runs; learned matches warn by default and stricter enforcement is configurable. Not a sandbox, and host coverage varies.",
+      "url": "https://github.com/IgorGanapolsky/ThumbGate",
+      "stars": 34,
+      "crossPlatform": true,
+      "install": "npx thumbgate init",
+      "website": "https://thumbgate.ai",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
     }
   ]
 }

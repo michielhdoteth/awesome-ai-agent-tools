@@ -2,7 +2,7 @@
 
 Essential CLI tools and utilities that enhance AI coding agent capabilities
 
-**112** entries across **15** categories.
+**113** entries across **15** categories.
 
 ## Categories
 
@@ -12,8 +12,8 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 - **Formatting & Linting** (8)
 - **Package Managers** (7)
 - **Agent Training & Eval** (7)
+- **Agent Security** (7)
 - **Git Utilities** (6)
-- **Agent Security** (6)
 - **Docker & Containers** (5)
 - **API Testing** (5)
 - **Terminal Enhancement** (5)
@@ -22,7 +22,7 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 - **Monitoring** (4)
 - **AI APIs** (4)
 
-## All 112 tools
+## All 113 tools
 
 | Name                         | Category              | Description                                                                                                                                                                                                                          | Source                                                                                                            | Badges                                                                                                                                                                                                                                           |
 | ---------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -138,6 +138,7 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 | Pet Party for Herdr          | Terminal Enhancement  | Terminal-only Herdr TUI add-on with pixel pets, live tab names, agent log, and model slots.                                                                                                                                          | [kelsierbot/pet-party-for-herdr](https://github.com/kelsierbot/pet-party-for-herdr)                               | ![Stars](https://img.shields.io/github/stars/kelsierbot/pet-party-for-herdr?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/kelsierbot/pet-party-for-herdr?style=flat)                               |
 | Universal Agent Plugins      | Package Managers      | Cross-agent CLI for discovering, installing, updating, repairing, and removing Agent Plugins 1.0, Skills, and MCP across 20+ coding agents, with project manifests and lockfiles.                                                    | [777genius/universal-agent-plugins](https://github.com/777genius/universal-agent-plugins)                         | ![Stars](https://img.shields.io/github/stars/777genius/universal-agent-plugins?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/777genius/universal-agent-plugins?style=flat)                         |
 | Browser use Permission Layer | Agent Security        | Lets a browser-driving agent's safe steps run and asks a person before steps that pay, send, delete, upload or accept terms. Works with Claude Code hooks, MCP, Playwright and agent-browser.                                        | [49Agents/browser-use-permission-layer](https://github.com/49Agents/browser-use-permission-layer)                 | ![Stars](https://img.shields.io/github/stars/49Agents/browser-use-permission-layer?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/49Agents/browser-use-permission-layer?style=flat)                 |
+| ThumbGate                    | Agent Security        | Turns a specific agent correction into a testable rule and checks the proposed action before it runs; learned matches warn by default and stricter enforcement is configurable. Not a sandbox, and host coverage varies.             | [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate)                                           | ![Stars](https://img.shields.io/github/stars/IgorGanapolsky/ThumbGate?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/IgorGanapolsky/ThumbGate?style=flat)                                           |
 
 ---
 
