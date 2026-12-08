@@ -46,6 +46,34 @@ This repo uses a catalog-first workflow so counts stay consistent:
 | **Tools** | `tools/catalog.json` | CLI utilities that enhance agent capabilities |
 | **Claude Code Mods** | `mods/catalog.json` | Claude Code mods: plugins that customize behavior or interface |
 
+### What We Do Not Accept
+
+We check three things before an entry goes in: the project is real and live, the licence is stated, and installing it does not run code you could not read. We do not test whether a tool is lawful where you live, and we do not audit every dependency. Passing those checks is a catalog signal, not a security audit or an endorsement.
+
+Three capabilities are out of scope. Each one turns on a legal regime or on hidden execution, not on taste.
+
+| Out of scope | Why | What still gets in |
+|---|---|---|
+| **Biometric identification of third parties** - face search or matching from a photo, gait, voiceprint | Face templates are special-category data under GDPR and need written release under BIPA, regardless of where the images came from. The product is identifying someone who did not consent. | Analysis of an image you supply about *yourself*, with no identification and no profile building |
+| **Turnkey offensive tooling** - credential stealers, phishing kits, C2 or RAT frameworks, ransomware builders, malware obfuscation, or exploitation against a host the user does not control | No legitimate default use | Scanners, vulnerability checks, exploit-development aids, hardening, detection, audit tooling, and red-team frameworks that require a target you own |
+| **Hidden execution at install** - obfuscated binaries, install hooks that call the network without disclosure, telemetry the README does not mention | A reader cannot consent to what they cannot read | Disclosed telemetry, disclosed postinstall hooks, pinned installs with checksums |
+
+OSINT, people search, enrichment and public-record tooling are in scope. Most of this list is OSINT, and none of it is excluded for being uncomfortable.
+
+#### How an entry is judged
+
+1. **Primary purpose** - what it does by default, not what the README says it is for.
+2. **Disclosure** - can a reader see exactly what runs at install.
+3. **Legal footing** - does the capability depend on data or a use a regulator has already ruled out.
+
+A tool does not have to be safe in every hand to be listed. It has to fail none of these by default.
+
+If an entry is declined you get the specific test it failed and the change that would pass it. Nobody is declined for the category they work in; they are declined for the capability the entry ships.
+
+This list takes sponsors. A sponsorship is disclosed and does not affect which entries are accepted.
+
+**Existing entries.** If something already listed turns out to fall outside these boundaries, it is removed in the next maintenance pass with a note, not grandfathered in.
+
 ### Entry Format
 
 Each catalog has its own schema. **The most reliable approach: copy an existing entry from the target `catalog.json` and modify it.**
@@ -100,6 +128,7 @@ Per-catalog link fields:
 - **Honest description** - No marketing fluff, just what it does
 - **Proper attribution** - Source and sourceType required
 - **Runnable extensions** - Mods execute with Claude Code access; include compatibility and install details, and never imply that listing is a security audit
+- **In scope** - The entry is not one of the three excluded capabilities in "What We Do Not Accept"
 
 ### Validation
 
