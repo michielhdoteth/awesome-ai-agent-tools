@@ -4788,7 +4788,7 @@
       "name": "Pipeyield",
       "category": "Marketing",
       "github": "https://github.com/Pipeyield/pipeyield-review",
-      "website": "https://pipeyield.com",
+      "website": "https://pipeyield.com?utm_source=directory&utm_content=michielhdoteth",
       "stars": 0,
       "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
       "install": "Remote endpoint: https://app.pipeyield.com/mcp (streamable HTTP, OAuth sign-in)",
