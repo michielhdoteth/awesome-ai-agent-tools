@@ -4785,7 +4785,7 @@
       "github": "https://github.com/caelum0x/cred402",
       "stars": 0,
       "description": "Credit scoring and reputation for autonomous AI agents: register agents, settle x402 micropayments, and draw/repay on-chain credit lines via 78 stdio MCP tools.",
-      "install": "npx tsx mcp/server.ts",
+      "install": "git clone https://github.com/caelum0x/cred402 && cd cred402 && npm install && npx tsx mcp/server.ts",
       "license": "Apache-2.0",
       "verified": false,
       "source": "github",
@@ -4821,7 +4821,7 @@
         "local",
         "stdio"
       ],
-      "notes": "Linux only, Python 3.12+ standard library. Needs a roster.toml and the mz-relay launcher on PATH (see README Quick start). Codex config is printed by `mz-relay snippet codex`; Pi and OpenCode adapters install with `mz-relay install pi|opencode`. Installs from the repository's default branch (unpinned)."
+      "notes": "Linux only, Python 3.12+ standard library. Needs a roster.toml and the mz-relay launcher on PATH (see README Quick start). Codex config is printed by `mz-relay snippet codex`; Pi and OpenCode adapters install with `mz-relay install pi|opencode`. Installs from the repository's default branch (unpinned). The SessionStart and Stop hooks are configured with an 86400-second timeout and asyncRewake, so a wedged relay daemon can hold a session open for a day."
     },
     {
       "id": "mcp-ip2location-io",
@@ -5127,7 +5127,8 @@
         "funding",
         "apify",
         "remote-mcp"
-      ]
+      ],
+      "notes": "The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Unofficial Apify actor, not a Crunchbase product."
     },
     {
       "id": "kunavo-mcp",
@@ -5390,7 +5391,7 @@
         "pdf",
         "data"
       ],
-      "notes": "Remote Streamable HTTP MCP endpoint at https://allai-api.allaihq.workers.dev/mcp. 3 free calls a day, then one-time prepaid credits or x402 in USDC on Base. The repository holds client configs and docs (MIT); the server is hosted. Official MCP Registry name: com.allaiforms/allai-api. Submitted by All AI LLC (affiliated). Contact: ops@allaiforms.com."
+      "notes": "Remote Streamable HTTP MCP endpoint at https://allai-api.allaihq.workers.dev/mcp. 3 free calls a day, then one-time prepaid credits or x402 in USDC on Base. The repository holds client configs and docs (MIT); the server is hosted. Official MCP Registry name: com.allaiforms/allai-api. Submitted by All AI LLC (affiliated). Contact: ops@allaiforms.com. Hosted on *.workers.dev and the MCP registry record is self-published, so the operator identity is unverified."
     },
     {
       "id": "fileshare-pro",
@@ -5410,7 +5411,8 @@
       "website": "https://file-share-pro.com",
       "sourceType": "official",
       "remote": "streamable-http",
-      "lastUpdated": "2026-12-08"
+      "lastUpdated": "2026-12-08",
+      "notes": "No public source repository; the site is the product. license reads Unknown because none is published. The repository the PR linked was the marketing site, not a server implementation."
     },
     {
       "id": "mint",
