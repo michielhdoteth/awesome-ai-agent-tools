@@ -25,10 +25,6 @@ Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI to
 - [Tools](#tools)
 - [Claude Code Mods](#claude-code-mods)
 
-## Sponsor
-
-This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
-
 ## Skills
 
 118 skills across 9 categories: Development (34) · Productivity (21) · Design (14) · Content (13) · Marketing (10) · DevOps (9) · Data (8) · Testing (6) · Security (3)
@@ -168,6 +164,10 @@ Top 5 shown:
 | Name                                 | Description                                                                                                                                                                  | Source                             |
 | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
 | VibeShield Secret-Leak Guardrail Mod | Zero-network Claude Code function-hooks mod that blocks writing secrets into NEXT_PUBLIC_/VITE_ client variables, hardcoded live keys in frontend bundles, and git add .env. | `zColdWater/vibeshield-claude-mod` |
+
+## Sponsor
+
+This project is supported by [1Lookup](https://www.1lookup.io), providing phone and email lookup and validation tools, including an MCP server for agent workflows.
 
 ## Contributing
 
