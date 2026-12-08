@@ -2,12 +2,12 @@
 
 Reusable AI agent skills following the SKILL.md standard
 
-**119** entries across **9** categories.
+**118** entries across **9** categories.
 
 ## Categories
 
 - **Development** (34)
-- **Productivity** (22)
+- **Productivity** (21)
 - **Design** (14)
 - **Content** (13)
 - **Marketing** (10)
@@ -16,7 +16,7 @@ Reusable AI agent skills following the SKILL.md standard
 - **Testing** (6)
 - **Security** (3)
 
-## All 119 skills
+## All 118 skills
 
 | Name                                             | Category     | Description                                                                                                                                                                                               | Source                                                                                                          | Badges                                                                                                                                                                                                                                         |
 | ------------------------------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -138,7 +138,6 @@ Reusable AI agent skills following the SKILL.md standard
 | Cinematic UI                                     | Design       | Plans a website like a film: casts a director and a reference film, writes a shot list per section, builds on a scroll-driven kit and screens the rendered frames.                                        | [akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui)                                     | ![Stars](https://img.shields.io/github/stars/akseolabs-seo/cinematic-ui?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/akseolabs-seo/cinematic-ui?style=flat)                                     |
 | SEO Coach                                        | Marketing    | Teaches beginners SEO on their own website one verified step at a time and checks changes against Search Console data, without paid SEO tools.                                                            | [akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)                                           | ![Stars](https://img.shields.io/github/stars/akseolabs-seo/seo-coach?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/akseolabs-seo/seo-coach?style=flat)                                           |
 | HyperFrames                                      | Content      | Makes and edits videos as HTML, CSS and GSAP compositions and renders them to MP4 with the HyperFrames CLI: launch films, explainers, captions and motion graphics.                                       | `heygen-com/hyperframes`                                                                                        | ![Stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/heygen-com/hyperframes?style=flat)                                             |
-| Solaris Chief of Staff                           | Productivity | Runs deterministic intake and emits one bounded assignment or a genuine escalation. Does not perform specialist work.                                                                                     | [Shaisolaris/solaris-dev-shop](https://github.com/Shaisolaris/solaris-dev-shop)                                 | ![Stars](https://img.shields.io/github/stars/Shaisolaris/solaris-dev-shop?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Shaisolaris/solaris-dev-shop?style=flat)                                 |
 
 ---
 

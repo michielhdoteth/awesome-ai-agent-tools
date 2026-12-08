@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 119,
+  "totalSkills": 118,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Content",
@@ -2226,20 +2226,6 @@
         "html",
         "gsap",
         "motion-graphics"
-      ]
-    },
-    {
-      "id": "solaris-chief-of-staff",
-      "name": "Solaris Chief of Staff",
-      "source": "Shaisolaris/solaris-dev-shop",
-      "category": "Productivity",
-      "description": "Runs deterministic intake and emits one bounded assignment or a genuine escalation. Does not perform specialist work.",
-      "license": "MIT",
-      "local": false,
-      "tags": [
-        "intake",
-        "assignment",
-        "control-plane"
       ]
     }
   ]

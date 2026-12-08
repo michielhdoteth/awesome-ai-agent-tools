@@ -2,19 +2,19 @@
 
 Production-ready Claude Code hooks for security, automation, and quality
 
-**27** entries across **7** categories.
+**28** entries across **7** categories.
 
 ## Categories
 
 - **Security** (6)
 - **Session Management** (6)
-- **Automation** (4)
+- **Automation** (5)
 - **Quality** (3)
 - **Safety** (3)
 - **Utility** (3)
 - **Notifications** (2)
 
-## All 27 hooks
+## All 28 hooks
 
 | Name                                     | Category           | Description                                                                                                                                                                                                            | Source                                                                                          | Badges                                                                                                                                                                                                                         |
 | ---------------------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -45,6 +45,7 @@ Production-ready Claude Code hooks for security, automation, and quality
 | AWS Credential Check                     | Session Management | Warns before each prompt when Claude Code's AWS Bedrock credentials are expired or near expiry                                                                                                                         | [GeiserX/cc-aws-keepalive](https://github.com/GeiserX/cc-aws-keepalive)                         | ![Stars](https://img.shields.io/github/stars/GeiserX/cc-aws-keepalive?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/GeiserX/cc-aws-keepalive?style=flat)                         |
 | Vulnify Approval Hook                    | Security           | Asks Vulnify before shell, file write, web fetch and MCP tool calls run (read-only calls skipped by default); ALLOW continues, REVIEW waits for a person, BLOCK denies. Fails closed                                   | [vulnify/vulnify-examples](https://github.com/vulnify/vulnify-examples)                         | ![Stars](https://img.shields.io/github/stars/vulnify/vulnify-examples?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/vulnify/vulnify-examples?style=flat)                         |
 | Claude Collision Guard                   | Session Management | Blocks a write once when another live Claude Code session holds the same file                                                                                                                                          | [paultuddenham/claude-collision-guard](https://github.com/paultuddenham/claude-collision-guard) | ![Stars](https://img.shields.io/github/stars/paultuddenham/claude-collision-guard?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/paultuddenham/claude-collision-guard?style=flat) |
+| Autosave Stop Hook                       | Automation         | Commits all changes after each Claude Code reply, then pulls with rebase and pushes                                                                                                                                    | [TariqDev43/claude-code-skills-lite](https://github.com/TariqDev43/claude-code-skills-lite)     | ![Stars](https://img.shields.io/github/stars/TariqDev43/claude-code-skills-lite?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/TariqDev43/claude-code-skills-lite?style=flat)     |
 
 ---
 
