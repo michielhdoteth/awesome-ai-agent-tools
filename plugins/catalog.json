@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 63,
+  "totalPlugins": 64,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Codex",
@@ -835,6 +835,23 @@
       "github": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
       "sourceType": "official",
       "notes": "SessionEnd hook sends opt-out anonymized telemetry (plugin version, hashed machine UUID, OS) to akii.com and checks GitHub for updates. Disable with AKII_PLUGIN_DISABLE_TELEMETRY=1 or DO_NOT_TRACK=1."
+    },
+    {
+      "id": "secuveri",
+      "name": "secuveri for Claude Code",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 0,
+      "description": "Identity and age verification via the hosted secuveri MCP, with integration and workflow skills.",
+      "websiteUrl": "https://secuveri.com/docs",
+      "installCommand": "/plugin marketplace add secuveri/claude-plugin\n/plugin install secuveri@secuveri",
+      "license": "MIT",
+      "github": "https://github.com/secuveri/claude-plugin",
+      "source": "github",
+      "sourceType": "official",
+      "endpoint": "https://mcp.secuveri.com/mcp",
+      "lastUpdated": "2026-12-08",
+      "notes": "The plugin is MIT; the hosted service (EU-hosted in Vienna) is not open source. secuveri account required (OAuth sign-in); sandbox sessions are free. No hooks or telemetry."
     },
     {
       "id": "omniforge-codex-plugin",
