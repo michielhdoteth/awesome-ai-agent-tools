@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-11-01",
-  "totalPlugins": 65,
+  "lastUpdated": "2026-12-09",
+  "totalPlugins": 66,
   "categories": [
     {
       "name": "Claude Code",
@@ -16,7 +16,7 @@
     },
     {
       "name": "OpenCode",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Cursor",
@@ -257,6 +257,18 @@
       "websiteUrl": "https://github.com/AuroraAeon/opencode-stay-awake",
       "installCommand": "opencode plugin add opencode-stay-awake",
       "license": "MIT"
+    },
+    {
+      "id": "autocode",
+      "name": "Autocode",
+      "category": "OpenCode",
+      "platform": "OpenCode",
+      "stars": 3,
+      "installs": null,
+      "description": "Self-hosted server and OpenCode 2 plugin for long-running agents: wakes on a schedule or when idle, per-agent cost caps, messages and locks across machines, and an Inbox for the owner's decisions",
+      "websiteUrl": "https://github.com/myurasov/Autocode",
+      "installCommand": "curl -fsSL https://github.com/myurasov/Autocode/releases/latest/download/autocode-linux-x64.tar.gz | tar -xz autocode && ./autocode install --id home && ~/.autocode/bin/autocode plugin install --url http://127.0.0.1:4848 --server-id home --consumer-token-file ~/.autocode/consumer.token",
+      "license": "Apache-2.0"
     },
     {
       "id": "cursor-directory",
