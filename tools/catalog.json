@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 114,
+  "totalTools": 115,
   "categories": [
     {
       "name": "Code Analysis",
@@ -44,7 +44,7 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
@@ -1263,6 +1263,19 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
       "license": "MIT",
       "source": "github",
       "sourceType": "community"

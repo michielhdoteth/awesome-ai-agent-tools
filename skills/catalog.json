@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 118,
+  "totalSkills": 119,
   "categories": [
     {
       "name": "Development",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Productivity",
@@ -2226,6 +2226,22 @@
         "html",
         "gsap",
         "motion-graphics"
+      ]
+    },
+    {
+      "id": "skill-blindspot",
+      "name": "Skill Blindspot",
+      "source": "emptygpt/skill-blindspot",
+      "category": "Development",
+      "description": "Audits an agent skill for missing stages using sourced domain maps and a trace of step outputs, with evidence for each finding.",
+      "install": "npx skills add emptygpt/skill-blindspot --skill blindspot",
+      "license": "MIT",
+      "tags": [
+        "agent-skills",
+        "audit",
+        "quality",
+        "workflow",
+        "domain-coverage"
       ]
     }
   ]
