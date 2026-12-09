@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-09",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Design",
@@ -5460,6 +5460,33 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "veille",
+      "name": "Veille",
+      "category": "Security",
+      "github": "https://github.com/veilleio/veille-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Veille fraud prevention API: email, phone, IP, domain, VAT and IBAN checks",
+      "install": "claude mcp add --transport http veille https://mcp.veille.io/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @veilleio/mcp (VEILLE_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.veille.io",
+      "npmPackage": "@veilleio/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "fraud-prevention",
+        "email-validation",
+        "ip-reputation",
+        "vat",
+        "iban",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.veille.io/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools: email validation with a 0-100 risk score and an SMTP deliverability check, domain checks (disposable, webmail, MX), IP reputation (VPN, proxy, Tor, datacenter, bots), phone number validation (line type, carrier), EU VAT validation against VIES, IBAN validation with bank details and ECB exchange rates, plus usage. Requires a Veille API key; calls consume credits. Submitted by the Veille team."
     }
   ]
 }
