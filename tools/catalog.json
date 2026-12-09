@@ -4,11 +4,11 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "totalTools": 115,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Git Utilities",
@@ -44,7 +44,7 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
@@ -1253,6 +1253,32 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "agents-md-chain",
+      "name": "AGENTS.md Chain",
+      "category": "Code Analysis",
+      "description": "Inspects Codex AGENTS.md startup order, overrides, fallbacks, and the project byte budget.",
+      "url": "https://github.com/emptygpt/agents-md-chain",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
     }
   ]
 }
