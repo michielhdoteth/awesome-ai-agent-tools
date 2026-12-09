@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 118,
+  "totalSkills": 119,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Content",
@@ -2226,6 +2226,24 @@
         "html",
         "gsap",
         "motion-graphics"
+      ]
+    },
+    {
+      "id": "browz",
+      "name": "Browz",
+      "source": "GoBrowz/browz-agent-recipes",
+      "category": "Productivity",
+      "description": "Does web tasks in a separate Browz browser profile per task over MCP or CDP, and hands sign-ins to a person; Browz desktop app required (free plan).",
+      "install": "npx skills add GoBrowz/browz-agent-recipes --skill browz",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "browser",
+        "mcp",
+        "cdp",
+        "browser-profiles",
+        "human-in-the-loop"
       ]
     }
   ]
