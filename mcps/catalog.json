@@ -5601,6 +5601,30 @@
       "notes": "Hosted at https://linkdigest.dev/mcp (official MCP Registry name dev.linkdigest/linkdigest). initialize and tools/list are public; reads need an API key and use paid credits (5 free on sign-up; links someone has already read cost 0). The SDK, CLI, stdio server (pip install linkdigest-mcp) and skills in the repository are MIT; the reading service behind them is closed source. Tools: digest_url, search_links, compare_links, list_batches, check_balance."
     },
     {
+      "id": "asin",
+      "name": "Asin",
+      "category": "Research & Data",
+      "github": "https://github.com/asindotdev/asin-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Asin API: Amazon price tracking with a watchlist, price history, offers and alerts",
+      "install": "claude mcp add asin -e ASIN_API_KEY=YOUR_API_KEY -- npx -y @asindev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.asin.dev",
+      "npmPackage": "@asindev/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "amazon",
+        "price-tracking",
+        "price-history",
+        "e-commerce",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http. Tools: search_amazon finds an ASIN; track_product, check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history and get_asin_history return price history; get_offers and fetch_offers return who sells the product and at what price; plus get_account. Requires an Asin API key; calls consume credits. Submitted by the Asin team."
+    },
+    {
       "id": "calorie-cub",
       "name": "Calorie Cub",
       "category": "Research & Data",
