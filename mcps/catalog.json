@@ -4712,6 +4712,30 @@
       "notes": "Hosted remote server (Streamable HTTP with OAuth); the MIT repo holds docs and client configs, not a self-hostable backend. Also available as an app in ChatGPT, and works with Claude, Grok and Muse plus other MCP clients that support remote servers with OAuth. Requires a Frank account; a free plan exists. Website: https://www.hifrank.ai/?utm_source=awesome-ai-agent-tools&utm_medium=directory&utm_campaign=mcp . Submitted by the Frank team."
     },
     {
+      "id": "watchlog",
+      "name": "Watchlog",
+      "category": "Research & Data",
+      "github": "https://github.com/watchlogdev/watchlog-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Watchlog API: watch price tracking by reference number or single listing, with a watchlist, price history and alerts",
+      "install": "claude mcp add watchlog -e WATCHLOG_API_KEY=YOUR_API_KEY -- npx -y @watchlogdev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.watchlog.dev",
+      "npmPackage": "@watchlogdev/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "watches",
+        "price-tracking",
+        "price-history",
+        "marketplace",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http; Watchlog also hosts it at https://www.watchlog.dev/api/mcp. Tools: search_watches finds watch models (by reference number) and current listings; track_product (a model by reference number, or a single listing), check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history and get_watch_history return price history with the lowest, highest and average; plus get_account. Requires a Watchlog API key; API calls consume credits. Submitted by the Watchlog team."
+    },
+    {
       "id": "batchdata",
       "name": "BatchData",
       "category": "Research & Data",
