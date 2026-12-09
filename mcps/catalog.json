@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "bluesky-community-research-mcp",
+      "name": "Bluesky Community Research MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/siopenany/just-mcps/tree/main/packages/bluesky-community-research-mcp",
+      "stars": 0,
+      "description": "Bluesky profile and public post data for community and conversation analysis. Local stdio MCP server, powered by OpenAny, The B2A Gateway (https://openany.si).",
+      "install": "npx -y @openanysi/bluesky-community-research-mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://openany.si",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "bluesky",
+        "community",
+        "research",
+        "stdio"
+      ],
+      "notes": "Data tools need an OpenAny API key; utility tools are keyless."
     }
   ]
 }
