@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "lastUpdated": "2026-12-09",
+  "totalTools": 114,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 7
+      "count": 8
     }
   ],
   "tools": [
@@ -1253,6 +1253,21 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "mcp-pulse",
+      "name": "MCP Pulse",
+      "category": "Agent Security",
+      "description": "Open-source Rust security, policy-enforcement, and observability proxy for Model Context Protocol (MCP) servers with tool-call auditing, rate limits, and redaction.",
+      "url": "https://github.com/foredstudio/mcp-pulse",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install --git https://github.com/foredstudio/mcp-pulse",
+      "website": "https://github.com/foredstudio/mcp-pulse",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Lightweight single-binary Rust proxy that sits between MCP clients and servers to enforce tool policies, log structured JSON-RPC traces, and redact sensitive fields."
     }
   ]
 }
