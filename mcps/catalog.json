@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Data Engineering",
@@ -5460,6 +5460,52 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "pulsepost",
+      "name": "PulsePost",
+      "category": "Marketing",
+      "github": "https://github.com/PulsePostApp/pulsepost",
+      "stars": 0,
+      "description": "Hosted remote MCP server for the PulsePost social media scheduler: list connected channels, draft, schedule and publish posts, manage the queue and upload media. OAuth sign-in.",
+      "install": "Remote endpoint: https://nindzia.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://nindzia.com/",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "marketing",
+        "oauth",
+        "remote"
+      ]
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   ]
 }
