@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-10",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 22
+      "count": 23
     },
     {
       "name": "AI & Machine Learning",
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "sf-tech-events-luma",
+      "name": "SF Tech Events (Luma)",
+      "category": "Search",
+      "github": "https://github.com/KishSiva/luma-events-mcp",
+      "stars": 0,
+      "description": "Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. Free, no API key.",
+      "install": "claude mcp add --transport http sf-tech-events https://rynelabs.com/luma/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://rynelabs.com/luma",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "events",
+        "luma",
+        "san-francisco",
+        "remote"
+      ]
     }
   ]
 }
