@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 22
+      "count": 23
     },
     {
       "name": "AI & Machine Learning",
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "green-jobs-hq",
+      "name": "Green Jobs HQ",
+      "category": "Search",
+      "github": "https://github.com/freeman14/green-jobs-hq-mcp",
+      "stars": 0,
+      "description": "Hosted read-only MCP server for searching live climate, clean-energy and sustainability jobs worldwide by sector, job function, country, remote status and salary. Free, no API key.",
+      "install": "claude mcp add --transport http green-jobs-hq https://mcp.greenjobshq.com",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://greenjobshq.com/mcp",
+      "lastUpdated": "2026-12-06",
+      "tags": [
+        "jobs",
+        "climate",
+        "sustainability",
+        "renewable-energy",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.greenjobshq.com (Streamable HTTP, no auth). Four read-only tools: search_green_jobs, get_green_job, get_green_company, green_jobs_overview. No install step runs local code. Submitted by the maintainer."
     }
   ]
 }
