@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Agent Orchestration",
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "ekamula",
+      "name": "Ekamula",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/walkover-mcp/ekamula",
+      "stars": 0,
+      "description": "Hosted MCP server for Ekamula, one long-term memory for you and your organization: AI saves what matters as you work and recalls it in later chats.",
+      "install": "claude mcp add --transport http ekamula https://mcp.ekamula.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://ekamula.com/",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "remote",
+        "oauth",
+        "memory"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://mcp.ekamula.com/mcp; OAuth (protected-resource metadata published); initialize returns 401 until sign-in. Tools: get_ekamula_api_docs, quickstart-ekamula, search_ekamula_docs, search_memory (read-only); call_any_api_of_ekamula, forget, remember, request_access, send_feedback_to_ekamula, setup_status (write/delete)."
     }
   ]
 }
