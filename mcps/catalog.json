@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Research & Data",
@@ -5460,6 +5460,29 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "setsuzei",
+      "name": "setsuzei",
+      "category": "Finance",
+      "github": "https://github.com/ozko00/setsuzei",
+      "stars": 0,
+      "description": "Local stdio MCP server and CLI that calculates Japanese income tax and resident tax for sole proprietors (tax year 2026).",
+      "install": "claude mcp add setsuzei -- npx -y setsuzei@0.6.1 mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "tax",
+        "japan",
+        "finance",
+        "stdio",
+        "cli",
+        "local"
+      ],
+      "notes": "Stdio only, makes no network requests, no runtime dependencies. The published npm package has no install hooks; install is pinned to @0.6.1. Estimates only, not tax advice. Submitted by the maintainer."
     }
   ]
 }
