@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Travel",
-      "count": 1
+      "count": 2
     }
   ],
   "sources": [
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "skyaccess",
+      "name": "SkyAccess",
+      "category": "Travel",
+      "github": "https://github.com/sky-access/skyaccess-mcp",
+      "stars": 7,
+      "description": "Hosted MCP server for private jet empty legs. Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key.",
+      "install": "claude mcp add --transport http skyaccess https://mcp.skyaccess.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-10",
+      "website": "https://skyaccess.com",
+      "tags": [
+        "travel",
+        "private-jet",
+        "empty-legs",
+        "remote-mcp"
+      ],
+      "notes": "No authentication. request_booking sends the traveler's name, email and trip details to SkyAccess and takes no payment."
     }
   ]
 }
