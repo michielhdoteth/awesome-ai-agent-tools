@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,29 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "calorie-cub",
+      "name": "Calorie Cub",
+      "category": "Research & Data",
+      "github": "https://github.com/intuico/calorie-cub-mcp",
+      "stars": 0,
+      "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
+      "install": "claude mcp add --transport http calorie-cub https://mcp.caloriecub.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://caloriecub.com/calorie-tracker-mcp-server",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "nutrition",
+        "health",
+        "food-diary",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.caloriecub.com/mcp with OAuth 2.1 sign-in. Free app; Pro is needed for assistant writes. The repository holds the public docs."
     }
   ]
 }
