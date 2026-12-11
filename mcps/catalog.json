@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,33 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "linkdigest",
+      "name": "LinkDigest",
+      "category": "Research & Data",
+      "github": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+      "stars": 5,
+      "description": "Hosted MCP server that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text: a timed transcript, the text in images and frames, the caption and top comments. It also searches Xiaohongshu, Douyin, YouTube and X. Needs an API key; paid credits, 5 free on sign-up.",
+      "install": "claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header \"Authorization: Bearer <LINKDIGEST_API_KEY>\"",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://linkdigest.dev/?ref=awesome-ai-agent-tools",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "xiaohongshu",
+        "rednote",
+        "douyin",
+        "tiktok",
+        "youtube",
+        "transcript",
+        "social-media",
+        "remote"
+      ],
+      "notes": "Hosted at https://linkdigest.dev/mcp (official MCP Registry name dev.linkdigest/linkdigest). initialize and tools/list are public; reads need an API key and use paid credits (5 free on sign-up; links someone has already read cost 0). The SDK, CLI, stdio server (pip install linkdigest-mcp) and skills in the repository are MIT; the reading service behind them is closed source. Tools: digest_url, search_links, compare_links, list_batches, check_balance."
     }
   ]
 }
