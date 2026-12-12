@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-12",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 31
+      "count": 32
     },
     {
       "name": "Browser Automation",
@@ -5460,6 +5460,28 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "trustabl-forge-agent-reliability-skills",
+      "name": "Agent Reliability Skills (Trustabl Forge)",
+      "category": "Developer Tools",
+      "github": "https://github.com/trustabl/agent-reliability-skills",
+      "stars": 69,
+      "description": "Generates a repository-specific SKILL.md for coding agents: reads the repo's dependency manifests, finds the agent SDKs it uses, and builds reliability rules for exactly those SDKs.",
+      "install": "claude mcp add agent-reliability-skills -- npx -y https://github.com/trustabl/agent-reliability-skills/releases/download/v0.1.0-rc.5/agent-reliability-skills-0.1.0-rc.5.tgz",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-12",
+      "tags": [
+        "skills",
+        "agent-sdk",
+        "reliability",
+        "claude-code",
+        "cursor"
+      ],
+      "notes": "Requires Node.js 22+. On first use it downloads the pinned Trustabl analyzer release for your OS, checks it against the release's checksums.txt and caches it in ~/.agent-reliability-skills/<version>/, and fetches Trustabl's rules repository; after that both work offline from cache. Writes a file only when output_path is given, inside the repository, and never overwrites a hand-written file. Analyzer telemetry is off until configured."
     }
   ]
 }

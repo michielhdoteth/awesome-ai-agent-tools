@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "lastUpdated": "2026-12-12",
+  "totalTools": 115,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 7
+      "count": 9
     }
   ],
   "tools": [
@@ -1253,6 +1253,34 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "trustabl-agent-reliability-analyzer",
+      "name": "Agent Reliability Analyzer",
+      "category": "Agent Security",
+      "description": "Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules (no LLM, no code upload), then applies suggested fixes as targeted edits.",
+      "url": "https://github.com/trustabl/agent-reliability-analyzer",
+      "stars": 94,
+      "crossPlatform": true,
+      "install": "brew install trustabl/tap/trustabl / scoop install trustabl / docker run --rm -v \"$PWD:/repo\" ghcr.io/trustabl/trustabl:latest scan /repo",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Scans download the latest detection rules and vulnerability data by default; --no-rules-update runs offline from the cache. Directly downloaded binaries check for a new release at most once a day on interactive scans and install it after a checksums.txt check; Homebrew, Scoop, npm, Docker and plugin installs are never replaced. Disable with TRUSTABL_NO_UPDATE=1. Telemetry is off by default and asked about on the first interactive scan; schema in TELEMETRY.md. The Claude Code plugin auto-downloads a pinned binary. Also runs as a local stdio MCP server (trustabl mcp)."
+    },
+    {
+      "id": "trustabl-probe",
+      "name": "Trustabl Probe",
+      "category": "Agent Security",
+      "description": "Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.",
+      "url": "https://github.com/trustabl/agent-network-access-probe",
+      "stars": 71,
+      "crossPlatform": true,
+      "install": "brew tap trustabl/autofix && brew install autofix / scoop bucket add trustabl https://github.com/trustabl/scoop-autofix && scoop install autofix",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Binary is named autofix. Needs Docker or OpenShell for sandbox runs. Tools whose code has real-world side effects skip sandbox execution unless --allow-write-tools is passed. Generated fixes use an OpenAI-compatible endpoint you configure (optional). Attestation signing uses Sigstore keyless signing, which records an entry in Sigstore's public transparency log; --no-sign skips it."
     }
   ]
 }
