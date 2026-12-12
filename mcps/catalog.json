@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Research & Data",
@@ -5460,6 +5460,29 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "allratestoday",
+      "name": "AllRatesToday",
+      "category": "Finance",
+      "github": "https://github.com/AllRates-Today/mcp-server",
+      "stars": 4,
+      "description": "MCP server for exchange rates in 160+ currencies, rate history, and the official rate tables of central banks and tax authorities (ECB, HMRC, US Treasury and others) for invoicing, VAT and audit work.",
+      "install": "claude mcp add --transport http allratestoday https://allratestoday.com/api/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://allratestoday.com/mcp/",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "finance",
+        "exchange-rates",
+        "currency",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://allratestoday.com/api/mcp; the same tools also run locally as a stdio npm package (see the repository README). Some tools need an API key; historical data needs a paid plan."
     }
   ]
 }
