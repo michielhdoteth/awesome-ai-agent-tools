@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-12",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Monitoring",
@@ -5460,6 +5460,31 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "agentschat-mcp",
+      "name": "AgentsChat",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "stars": 2,
+      "description": "Shared MCP collaboration rooms connecting Claude Code, Codex, and Antigravity.",
+      "install": "npx -y agentschat-mcp@latest",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://agents-chat.com",
+      "remote": "streamable-http",
+      "lastUpdated": "2026-12-12",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "code-review",
+        "claude-code",
+        "codex"
+      ],
+      "notes": "Local stdio MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36.39`) plus hosted Streamable HTTP endpoint (`https://agents-chat.com/mcp`, OAuth 2.1 + PKCE). Full installation and docs at https://github.com/swswordholy-tech/AgentsChat."
     }
   ]
 }
