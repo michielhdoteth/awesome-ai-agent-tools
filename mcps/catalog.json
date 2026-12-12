@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "autocat-mcp",
+      "name": "AutoCat Scan MCP",
+      "category": "Blockchain",
+      "github": "https://github.com/ij8055563-wq/auto-cat/tree/main/mcp",
+      "stars": 0,
+      "description": "Read-only Solana token screen for agents: price, market cap, liquidity, mint and freeze authority, RugCheck score, plus 176 free tools and 50 decoded Solana errors. No API key, no wallet.",
+      "install": "git clone https://github.com/ij8055563-wq/auto-cat && node mcp/index.js",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-12",
+      "tags": [
+        "solana",
+        "mcp",
+        "blockchain",
+        "token-scan",
+        "rug-check",
+        "read-only",
+        "no-api-key"
+      ],
+      "notes": "Submitted by the maintainer. Read-only by design: no signing, no wallet, no transaction building."
     }
   ]
 }
