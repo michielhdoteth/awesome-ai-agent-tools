@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "totalTools": 114,
   "categories": [
     {
       "name": "Code Analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Formatting & Linting",
@@ -837,6 +837,16 @@
       "stars": 4,
       "crossPlatform": true,
       "install": "npx drevon init"
+    },
+    {
+      "id": "valorbrain-cli",
+      "name": "ValorBrain CLI",
+      "category": "Agent Memory",
+      "description": "Zero-dependency Node CLI for shared agent memory: store and search dated facts, decisions and handoffs on the hosted ValorBrain service, and bridge stdio MCP clients to it.",
+      "url": "https://github.com/ValorBrain/valorbrain-cli",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "npx @valorbrain/cli init --agent"
     },
     {
       "id": "yylo-benchmark",
