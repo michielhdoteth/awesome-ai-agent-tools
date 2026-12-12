@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "totalTools": 114,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI APIs",
@@ -1253,6 +1253,18 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "leevar-battery",
+      "name": "LEEVAR Battery",
+      "category": "Agent Training & Eval",
+      "description": "Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.",
+      "url": "https://github.com/forevercrab321-svg/leevar-battery",
+      "crossPlatform": true,
+      "install": "git clone https://github.com/forevercrab321-svg/leevar-battery && cd leevar-battery && deno task demo",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
     }
   ]
 }
