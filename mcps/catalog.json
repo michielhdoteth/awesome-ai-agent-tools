@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 31
+      "count": 32
     },
     {
       "name": "Browser Automation",
@@ -5460,6 +5460,27 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "clickhouse-loom",
+      "name": "ClickHouse Loom",
+      "category": "Developer Tools",
+      "github": "https://github.com/ClickHouse/loom",
+      "stars": 324,
+      "description": "Self-hosted memory server shared by a team's coding agents: memories linked to the functions and files they describe, flagged when that code changes, plus a code index (definitions, callers, change impact), document search, decision records and run history, stored in ClickHouse",
+      "install": "curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh loom-install.sh && rm loom-install.sh",
+      "license": "Apache-2.0",
+      "verified": false,
+      "website": "https://loom.clickhouse.com",
+      "tags": [
+        "memory",
+        "code-index",
+        "code-search",
+        "documents",
+        "self-hosted",
+        "clickhouse"
+      ],
+      "notes": "The installer (install.sh, published with each release) starts Loom and ClickHouse with Docker Compose in ~/.loom and prints the dashboard URL, http://localhost:7777/. Agents connect to the MCP endpoint at /mcp; Python (clickhouse-loom) and TypeScript (@clickhouse/loom) SDKs are also published. Team deployments use authenticated, namespace-scoped tokens; a Helm chart is provided."
     }
   ]
 }
