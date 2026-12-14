@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 118,
+  "totalSkills": 119,
   "categories": [
     {
       "name": "Development",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Data",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Security",
@@ -2226,6 +2226,24 @@
         "html",
         "gsap",
         "motion-graphics"
+      ]
+    },
+    {
+      "id": "health-vietnam-clinical-skills",
+      "name": "Health Vietnam Clinical & Nutrition Skills",
+      "source": "healthvietnam/healthvietnam.com",
+      "category": "Data",
+      "description": "5 evidence-based clinical and nutrition SKILL.md skills (medical Q&A, lab interpretation, WHO Asia-Pacific nutrition/GLP-1 planning, maternal wellness, 15-language navigation) with a zero-auth Remote MCP server and 16 clinical calculators.",
+      "install": "npx skills add healthvietnam/healthvietnam.com",
+      "license": "CC-BY-4.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "healthcare",
+        "clinical",
+        "nutrition",
+        "mcp",
+        "multilingual"
       ]
     }
   ]
