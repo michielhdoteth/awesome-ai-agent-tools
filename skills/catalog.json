@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 123,
+  "totalSkills": 124,
   "categories": [
     {
       "name": "Development",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Productivity",
@@ -2314,6 +2314,22 @@
         "nutrition",
         "mcp",
         "multilingual"
+      ]
+    },
+    {
+      "id": "cocoindex-code",
+      "name": "CocoIndex Code",
+      "source": "cocoindex-io/cocoindex-code",
+      "category": "Development",
+      "description": "AST-based semantic code search: the agent indexes a repository and searches it with the ccc CLI.",
+      "install": "uv tool install --upgrade 'cocoindex-code[full]' && npx skills add cocoindex-io/cocoindex-code",
+      "license": "Apache-2.0",
+      "tags": [
+        "code-search",
+        "semantic-search",
+        "tree-sitter",
+        "ast",
+        "indexing"
       ]
     }
   ]
