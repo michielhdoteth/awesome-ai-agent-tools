@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-09",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "pricebell",
+      "name": "PriceBell",
+      "category": "Research & Data",
+      "github": "https://github.com/pricebelldev/pricebell-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the PriceBell API: Google Shopping price tracking in 33 countries, with history, sellers and alerts",
+      "install": "claude mcp add pricebell -e PRICEBELL_API_KEY=YOUR_API_KEY -- npx -y @pricebell/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.pricebell.dev",
+      "npmPackage": "@pricebell/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "price-tracking",
+        "google-shopping",
+        "price-history",
+        "e-commerce",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http. Tools: search_google_shopping finds a product ID; track_product, check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history, get_google_product_history and get_google_shopping_sellers return prices and sellers; track_in_regions, compare_google_shopping_regions, update_comparison and leave_comparison compare one product across countries; plus get_account. Requires a PriceBell API key; calls consume credits. Submitted by the PriceBell team."
     }
   ]
 }
