@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 286,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 292,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 22
+      "count": 28
     },
     {
       "name": "Data Engineering",
@@ -5915,6 +5915,129 @@
         "clickhouse"
       ],
       "notes": "The installer (install.sh, published with each release) starts Loom and ClickHouse with Docker Compose in ~/.loom and prints the dashboard URL, http://localhost:7777/. Agents connect to the MCP endpoint at /mcp; Python (clickhouse-loom) and TypeScript (@clickhouse/loom) SDKs are also published. Team deployments use authenticated, namespace-scoped tokens; a Helm chart is provided."
+    },
+    {
+      "id": "hookcut-mcp",
+      "name": "Hookcut",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "stars": 0,
+      "description": "Turns long videos into branded, captioned vertical shorts. Your AI picks the moments.",
+      "install": "npx -y @cancelyoursaas/hookcut-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "video",
+        "shorts",
+        "captions",
+        "social-media",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/hookcut-mcp"
+    },
+    {
+      "id": "slidecut-mcp",
+      "name": "Slidecut",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "stars": 0,
+      "description": "Makes TikTok and Instagram photo slideshows. Your AI writes the slides, Slidecut renders them.",
+      "install": "npx -y @cancelyoursaas/slidecut-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "video",
+        "tiktok",
+        "instagram",
+        "slideshow",
+        "social-media",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/slidecut-mcp"
+    },
+    {
+      "id": "publishr-mcp",
+      "name": "Publishr",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/publishr-mcp",
+      "stars": 0,
+      "description": "Writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot and webhooks.",
+      "install": "npx -y @cancelyoursaas/publishr-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "seo",
+        "content",
+        "wordpress",
+        "ghost",
+        "blogging",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/publishr-mcp"
+    },
+    {
+      "id": "seo-mcp",
+      "name": "SEO MCP",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/seo-mcp",
+      "stars": 0,
+      "description": "Checks Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, AI readiness and AI visibility.",
+      "install": "npx -y @cancelyoursaas/seo-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "seo",
+        "search-console",
+        "ga4",
+        "indexnow",
+        "ai-visibility",
+        "marketing"
+      ],
+      "notes": "Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/seo-mcp"
+    },
+    {
+      "id": "ai-detector",
+      "name": "AI Detector",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/ai-detector",
+      "stars": 0,
+      "description": "Flags AI-sounding copy in sites and repos with explainable rules and a local classifier, as MCP, CLI and git-push gate.",
+      "install": "npx -y @cancelyoursaas/ai-detector",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "ai-detection",
+        "content",
+        "seo",
+        "cli",
+        "git-hooks"
+      ],
+      "notes": "Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/ai-detector"
+    },
+    {
+      "id": "x-mcp",
+      "name": "X MCP",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/x-mcp",
+      "stars": 0,
+      "description": "Finds top posts and reply opportunities on X, drafts, schedules and posts through a Chrome extension in your logged-in browser.",
+      "install": "npx -y @cancelyoursaas/x-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "x-twitter",
+        "social-media",
+        "scheduling",
+        "posting",
+        "marketing"
+      ],
+      "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
     }
   ]
 }
