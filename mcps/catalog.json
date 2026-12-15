@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 267,
+  "totalServers": 270,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Data Engineering",
@@ -5528,6 +5528,27 @@
         "remote"
       ],
       "notes": "Hosted at https://mcp.greenjobshq.com (Streamable HTTP, no auth). Four read-only tools: search_green_jobs, get_green_job, get_green_company, green_jobs_overview. No install step runs local code. Submitted by the maintainer."
+    },
+    {
+      "id": "sensai-gsc",
+      "name": "SensAI GSC",
+      "category": "Marketing",
+      "github": "https://github.com/sensai-academy/sensai-gsc",
+      "stars": 0,
+      "description": "Free MCP server and CLI by SensAI for read-only access to Google Search Console.",
+      "install": "claude mcp add gsc -- npx -y @sensaiio/gsc",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "google-search-console",
+        "seo",
+        "read-only",
+        "cli",
+        "analytics"
+      ]
     }
   ]
 }
