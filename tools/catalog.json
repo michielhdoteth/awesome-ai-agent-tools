@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-12",
-  "totalTools": 121,
+  "lastUpdated": "2026-12-15",
+  "totalTools": 122,
   "categories": [
     {
       "name": "Code Analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Formatting & Linting",
@@ -965,11 +965,11 @@
       "id": "system-one-api",
       "name": "System One API",
       "category": "AI APIs",
-      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars≈2).",
+      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars\u22482).",
       "url": "https://github.com/ziyu/system-one-sdk",
       "stars": 2,
       "crossPlatform": true,
-      "install": "npm install @system-one-ai/core — docs https://system-one.dev/en/api"
+      "install": "npm install @system-one-ai/core \u2014 docs https://system-one.dev/en/api"
     },
     {
       "id": "talavine-code",
@@ -1357,6 +1357,16 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Binary is named autofix. Needs Docker or OpenShell for sandbox runs. Tools whose code has real-world side effects skip sandbox execution unless --allow-write-tools is passed. Generated fixes use an OpenAI-compatible endpoint you configure (optional). Attestation signing uses Sigstore keyless signing, which records an entry in Sigstore's public transparency log; --no-sign skips it."
+    },
+    {
+      "id": "compactionguard",
+      "name": "compactionguard",
+      "category": "Agent Memory",
+      "description": "Prevention-first context-compaction guard: snapshots agent constraints before compaction via PreCompact hook, re-injects dropped ones after, audits transcripts for retained/mutated/dropped rules. Local-only, no network.",
+      "url": "https://github.com/aniketatgithub/compactionguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
     }
   ]
 }
