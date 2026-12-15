@@ -4,15 +4,15 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 119,
+  "totalSkills": 123,
   "categories": [
     {
       "name": "Development",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Productivity",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Content",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Data",
@@ -2213,6 +2213,26 @@
       ]
     },
     {
+      "id": "scrapeatlas-social-media-agent-skills",
+      "name": "Social Media Agent Skills",
+      "source": "ScrapeAtlas/social-media-agent-skills",
+      "category": "Marketing",
+      "installs": 0,
+      "description": "17 social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening, with data from the ScrapeAtlas MCP server.",
+      "install": "npx skills add ScrapeAtlas/social-media-agent-skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "social-media",
+        "research",
+        "marketing",
+        "tiktok",
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
       "id": "hyperframes",
       "name": "HyperFrames",
       "source": "heygen-com/hyperframes",
@@ -2226,6 +2246,56 @@
         "html",
         "gsap",
         "motion-graphics"
+      ]
+    },
+    {
+      "id": "hearl",
+      "name": "Hearl",
+      "source": "io-oi-ai/hearl",
+      "category": "Marketing",
+      "description": "Teaches agents to work a Hearl inbox of public posts about your product from X, Reddit and Hacker News through the Hearl MCP tools: triage, assign, set due dates and record outcomes. Hearl account and API key required; never posts publicly.",
+      "install": "Copy skills/hearl/ into your skills directory so SKILL.md is at <skills>/hearl/SKILL.md",
+      "license": "MIT",
+      "tags": [
+        "social-listening",
+        "customer-feedback",
+        "triage",
+        "mcp",
+        "cli"
+      ]
+    },
+    {
+      "id": "skill-blindspot",
+      "name": "Skill Blindspot",
+      "source": "emptygpt/skill-blindspot",
+      "category": "Development",
+      "description": "Audits an agent skill for missing stages using sourced domain maps and a trace of step outputs, with evidence for each finding.",
+      "install": "npx skills add emptygpt/skill-blindspot --skill blindspot",
+      "license": "MIT",
+      "tags": [
+        "agent-skills",
+        "audit",
+        "quality",
+        "workflow",
+        "domain-coverage"
+      ]
+    },
+    {
+      "id": "browz",
+      "name": "Browz",
+      "source": "GoBrowz/browz-agent-recipes",
+      "category": "Productivity",
+      "description": "Does web tasks in a separate Browz browser profile per task over MCP or CDP, and hands sign-ins to a person; Browz desktop app required (free plan).",
+      "install": "npx skills add GoBrowz/browz-agent-recipes --skill browz",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "browser",
+        "mcp",
+        "cdp",
+        "browser-profiles",
+        "human-in-the-loop"
       ]
     },
     {
