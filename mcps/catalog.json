@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-09",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "waltrack",
+      "name": "Waltrack",
+      "category": "Research & Data",
+      "github": "https://github.com/waltrack/waltrack-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Waltrack API: Walmart price tracking with a watchlist, price history and alerts",
+      "install": "claude mcp add waltrack -e WALTRACK_API_KEY=YOUR_API_KEY -- npx -y @waltrack/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.waltrack.dev",
+      "npmPackage": "@waltrack/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "walmart",
+        "price-tracking",
+        "price-history",
+        "e-commerce",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http; Waltrack also hosts it at https://www.waltrack.dev/api/mcp. Tools: search_walmart finds the item ID of a product (free, 30 searches per hour); track_product (item ID, Walmart link or short link), check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history and get_item_history return price history with the lowest, highest and average; plus get_account. Requires a Waltrack API key; API calls consume credits. Submitted by the Waltrack team."
     }
   ]
 }
