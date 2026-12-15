@@ -852,6 +852,16 @@
       "install": "npx drevon init"
     },
     {
+      "id": "valorbrain-cli",
+      "name": "ValorBrain CLI",
+      "category": "Agent Memory",
+      "description": "Zero-dependency Node CLI for shared agent memory: store and search dated facts, decisions and handoffs on the hosted ValorBrain service, and bridge stdio MCP clients to it.",
+      "url": "https://github.com/ValorBrain/valorbrain-cli",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "npx @valorbrain/cli init --agent"
+    },
+    {
       "id": "yylo-benchmark",
       "name": "YYLO Benchmark",
       "category": "Agent Training & Eval",
