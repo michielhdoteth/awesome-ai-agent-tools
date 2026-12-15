@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 281,
+  "totalServers": 282,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Marketing",
@@ -5803,6 +5803,28 @@
         "remote-mcp"
       ],
       "notes": "No authentication. request_booking sends the traveler's name, email and trip details to SkyAccess and takes no payment."
+    },
+    {
+      "id": "soldfetch",
+      "name": "SoldFetch",
+      "category": "Research & Data",
+      "github": "https://github.com/ecom-crawl/soldfetch-mcp",
+      "stars": 0,
+      "description": "Search public eBay sold and active listings, browse categories, and retrieve item details for resale research.",
+      "install": "Remote Streamable HTTP: https://soldfetch.com/api/mcp (SoldFetch API key as a Bearer token)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://soldfetch.com",
+      "tags": [
+        "ecommerce",
+        "ebay",
+        "read-only",
+        "remote"
+      ],
+      "notes": "MIT applies to the public metadata and connection examples. Docs: https://docs.soldfetch.com/guides/ai-agents"
     }
   ]
 }
