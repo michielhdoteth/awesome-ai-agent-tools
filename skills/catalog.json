@@ -2227,6 +2227,22 @@
         "gsap",
         "motion-graphics"
       ]
+    },
+    {
+      "id": "hearl",
+      "name": "Hearl",
+      "source": "io-oi-ai/hearl",
+      "category": "Marketing",
+      "description": "Teaches agents to work a Hearl inbox of public posts about your product from X, Reddit and Hacker News through the Hearl MCP tools: triage, assign, set due dates and record outcomes. Hearl account and API key required; never posts publicly.",
+      "install": "Copy skills/hearl/ into your skills directory so SKILL.md is at <skills>/hearl/SKILL.md",
+      "license": "MIT",
+      "tags": [
+        "social-listening",
+        "customer-feedback",
+        "triage",
+        "mcp",
+        "cli"
+      ]
     }
-  ]
+]
 }
