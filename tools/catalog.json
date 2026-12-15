@@ -4,11 +4,11 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 114,
+  "totalTools": 117,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Git Utilities",
@@ -44,7 +44,7 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
@@ -1291,6 +1291,32 @@
       "sourceType": "official",
       "website": "https://cocoindex.io/blogs/cocomem/",
       "notes": "macOS and Linux, Python 3.11 or later; no Windows yet. `cocomem init` finds the agents' session folders, builds the index, starts a background process that keeps it current (it stops after three idle hours) and offers to connect agents: `cocomem install <agent>` adds an MCP server, a skill or instructions, and for Claude Code a skill and two hooks (SessionStart and PostCompact) in settings.json."
+    },
+    {
+      "id": "agents-md-chain",
+      "name": "AGENTS.md Chain",
+      "category": "Code Analysis",
+      "description": "Inspects Codex AGENTS.md startup order, overrides, fallbacks, and the project byte budget.",
+      "url": "https://github.com/emptygpt/agents-md-chain",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
     }
   ]
 }
