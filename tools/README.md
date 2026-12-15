@@ -2,7 +2,7 @@
 
 Essential CLI tools and utilities that enhance AI coding agent capabilities
 
-**121** entries across **15** categories.
+**122** entries across **15** categories.
 
 ## Categories
 
@@ -13,8 +13,8 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 - **Formatting & Linting** (8)
 - **Agent Training & Eval** (8)
 - **Package Managers** (7)
+- **Agent Memory** (7)
 - **Git Utilities** (6)
-- **Agent Memory** (6)
 - **API Testing** (6)
 - **Docker & Containers** (5)
 - **Monitoring** (5)
@@ -22,7 +22,7 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 - **Database CLIs** (4)
 - **AI APIs** (4)
 
-## All 121 tools
+## All 122 tools
 
 | Name                         | Category              | Description                                                                                                                                                                                                                          | Source                                                                                                            | Badges                                                                                                                                                                                                                                           |
 | ---------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -147,6 +147,7 @@ Essential CLI tools and utilities that enhance AI coding agent capabilities
 | LEEVAR Battery               | Agent Training & Eval | Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.               | [forevercrab321-svg/leevar-battery](https://github.com/forevercrab321-svg/leevar-battery)                         | ![Stars](https://img.shields.io/github/stars/forevercrab321-svg/leevar-battery?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/forevercrab321-svg/leevar-battery?style=flat)                         |
 | Agent Reliability Analyzer   | Agent Security        | Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules (no LLM, no code upload), then applies suggested fixes as targeted edits.                                                 | [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer)                     | ![Stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/trustabl/agent-reliability-analyzer?style=flat)                     |
 | Trustabl Probe               | Agent Security        | Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.                                                | [trustabl/agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe)                     | ![Stars](https://img.shields.io/github/stars/trustabl/agent-network-access-probe?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/trustabl/agent-network-access-probe?style=flat)                     |
+| compactionguard              | Agent Memory          | Prevention-first context-compaction guard: snapshots agent constraints before compaction via PreCompact hook, re-injects dropped ones after, audits transcripts for retained/mutated/dropped rules. Local-only, no network.          | [aniketatgithub/compactionguard](https://github.com/aniketatgithub/compactionguard)                               | ![Stars](https://img.shields.io/github/stars/aniketatgithub/compactionguard?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/aniketatgithub/compactionguard?style=flat)                               |
 
 ---
 
