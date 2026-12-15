@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-09",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Marketing",
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "asin",
+      "name": "Asin",
+      "category": "Research & Data",
+      "github": "https://github.com/asindotdev/asin-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Asin API: Amazon price tracking with a watchlist, price history, offers and alerts",
+      "install": "claude mcp add asin -e ASIN_API_KEY=YOUR_API_KEY -- npx -y @asindev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.asin.dev",
+      "npmPackage": "@asindev/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "amazon",
+        "price-tracking",
+        "price-history",
+        "e-commerce",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http. Tools: search_amazon finds an ASIN; track_product, check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history and get_asin_history return price history; get_offers and fetch_offers return who sells the product and at what price; plus get_account. Requires an Asin API key; calls consume credits. Submitted by the Asin team."
     }
   ]
 }
