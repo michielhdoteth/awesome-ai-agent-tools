@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Data Engineering",
@@ -5460,6 +5460,29 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "postgale",
+      "name": "Postgale",
+      "category": "Marketing",
+      "github": "https://github.com/postgale/postgale-mcp",
+      "website": "https://postgale.com",
+      "stars": 0,
+      "description": "Publishes and schedules posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval before anything goes live.",
+      "install": "Remote MCP: https://postgale.com/mcp (Streamable HTTP, OAuth 2.1 or API key); MCP Registry name com.postgale/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "social-media",
+        "scheduling",
+        "human-in-the-loop",
+        "remote-mcp",
+        "oauth"
+      ],
+      "notes": "Hosted service run by Logic Minds LLC; the repository holds docs, the MCP registry server.json and an Agent Skill, no server code. Paid after a 3-day free trial. Docs: https://postgale.com/docs/mcp . Submitted by the maintainers."
     }
   ]
 }
