@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 122,
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
@@ -65,6 +65,10 @@
     {
       "name": "Agent Security",
       "count": 9
+    },
+    {
+      "name": "Media & Video",
+      "count": 1
     }
   ],
   "tools": [
@@ -1367,6 +1371,20 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "retina",
+      "name": "Retina",
+      "category": "Media & Video",
+      "description": "FFmpeg-compatible video CLI for agents: contact sheets, scene scans, native-resolution crops and render QA; picks GPU or CPU decoding automatically.",
+      "url": "https://github.com/ohernandezdev/retina",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "brew install ohernandezdev/tap/retina",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Single binary written in Rust and C; it does not link, load or call FFmpeg. MIT covers Retina's own code; bundled codec libraries keep their own licences (THIRD_PARTY_LICENSES.txt). Homebrew installs a prebuilt release binary (macOS Apple Silicon and Intel, Linux x86-64) plus an agent SKILL.md; Windows archives are on the releases page, or build with cargo install --locked --git https://github.com/ohernandezdev/retina retina. No network access or telemetry."
     }
   ]
 }
