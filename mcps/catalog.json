@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 267,
+  "totalServers": 274,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 22
+      "count": 23
     },
     {
       "name": "AI & Machine Learning",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Security",
@@ -56,19 +56,19 @@
     },
     {
       "name": "Design",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Research & Data",
-      "count": 38
+      "count": 40
     },
     {
       "name": "Marketing",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Data Engineering",
@@ -2644,6 +2644,27 @@
       ]
     },
     {
+      "id": "openclips-mcp",
+      "name": "OpenClips MCP",
+      "category": "Design",
+      "github": "https://github.com/openclips/skills",
+      "stars": 2,
+      "description": "Hosted MCP server that generates AI videos, images and ads in OpenClips, with the exact credit cost shown before each render",
+      "install": "claude mcp add --transport http openclips https://mcp.openclips.ai",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "video",
+        "image-generation",
+        "marketing",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint https://mcp.openclips.ai with OAuth 2.1 sign-in (PKCE, dynamic client registration), no API key. 14 public tools. Connecting is free; new accounts get 30 signup credits; paid plans from $9/month. The hosted service is proprietary; the linked skills repository is MIT. Official MCP Registry: io.github.openclips/mcp. Docs: https://openclips.ai/mcp/"
+    },
+    {
       "id": "aident-loadout",
       "name": "Aident Loadout",
       "category": "Agent Orchestration",
@@ -4761,6 +4782,29 @@
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
     },
     {
+      "id": "12happy-mcp",
+      "name": "12happy MCP",
+      "category": "Monitoring",
+      "github": "https://github.com/12happyhq/12happy-mcp",
+      "stars": 0,
+      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything.",
+      "install": "claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.12hpy.com/mcp",
+      "npmPackage": "12happy-mcp",
+      "lastUpdated": "2026-12-14",
+      "tags": [
+        "uptime",
+        "monitoring",
+        "incidents",
+        "heartbeat"
+      ],
+      "notes": "stdio server (npm 12happy-mcp, Node 20+) for the hosted 12happy API; needs a 12happy API key, and the Free plan includes one. Read-only tools are marked, and delete_monitor is marked destructive. Also in the official MCP registry as io.github.12happyhq/12happy-mcp."
+    },
+    {
       "id": "umpirix",
       "name": "Umpirix",
       "category": "AI & Machine Learning",
@@ -5460,6 +5504,124 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "green-jobs-hq",
+      "name": "Green Jobs HQ",
+      "category": "Search",
+      "github": "https://github.com/freeman14/green-jobs-hq-mcp",
+      "stars": 0,
+      "description": "Hosted read-only MCP server for searching live climate, clean-energy and sustainability jobs worldwide by sector, job function, country, remote status and salary. Free, no API key.",
+      "install": "claude mcp add --transport http green-jobs-hq https://mcp.greenjobshq.com",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://greenjobshq.com/mcp",
+      "lastUpdated": "2026-12-06",
+      "tags": [
+        "jobs",
+        "climate",
+        "sustainability",
+        "renewable-energy",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.greenjobshq.com (Streamable HTTP, no auth). Four read-only tools: search_green_jobs, get_green_job, get_green_company, green_jobs_overview. No install step runs local code. Submitted by the maintainer."
+    },
+    {
+      "id": "sensai-gsc",
+      "name": "SensAI GSC",
+      "category": "Marketing",
+      "github": "https://github.com/sensai-academy/sensai-gsc",
+      "stars": 0,
+      "description": "Free MCP server and CLI by SensAI for read-only access to Google Search Console.",
+      "install": "claude mcp add gsc -- npx -y @sensaiio/gsc",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "google-search-console",
+        "seo",
+        "read-only",
+        "cli",
+        "analytics"
+      ]
+    },
+    {
+      "id": "setsuzei",
+      "name": "setsuzei",
+      "category": "Finance",
+      "github": "https://github.com/ozko00/setsuzei",
+      "stars": 0,
+      "description": "Local stdio MCP server and CLI that calculates Japanese income tax and resident tax for sole proprietors (tax year 2026).",
+      "install": "claude mcp add setsuzei -- npx -y setsuzei@0.6.1 mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "tax",
+        "japan",
+        "finance",
+        "stdio",
+        "cli",
+        "local"
+      ],
+      "notes": "Stdio only, makes no network requests, no runtime dependencies. The published npm package has no install hooks; install is pinned to @0.6.1. Estimates only, not tax advice. Submitted by the maintainer."
+    },
+    {
+      "id": "linkdigest",
+      "name": "LinkDigest",
+      "category": "Research & Data",
+      "github": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+      "stars": 5,
+      "description": "Hosted MCP server that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text: a timed transcript, the text in images and frames, the caption and top comments. It also searches Xiaohongshu, Douyin, YouTube and X. Needs an API key; paid credits, 5 free on sign-up.",
+      "install": "claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header \"Authorization: Bearer <LINKDIGEST_API_KEY>\"",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://linkdigest.dev/?ref=awesome-ai-agent-tools",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "xiaohongshu",
+        "rednote",
+        "douyin",
+        "tiktok",
+        "youtube",
+        "transcript",
+        "social-media",
+        "remote"
+      ],
+      "notes": "Hosted at https://linkdigest.dev/mcp (official MCP Registry name dev.linkdigest/linkdigest). initialize and tools/list are public; reads need an API key and use paid credits (5 free on sign-up; links someone has already read cost 0). The SDK, CLI, stdio server (pip install linkdigest-mcp) and skills in the repository are MIT; the reading service behind them is closed source. Tools: digest_url, search_links, compare_links, list_batches, check_balance."
+    },
+    {
+      "id": "calorie-cub",
+      "name": "Calorie Cub",
+      "category": "Research & Data",
+      "github": "https://github.com/intuico/calorie-cub-mcp",
+      "stars": 0,
+      "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
+      "install": "claude mcp add --transport http calorie-cub https://mcp.caloriecub.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://caloriecub.com/calorie-tracker-mcp-server",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "nutrition",
+        "health",
+        "food-diary",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.caloriecub.com/mcp with OAuth 2.1 sign-in. Free app; Pro is needed for assistant writes. The repository holds the public docs."
     },
     {
       "id": "soldfetch",
