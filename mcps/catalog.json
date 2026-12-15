@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Databases",
@@ -1882,7 +1882,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -5460,6 +5460,30 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "category": "Browser Automation",
+      "github": "https://github.com/joenayer/computer-use-mini",
+      "stars": 1,
+      "description": "Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (MV3 extension), desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/joenayer/computer-use-mini/main/scripts/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "browser",
+        "chrome",
+        "mcp",
+        "computer-use",
+        "rust",
+        "desktop",
+        "streamable-http"
+      ],
+      "notes": "Runs locally as a single ~8 MB Rust binary over Streamable HTTP (Win/Linux/macOS) with zero Node/Python/Docker runtime. Docs: https://joenayer.github.io/computer-use-mini/"
     }
   ]
 }
