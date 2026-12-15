@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 266,
+  "totalServers": 267,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Research & Data",
@@ -5460,6 +5460,29 @@
         "remote"
       ],
       "notes": "Hosted at https://www.ilook.fit/mcp. Analyses one photo the user supplies (face-shape context, proportions, harmony, hairstyle direction); the author states it does not identify people, build biometric profiles or make medical claims. Listed on the condition that the identification-free scope holds; entries that identify or search for third parties are not accepted."
+    },
+    {
+      "id": "zaptoll",
+      "name": "ZapToll",
+      "category": "Finance",
+      "github": "https://github.com/agrandrey-sys/zaptoll",
+      "stars": 0,
+      "description": "Hosted pay-per-call MCP server: stock and crypto prices, SEC filings, economic data, web page reading and US property risk, with a free starter credit.",
+      "install": "claude mcp add --transport http zaptoll https://zaptoll.com/mcp --header \"Authorization: Bearer YOUR_KEY\"",
+      "license": "MIT",
+      "verified": false,
+      "remote": true,
+      "website": "https://zaptoll.com",
+      "documentation": "https://zaptoll.com/llms.txt",
+      "tags": [
+        "finance",
+        "sec-filings",
+        "market-data",
+        "web-reading",
+        "remote",
+        "pay-per-call"
+      ],
+      "notes": "Built by the submitter. Hosted Streamable HTTP endpoint https://zaptoll.com/mcp; the tool list is public and tool calls need a free API key (POST https://zaptoll.com/v1/keys, $5 free credit, no card). Read-only tools; calls spend prepaid credits (about $0.002 to $0.05 each)."
     }
   ]
 }
