@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 271,
+  "totalServers": 280,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Databases",
@@ -56,19 +56,19 @@
     },
     {
       "name": "Design",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 14
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 40
     },
     {
       "name": "Marketing",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Data Engineering",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Mobile",
@@ -5549,6 +5549,215 @@
         "cli",
         "analytics"
       ]
+    },
+    {
+      "id": "setsuzei",
+      "name": "setsuzei",
+      "category": "Finance",
+      "github": "https://github.com/ozko00/setsuzei",
+      "stars": 0,
+      "description": "Local stdio MCP server and CLI that calculates Japanese income tax and resident tax for sole proprietors (tax year 2026).",
+      "install": "claude mcp add setsuzei -- npx -y setsuzei@0.6.1 mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "tax",
+        "japan",
+        "finance",
+        "stdio",
+        "cli",
+        "local"
+      ],
+      "notes": "Stdio only, makes no network requests, no runtime dependencies. The published npm package has no install hooks; install is pinned to @0.6.1. Estimates only, not tax advice. Submitted by the maintainer."
+    },
+    {
+      "id": "linkdigest",
+      "name": "LinkDigest",
+      "category": "Research & Data",
+      "github": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+      "stars": 5,
+      "description": "Hosted MCP server that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text: a timed transcript, the text in images and frames, the caption and top comments. It also searches Xiaohongshu, Douyin, YouTube and X. Needs an API key; paid credits, 5 free on sign-up.",
+      "install": "claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header \"Authorization: Bearer <LINKDIGEST_API_KEY>\"",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://linkdigest.dev/?ref=awesome-ai-agent-tools",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "xiaohongshu",
+        "rednote",
+        "douyin",
+        "tiktok",
+        "youtube",
+        "transcript",
+        "social-media",
+        "remote"
+      ],
+      "notes": "Hosted at https://linkdigest.dev/mcp (official MCP Registry name dev.linkdigest/linkdigest). initialize and tools/list are public; reads need an API key and use paid credits (5 free on sign-up; links someone has already read cost 0). The SDK, CLI, stdio server (pip install linkdigest-mcp) and skills in the repository are MIT; the reading service behind them is closed source. Tools: digest_url, search_links, compare_links, list_batches, check_balance."
+    },
+    {
+      "id": "calorie-cub",
+      "name": "Calorie Cub",
+      "category": "Research & Data",
+      "github": "https://github.com/intuico/calorie-cub-mcp",
+      "stars": 0,
+      "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
+      "install": "claude mcp add --transport http calorie-cub https://mcp.caloriecub.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://caloriecub.com/calorie-tracker-mcp-server",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "nutrition",
+        "health",
+        "food-diary",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.caloriecub.com/mcp with OAuth 2.1 sign-in. Free app; Pro is needed for assistant writes. The repository holds the public docs."
+    },
+    {
+      "id": "lead-scorer",
+      "name": "Lead Scorer",
+      "category": "Marketing",
+      "github": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "website": "https://lead-scorer.com/mcp-server",
+      "stars": 0,
+      "description": "Connect an AI agent to one workspace for market monitoring, LinkedIn content scheduling, CRM qualification, outbound campaigns and deal tracking.",
+      "install": "claude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "marketing",
+        "crm",
+        "sales",
+        "content",
+        "linkedin"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint with OAuth. The publisher also maintains a plugin with 32 skills. Some enrichment and campaign tools use credits or require a paid plan."
+    },
+    {
+      "id": "inplain",
+      "name": "Inplain",
+      "category": "Design",
+      "github": "https://github.com/io-oi-ai/inplain",
+      "stars": 1,
+      "description": "Generates and edits decks, long-form docs and data dashboards as self-contained web pages, publishes a shareable link and exports PPTX, DOCX, XLSX or PDF. Uses your own Anthropic or OpenAI API key or a local Ollama model.",
+      "install": "npm install -g @inplain/cli && plain install",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "presentations",
+        "documents",
+        "dashboards",
+        "pptx",
+        "cli"
+      ],
+      "notes": "`plain install` writes the MCP server entry to the Claude Code, Cursor and VS Code configs. generate_artifact publishes the result to inplain.app and returns a shareable URL. Not related to plain.com."
+    },
+    {
+      "id": "autocat-mcp",
+      "name": "AutoCat Scan MCP",
+      "category": "Blockchain",
+      "github": "https://github.com/ij8055563-wq/auto-cat/tree/main/mcp",
+      "stars": 0,
+      "description": "Read-only Solana token screen for agents: price, market cap, liquidity, mint and freeze authority, RugCheck score, plus 176 free tools and 50 decoded Solana errors. No API key, no wallet.",
+      "install": "git clone https://github.com/ij8055563-wq/auto-cat && node mcp/index.js",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-12",
+      "tags": [
+        "solana",
+        "mcp",
+        "blockchain",
+        "token-scan",
+        "rug-check",
+        "read-only",
+        "no-api-key"
+      ],
+      "notes": "Submitted by the maintainer. Read-only by design: no signing, no wallet, no transaction building."
+    },
+    {
+      "id": "zaptoll",
+      "name": "ZapToll",
+      "category": "Finance",
+      "github": "https://github.com/agrandrey-sys/zaptoll",
+      "stars": 0,
+      "description": "Hosted pay-per-call MCP server: stock and crypto prices, SEC filings, economic data, web page reading and US property risk, with a free starter credit.",
+      "install": "claude mcp add --transport http zaptoll https://zaptoll.com/mcp --header \"Authorization: Bearer YOUR_KEY\"",
+      "license": "MIT",
+      "verified": false,
+      "remote": true,
+      "website": "https://zaptoll.com",
+      "documentation": "https://zaptoll.com/llms.txt",
+      "tags": [
+        "finance",
+        "sec-filings",
+        "market-data",
+        "web-reading",
+        "remote",
+        "pay-per-call"
+      ],
+      "notes": "Built by the submitter. Hosted Streamable HTTP endpoint https://zaptoll.com/mcp; the tool list is public and tool calls need a free API key (POST https://zaptoll.com/v1/keys, $5 free credit, no card). Read-only tools; calls spend prepaid credits (about $0.002 to $0.05 each)."
+    },
+    {
+      "id": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "category": "Browser Automation",
+      "github": "https://github.com/joenayer/computer-use-mini",
+      "stars": 1,
+      "description": "Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (MV3 extension), desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/joenayer/computer-use-mini/main/scripts/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "browser",
+        "chrome",
+        "mcp",
+        "computer-use",
+        "rust",
+        "desktop",
+        "streamable-http"
+      ],
+      "notes": "Runs locally as a single ~8 MB Rust binary over Streamable HTTP (Win/Linux/macOS) with zero Node/Python/Docker runtime. Docs: https://joenayer.github.io/computer-use-mini/"
+    },
+    {
+      "id": "bluesky-community-research-mcp",
+      "name": "Bluesky Community Research MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/siopenany/just-mcps/tree/main/packages/bluesky-community-research-mcp",
+      "stars": 0,
+      "description": "Bluesky profile and public post data for community and conversation analysis. Local stdio MCP server, powered by OpenAny, The B2A Gateway (https://openany.si).",
+      "install": "npx -y @openanysi/bluesky-community-research-mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://openany.si",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "bluesky",
+        "community",
+        "research",
+        "stdio"
+      ],
+      "notes": "Data tools need an OpenAny API key; utility tools are keyless."
     },
     {
       "id": "pulsepost",
