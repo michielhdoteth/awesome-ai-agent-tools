@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 65,
+  "totalPlugins": 66,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Codex",
@@ -878,6 +878,21 @@
       "endpoint": "https://mcp.secuveri.com/mcp",
       "lastUpdated": "2026-12-08",
       "notes": "The plugin is MIT; the hosted service (EU-hosted in Vienna) is not open source. secuveri account required (OAuth sign-in); sandbox sessions are free. No hooks or telemetry."
+    },
+    {
+      "id": "autosr",
+      "name": "AutoSR",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 5,
+      "description": "Claude Code plugin for symbolic regression: proposer and reviewer subagents search Research States with MCTS and report the best equations.",
+      "websiteUrl": "https://autosr.app",
+      "installCommand": "git clone https://github.com/AutoResearch-Factory/AutoSR.git\ncd /path/to/problem-workspace && claude --plugin-dir /path/to/AutoSR/agonsr --dangerously-skip-permissions",
+      "license": "MIT",
+      "github": "https://github.com/AutoResearch-Factory/AutoSR",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-15",
+      "notes": "The run command uses --dangerously-skip-permissions, which turns off every approval; use it only on a separate machine, container or user account. The dispatcher starts proposer and reviewer subagents through the claude or codex CLI with approval bypass flags. The plugin registers no hooks."
     }
   ]
 }
