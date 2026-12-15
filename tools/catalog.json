@@ -4,11 +4,11 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-12",
-  "totalTools": 115,
+  "totalTools": 121,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Git Utilities",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Formatting & Linting",
@@ -44,11 +44,11 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Terminal Enhancement",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI APIs",
@@ -699,6 +699,19 @@
       "install": "brew install dool"
     },
     {
+      "id": "12happy-cli",
+      "name": "12happy CLI",
+      "category": "Monitoring",
+      "description": "Checks a URL from New York, Amsterdam and Tel Aviv and prints each location's HTTP status, response time and SSL days left; --json output, exit code 1 when a location gets no answer.",
+      "url": "https://github.com/12happyhq/12happy-cli",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx 12happy check example.com",
+      "license": "MIT",
+      "website": "https://www.12hpy.com/cli",
+      "notes": "No account, key, telemetry or config file; sends only the URL to 12happy's hosted check API. Useful as a post-deploy smoke test for agents and CI (pipe-safe, no prompts)."
+    },
+    {
       "id": "starship",
       "name": "Starship",
       "category": "Terminal Enhancement",
@@ -837,6 +850,16 @@
       "stars": 4,
       "crossPlatform": true,
       "install": "npx drevon init"
+    },
+    {
+      "id": "valorbrain-cli",
+      "name": "ValorBrain CLI",
+      "category": "Agent Memory",
+      "description": "Zero-dependency Node CLI for shared agent memory: store and search dated facts, decisions and handoffs on the hosted ValorBrain service, and bridge stdio MCP clients to it.",
+      "url": "https://github.com/ValorBrain/valorbrain-cli",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "npx @valorbrain/cli init --agent"
     },
     {
       "id": "yylo-benchmark",
@@ -1253,6 +1276,59 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "cocomem",
+      "name": "cocomem",
+      "category": "Agent Memory",
+      "description": "Searches the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: SQLite FTS5 over the logs already on disk, no model. CLI, MCP server and skill.",
+      "url": "https://github.com/cocoindex-io/cocomem",
+      "stars": 21,
+      "crossPlatform": false,
+      "install": "uv tool install cocomem && cocomem init",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://cocoindex.io/blogs/cocomem/",
+      "notes": "macOS and Linux, Python 3.11 or later; no Windows yet. `cocomem init` finds the agents' session folders, builds the index, starts a background process that keeps it current (it stops after three idle hours) and offers to connect agents: `cocomem install <agent>` adds an MCP server, a skill or instructions, and for Claude Code a skill and two hooks (SessionStart and PostCompact) in settings.json."
+    },
+    {
+      "id": "agents-md-chain",
+      "name": "AGENTS.md Chain",
+      "category": "Code Analysis",
+      "description": "Inspects Codex AGENTS.md startup order, overrides, fallbacks, and the project byte budget.",
+      "url": "https://github.com/emptygpt/agents-md-chain",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "leevar-battery",
+      "name": "LEEVAR Battery",
+      "category": "Agent Training & Eval",
+      "description": "Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.",
+      "url": "https://github.com/forevercrab321-svg/leevar-battery",
+      "crossPlatform": true,
+      "install": "git clone https://github.com/forevercrab321-svg/leevar-battery && cd leevar-battery && deno task demo",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
     },
     {
       "id": "trustabl-agent-reliability-analyzer",
