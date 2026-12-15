@@ -11,7 +11,7 @@
 
 Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
-**848** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**856** installable components across **9** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -47,9 +47,9 @@ Top 5 shown:
 
 ## MCPs
 
-287 mcps across 20 categories: Research & Data (41) · Developer Tools (33) · Search (23) · Marketing (22) · Communication (21) · AI & Machine Learning (19) · Agent Orchestration (19) · Design (18) · Finance (16) · Security (14) · Browser Automation (11) · Databases (9) · DevOps (9) · Monitoring (9) · Official Reference (6) · Cloud Platforms (6) · Blockchain (5) · Mobile (3) · Travel (2) · Data Engineering (1)
+293 mcps across 20 categories: Research & Data (41) · Developer Tools (33) · Marketing (28) · Search (23) · Communication (21) · AI & Machine Learning (19) · Agent Orchestration (19) · Design (18) · Finance (16) · Security (14) · Browser Automation (11) · Databases (9) · DevOps (9) · Monitoring (9) · Official Reference (6) · Cloud Platforms (6) · Blockchain (5) · Mobile (3) · Travel (2) · Data Engineering (1)
 
-**[Browse all 287 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
+**[Browse all 293 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 
 Top 5 shown:
 
@@ -111,9 +111,9 @@ Top 5 shown:
 
 ## Plugins
 
-67 plugins across 11 categories: Claude Code (22) · Cross-Tool (10) · OpenCode (9) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Codex (2) · Hermes Agent (1) · Antigravity (1)
+68 plugins across 11 categories: Claude Code (22) · OpenCode (10) · Cross-Tool (10) · VS Code AI (6) · Cursor (5) · Windsurf (4) · JetBrains (4) · Copilot (3) · Codex (2) · Hermes Agent (1) · Antigravity (1)
 
-**[Browse all 67 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
+**[Browse all 68 plugins in plugins/](plugins/)** · [catalog.json](plugins/catalog.json)
 
 Top 5 shown:
 
@@ -143,9 +143,9 @@ Top 5 shown:
 
 ## Tools
 
-121 tools across 15 categories: AI Coding CLIs (25) · Code Analysis (14) · Cloud & DevOps (9) · Agent Security (9) · Formatting & Linting (8) · Agent Training & Eval (8) · Package Managers (7) · Git Utilities (6) · Agent Memory (6) · API Testing (6) · Docker & Containers (5) · Monitoring (5) · Terminal Enhancement (5) · Database CLIs (4) · AI APIs (4)
+122 tools across 15 categories: AI Coding CLIs (25) · Code Analysis (14) · Cloud & DevOps (9) · Agent Security (9) · Formatting & Linting (8) · Agent Training & Eval (8) · Package Managers (7) · Agent Memory (7) · Git Utilities (6) · API Testing (6) · Docker & Containers (5) · Monitoring (5) · Terminal Enhancement (5) · Database CLIs (4) · AI APIs (4)
 
-**[Browse all 121 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
+**[Browse all 122 tools in tools/](tools/)** · [catalog.json](tools/catalog.json)
 
 Top 5 shown:
 
