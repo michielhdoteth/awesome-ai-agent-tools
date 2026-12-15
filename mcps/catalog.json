@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 277,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 278,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Databases",
@@ -5712,6 +5712,30 @@
         "pay-per-call"
       ],
       "notes": "Built by the submitter. Hosted Streamable HTTP endpoint https://zaptoll.com/mcp; the tool list is public and tool calls need a free API key (POST https://zaptoll.com/v1/keys, $5 free credit, no card). Read-only tools; calls spend prepaid credits (about $0.002 to $0.05 each)."
+    },
+    {
+      "id": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "category": "Browser Automation",
+      "github": "https://github.com/joenayer/computer-use-mini",
+      "stars": 1,
+      "description": "Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (MV3 extension), desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/joenayer/computer-use-mini/main/scripts/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "browser",
+        "chrome",
+        "mcp",
+        "computer-use",
+        "rust",
+        "desktop",
+        "streamable-http"
+      ],
+      "notes": "Runs locally as a single ~8 MB Rust binary over Streamable HTTP (Win/Linux/macOS) with zero Node/Python/Docker runtime. Docs: https://joenayer.github.io/computer-use-mini/"
     }
   ]
 }
