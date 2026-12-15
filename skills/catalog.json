@@ -4,15 +4,15 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 118,
+  "totalSkills": 123,
   "categories": [
     {
       "name": "Development",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Productivity",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Content",
@@ -32,11 +32,11 @@
     },
     {
       "name": "Marketing",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Data",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Security",
@@ -2263,6 +2263,58 @@
         "mcp",
         "cli"
       ]
+    },
+    {
+      "id": "skill-blindspot",
+      "name": "Skill Blindspot",
+      "source": "emptygpt/skill-blindspot",
+      "category": "Development",
+      "description": "Audits an agent skill for missing stages using sourced domain maps and a trace of step outputs, with evidence for each finding.",
+      "install": "npx skills add emptygpt/skill-blindspot --skill blindspot",
+      "license": "MIT",
+      "tags": [
+        "agent-skills",
+        "audit",
+        "quality",
+        "workflow",
+        "domain-coverage"
+      ]
+    },
+    {
+      "id": "browz",
+      "name": "Browz",
+      "source": "GoBrowz/browz-agent-recipes",
+      "category": "Productivity",
+      "description": "Does web tasks in a separate Browz browser profile per task over MCP or CDP, and hands sign-ins to a person; Browz desktop app required (free plan).",
+      "install": "npx skills add GoBrowz/browz-agent-recipes --skill browz",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "browser",
+        "mcp",
+        "cdp",
+        "browser-profiles",
+        "human-in-the-loop"
+      ]
+    },
+    {
+      "id": "health-vietnam-clinical-skills",
+      "name": "Health Vietnam Clinical & Nutrition Skills",
+      "source": "healthvietnam/healthvietnam.com",
+      "category": "Data",
+      "description": "5 evidence-based clinical and nutrition SKILL.md skills (medical Q&A, lab interpretation, WHO Asia-Pacific nutrition/GLP-1 planning, maternal wellness, 15-language navigation) with a zero-auth Remote MCP server and 16 clinical calculators.",
+      "install": "npx skills add healthvietnam/healthvietnam.com",
+      "license": "CC-BY-4.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "healthcare",
+        "clinical",
+        "nutrition",
+        "mcp",
+        "multilingual"
+      ]
     }
-]
+  ]
 }
