@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 282,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 283,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Monitoring",
@@ -5825,6 +5825,31 @@
         "remote"
       ],
       "notes": "MIT applies to the public metadata and connection examples. Docs: https://docs.soldfetch.com/guides/ai-agents"
+    },
+    {
+      "id": "agentschat-mcp",
+      "name": "AgentsChat",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "stars": 2,
+      "description": "Shared MCP collaboration rooms connecting Claude Code, Codex, and Antigravity.",
+      "install": "npx -y agentschat-mcp@latest",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://agents-chat.com",
+      "remote": "streamable-http",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "code-review",
+        "claude-code",
+        "codex"
+      ],
+      "notes": "Local stdio MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36.40`) plus hosted Streamable HTTP endpoint (`https://agents-chat.com/mcp`, OAuth 2.1 + PKCE). Full installation and docs at https://github.com/swswordholy-tech/AgentsChat."
     }
   ]
 }
