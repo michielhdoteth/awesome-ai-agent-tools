@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 279,
+  "totalServers": 280,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Data Engineering",
@@ -5758,6 +5758,29 @@
         "stdio"
       ],
       "notes": "Data tools need an OpenAny API key; utility tools are keyless."
+    },
+    {
+      "id": "pulsepost",
+      "name": "PulsePost",
+      "category": "Marketing",
+      "github": "https://github.com/PulsePostApp/pulsepost",
+      "stars": 0,
+      "description": "Hosted remote MCP server for the PulsePost social media scheduler: list connected channels, draft, schedule and publish posts, manage the queue and upload media. OAuth sign-in.",
+      "install": "Remote endpoint: https://nindzia.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://nindzia.com/",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "marketing",
+        "oauth",
+        "remote"
+      ]
     }
   ]
 }
