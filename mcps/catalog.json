@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 270,
+  "totalServers": 273,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,11 +60,11 @@
     },
     {
       "name": "Finance",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Research & Data",
-      "count": 37
+      "count": 39
     },
     {
       "name": "Marketing",
@@ -5549,6 +5549,79 @@
         "cli",
         "analytics"
       ]
+    },
+    {
+      "id": "setsuzei",
+      "name": "setsuzei",
+      "category": "Finance",
+      "github": "https://github.com/ozko00/setsuzei",
+      "stars": 0,
+      "description": "Local stdio MCP server and CLI that calculates Japanese income tax and resident tax for sole proprietors (tax year 2026).",
+      "install": "claude mcp add setsuzei -- npx -y setsuzei@0.6.1 mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "tax",
+        "japan",
+        "finance",
+        "stdio",
+        "cli",
+        "local"
+      ],
+      "notes": "Stdio only, makes no network requests, no runtime dependencies. The published npm package has no install hooks; install is pinned to @0.6.1. Estimates only, not tax advice. Submitted by the maintainer."
+    },
+    {
+      "id": "linkdigest",
+      "name": "LinkDigest",
+      "category": "Research & Data",
+      "github": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+      "stars": 5,
+      "description": "Hosted MCP server that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text: a timed transcript, the text in images and frames, the caption and top comments. It also searches Xiaohongshu, Douyin, YouTube and X. Needs an API key; paid credits, 5 free on sign-up.",
+      "install": "claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header \"Authorization: Bearer <LINKDIGEST_API_KEY>\"",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://linkdigest.dev/?ref=awesome-ai-agent-tools",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "xiaohongshu",
+        "rednote",
+        "douyin",
+        "tiktok",
+        "youtube",
+        "transcript",
+        "social-media",
+        "remote"
+      ],
+      "notes": "Hosted at https://linkdigest.dev/mcp (official MCP Registry name dev.linkdigest/linkdigest). initialize and tools/list are public; reads need an API key and use paid credits (5 free on sign-up; links someone has already read cost 0). The SDK, CLI, stdio server (pip install linkdigest-mcp) and skills in the repository are MIT; the reading service behind them is closed source. Tools: digest_url, search_links, compare_links, list_batches, check_balance."
+    },
+    {
+      "id": "calorie-cub",
+      "name": "Calorie Cub",
+      "category": "Research & Data",
+      "github": "https://github.com/intuico/calorie-cub-mcp",
+      "stars": 0,
+      "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
+      "install": "claude mcp add --transport http calorie-cub https://mcp.caloriecub.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://caloriecub.com/calorie-tracker-mcp-server",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "nutrition",
+        "health",
+        "food-diary",
+        "remote"
+      ],
+      "notes": "Hosted at https://mcp.caloriecub.com/mcp with OAuth 2.1 sign-in. Free app; Pro is needed for assistant writes. The repository holds the public docs."
     }
   ]
 }
