@@ -2213,6 +2213,26 @@
       ]
     },
     {
+      "id": "scrapeatlas-social-media-agent-skills",
+      "name": "Social Media Agent Skills",
+      "source": "ScrapeAtlas/social-media-agent-skills",
+      "category": "Marketing",
+      "installs": 0,
+      "description": "17 social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening, with data from the ScrapeAtlas MCP server.",
+      "install": "npx skills add ScrapeAtlas/social-media-agent-skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "social-media",
+        "research",
+        "marketing",
+        "tiktok",
+        "instagram",
+        "youtube"
+      ]
+    },
+    {
       "id": "hyperframes",
       "name": "HyperFrames",
       "source": "heygen-com/hyperframes",
@@ -2227,6 +2247,22 @@
         "gsap",
         "motion-graphics"
       ]
+    },
+    {
+      "id": "hearl",
+      "name": "Hearl",
+      "source": "io-oi-ai/hearl",
+      "category": "Marketing",
+      "description": "Teaches agents to work a Hearl inbox of public posts about your product from X, Reddit and Hacker News through the Hearl MCP tools: triage, assign, set due dates and record outcomes. Hearl account and API key required; never posts publicly.",
+      "install": "Copy skills/hearl/ into your skills directory so SKILL.md is at <skills>/hearl/SKILL.md",
+      "license": "MIT",
+      "tags": [
+        "social-listening",
+        "customer-feedback",
+        "triage",
+        "mcp",
+        "cli"
+      ]
     }
-  ]
+]
 }

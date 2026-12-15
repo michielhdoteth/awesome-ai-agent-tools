@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-11-01",
-  "totalPlugins": 65,
+  "lastUpdated": "2026-12-09",
+  "totalPlugins": 66,
   "categories": [
     {
       "name": "Claude Code",
@@ -44,6 +44,10 @@
     },
     {
       "name": "Hermes Agent",
+      "count": 1
+    },
+    {
+      "name": "Antigravity",
       "count": 1
     }
   ],
@@ -878,6 +882,22 @@
       "endpoint": "https://mcp.secuveri.com/mcp",
       "lastUpdated": "2026-12-08",
       "notes": "The plugin is MIT; the hosted service (EU-hosted in Vienna) is not open source. secuveri account required (OAuth sign-in); sandbox sessions are free. No hooks or telemetry."
+    },
+    {
+      "id": "antigravity-context-intelligence",
+      "name": "Antigravity Context Intelligence",
+      "category": "Antigravity",
+      "platform": "Antigravity",
+      "stars": 38,
+      "description": "Context window monitor for Google Antigravity: token breakdown by category, cache hit rate and miss causes, compaction alerts, session cost and quota, in the Desktop side pane, an agy CLI statusline and TUI, and an IDE extension. Reads local session files; no extra LLM calls.",
+      "websiteUrl": "https://github.com/souhhcong/antigravity-context-intelligence",
+      "installCommand": "agy plugin install https://github.com/souhhcong/antigravity-context-intelligence",
+      "license": "MIT",
+      "github": "https://github.com/souhhcong/antigravity-context-intelligence",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "notes": "Registers PreInvocation and PreToolUse (read_file/view_file) agent hooks that return no opinion until a guardrail is enabled under Settings > Beta; the hook entry also runs a one-time move of an install made under the old plugin id (set AGY_CTX_NO_MIGRATE=1 to skip). The side pane checks GitHub for a newer release every 6 hours (on by default, can be unchecked) and only reinstalls when you click Update. No install scripts; no runtime dependencies."
     }
   ]
 }
