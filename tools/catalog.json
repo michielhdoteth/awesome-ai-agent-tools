@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Terminal Enhancement",
@@ -697,6 +697,19 @@
       "stars": 1500,
       "crossPlatform": true,
       "install": "brew install dool"
+    },
+    {
+      "id": "12happy-cli",
+      "name": "12happy CLI",
+      "category": "Monitoring",
+      "description": "Checks a URL from New York, Amsterdam and Tel Aviv and prints each location's HTTP status, response time and SSL days left; --json output, exit code 1 when a location gets no answer.",
+      "url": "https://github.com/12happyhq/12happy-cli",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx 12happy check example.com",
+      "license": "MIT",
+      "website": "https://www.12hpy.com/cli",
+      "notes": "No account, key, telemetry or config file; sends only the URL to 12happy's hosted check API. Useful as a post-deploy smoke test for agents and CI (pipe-safe, no prompts)."
     },
     {
       "id": "starship",
