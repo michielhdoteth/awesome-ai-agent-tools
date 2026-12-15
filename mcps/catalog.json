@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 274,
+  "totalServers": 275,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Finance",
@@ -5646,6 +5646,25 @@
         "linkedin"
       ],
       "notes": "Hosted Streamable HTTP endpoint with OAuth. The publisher also maintains a plugin with 32 skills. Some enrichment and campaign tools use credits or require a paid plan."
+    },
+    {
+      "id": "inplain",
+      "name": "Inplain",
+      "category": "Design",
+      "github": "https://github.com/io-oi-ai/inplain",
+      "stars": 1,
+      "description": "Generates and edits decks, long-form docs and data dashboards as self-contained web pages, publishes a shareable link and exports PPTX, DOCX, XLSX or PDF. Uses your own Anthropic or OpenAI API key or a local Ollama model.",
+      "install": "npm install -g @inplain/cli && plain install",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "presentations",
+        "documents",
+        "dashboards",
+        "pptx",
+        "cli"
+      ],
+      "notes": "`plain install` writes the MCP server entry to the Claude Code, Cursor and VS Code configs. generate_artifact publishes the result to inplain.app and returns a shareable URL. Not related to plain.com."
     }
   ]
 }
