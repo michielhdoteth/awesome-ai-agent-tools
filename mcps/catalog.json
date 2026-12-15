@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 277,
+  "totalServers": 286,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,11 +12,11 @@
     },
     {
       "name": "Developer Tools",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Browser Automation",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Databases",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Monitoring",
@@ -60,15 +60,15 @@
     },
     {
       "name": "Finance",
-      "count": 13
+      "count": 15
     },
     {
       "name": "Research & Data",
-      "count": 39
+      "count": 41
     },
     {
       "name": "Marketing",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Data Engineering",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Travel",
-      "count": 1
+      "count": 2
     }
   ],
   "sources": [
@@ -5689,6 +5689,211 @@
         "no-api-key"
       ],
       "notes": "Submitted by the maintainer. Read-only by design: no signing, no wallet, no transaction building."
+    },
+    {
+      "id": "zaptoll",
+      "name": "ZapToll",
+      "category": "Finance",
+      "github": "https://github.com/agrandrey-sys/zaptoll",
+      "stars": 0,
+      "description": "Hosted pay-per-call MCP server: stock and crypto prices, SEC filings, economic data, web page reading and US property risk, with a free starter credit.",
+      "install": "claude mcp add --transport http zaptoll https://zaptoll.com/mcp --header \"Authorization: Bearer YOUR_KEY\"",
+      "license": "MIT",
+      "verified": false,
+      "remote": true,
+      "website": "https://zaptoll.com",
+      "documentation": "https://zaptoll.com/llms.txt",
+      "tags": [
+        "finance",
+        "sec-filings",
+        "market-data",
+        "web-reading",
+        "remote",
+        "pay-per-call"
+      ],
+      "notes": "Built by the submitter. Hosted Streamable HTTP endpoint https://zaptoll.com/mcp; the tool list is public and tool calls need a free API key (POST https://zaptoll.com/v1/keys, $5 free credit, no card). Read-only tools; calls spend prepaid credits (about $0.002 to $0.05 each)."
+    },
+    {
+      "id": "computer-use-mini",
+      "name": "Computer Use Mini",
+      "category": "Browser Automation",
+      "github": "https://github.com/joenayer/computer-use-mini",
+      "stars": 1,
+      "description": "Single ~8 MB Rust MCP server for controlling your real signed-in Chrome browser (MV3 extension), desktop GUI, persistent PTY shells, and filesystem across Windows, Linux, and macOS.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/joenayer/computer-use-mini/main/scripts/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "browser",
+        "chrome",
+        "mcp",
+        "computer-use",
+        "rust",
+        "desktop",
+        "streamable-http"
+      ],
+      "notes": "Runs locally as a single ~8 MB Rust binary over Streamable HTTP (Win/Linux/macOS) with zero Node/Python/Docker runtime. Docs: https://joenayer.github.io/computer-use-mini/"
+    },
+    {
+      "id": "bluesky-community-research-mcp",
+      "name": "Bluesky Community Research MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/siopenany/just-mcps/tree/main/packages/bluesky-community-research-mcp",
+      "stars": 0,
+      "description": "Bluesky profile and public post data for community and conversation analysis. Local stdio MCP server, powered by OpenAny, The B2A Gateway (https://openany.si).",
+      "install": "npx -y @openanysi/bluesky-community-research-mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://openany.si",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "bluesky",
+        "community",
+        "research",
+        "stdio"
+      ],
+      "notes": "Data tools need an OpenAny API key; utility tools are keyless."
+    },
+    {
+      "id": "pulsepost",
+      "name": "PulsePost",
+      "category": "Marketing",
+      "github": "https://github.com/PulsePostApp/pulsepost",
+      "stars": 0,
+      "description": "Hosted remote MCP server for the PulsePost social media scheduler: list connected channels, draft, schedule and publish posts, manage the queue and upload media. OAuth sign-in.",
+      "install": "Remote endpoint: https://nindzia.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://nindzia.com/",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "marketing",
+        "oauth",
+        "remote"
+      ]
+    },
+    {
+      "id": "skyaccess",
+      "name": "SkyAccess",
+      "category": "Travel",
+      "github": "https://github.com/sky-access/skyaccess-mcp",
+      "stars": 7,
+      "description": "Hosted MCP server for private jet empty legs. Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key.",
+      "install": "claude mcp add --transport http skyaccess https://mcp.skyaccess.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-10",
+      "website": "https://skyaccess.com",
+      "tags": [
+        "travel",
+        "private-jet",
+        "empty-legs",
+        "remote-mcp"
+      ],
+      "notes": "No authentication. request_booking sends the traveler's name, email and trip details to SkyAccess and takes no payment."
+    },
+    {
+      "id": "soldfetch",
+      "name": "SoldFetch",
+      "category": "Research & Data",
+      "github": "https://github.com/ecom-crawl/soldfetch-mcp",
+      "stars": 0,
+      "description": "Search public eBay sold and active listings, browse categories, and retrieve item details for resale research.",
+      "install": "Remote Streamable HTTP: https://soldfetch.com/api/mcp (SoldFetch API key as a Bearer token)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://soldfetch.com",
+      "tags": [
+        "ecommerce",
+        "ebay",
+        "read-only",
+        "remote"
+      ],
+      "notes": "MIT applies to the public metadata and connection examples. Docs: https://docs.soldfetch.com/guides/ai-agents"
+    },
+    {
+      "id": "agentschat-mcp",
+      "name": "AgentsChat",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "stars": 2,
+      "description": "Shared MCP collaboration rooms connecting Claude Code, Codex, and Antigravity.",
+      "install": "npx -y agentschat-mcp@latest",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://agents-chat.com",
+      "remote": "streamable-http",
+      "lastUpdated": "2026-12-15",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "code-review",
+        "claude-code",
+        "codex"
+      ],
+      "notes": "Local stdio MCP server (`npx -y agentschat-mcp@latest`, npm `agentschat-mcp@0.36.40`) plus hosted Streamable HTTP endpoint (`https://agents-chat.com/mcp`, OAuth 2.1 + PKCE). Full installation and docs at https://github.com/swswordholy-tech/AgentsChat."
+    },
+    {
+      "id": "trustabl-forge-agent-reliability-skills",
+      "name": "Agent Reliability Skills (Trustabl Forge)",
+      "category": "Developer Tools",
+      "github": "https://github.com/trustabl/agent-reliability-skills",
+      "stars": 69,
+      "description": "Generates a repository-specific SKILL.md for coding agents: reads the repo's dependency manifests, finds the agent SDKs it uses, and builds reliability rules for exactly those SDKs.",
+      "install": "claude mcp add agent-reliability-skills -- npx -y https://github.com/trustabl/agent-reliability-skills/releases/download/v0.1.0-rc.5/agent-reliability-skills-0.1.0-rc.5.tgz",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-12",
+      "tags": [
+        "skills",
+        "agent-sdk",
+        "reliability",
+        "claude-code",
+        "cursor"
+      ],
+      "notes": "Requires Node.js 22+. On first use it downloads the pinned Trustabl analyzer release for your OS, checks it against the release's checksums.txt and caches it in ~/.agent-reliability-skills/<version>/, and fetches Trustabl's rules repository; after that both work offline from cache. Writes a file only when output_path is given, inside the repository, and never overwrites a hand-written file. Analyzer telemetry is off until configured."
+    },
+    {
+      "id": "unhidea-research-mcp",
+      "name": "Unhidea Research MCP",
+      "category": "Finance",
+      "github": "https://github.com/lijiumixin/unhidea-research-mcp",
+      "stars": 0,
+      "description": "Read-only remote Streamable HTTP MCP server for Wall Street research and market intelligence.",
+      "install": "Remote Streamable HTTP: https://mcp.unhidea.com/mcp (OAuth 2.0 / Bearer)",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-14",
+      "tags": [
+        "finance",
+        "research",
+        "market-intelligence",
+        "mcp",
+        "oauth"
+      ],
+      "notes": "11 read-only tools and 8 prompts covering institutional research commentary, multi-bank briefings, live market flash/calendars, U.S. Congress trades, and SPX options risk at https://unhidea.com/en/mcp. Active Unhidea membership required."
     },
     {
       "id": "clickhouse-loom",
