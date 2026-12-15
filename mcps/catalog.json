@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalServers": 273,
+  "totalServers": 274,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Data Engineering",
@@ -5622,6 +5622,30 @@
         "remote"
       ],
       "notes": "Hosted at https://mcp.caloriecub.com/mcp with OAuth 2.1 sign-in. Free app; Pro is needed for assistant writes. The repository holds the public docs."
+    },
+    {
+      "id": "lead-scorer",
+      "name": "Lead Scorer",
+      "category": "Marketing",
+      "github": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "website": "https://lead-scorer.com/mcp-server",
+      "stars": 0,
+      "description": "Connect an AI agent to one workspace for market monitoring, LinkedIn content scheduling, CRM qualification, outbound campaigns and deal tracking.",
+      "install": "claude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-11",
+      "tags": [
+        "marketing",
+        "crm",
+        "sales",
+        "content",
+        "linkedin"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint with OAuth. The publisher also maintains a plugin with 32 skills. Some enrichment and campaign tools use credits or require a paid plan."
     }
   ]
 }
