@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 114,
+  "lastUpdated": "2026-12-12",
+  "totalTools": 121,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Git Utilities",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Formatting & Linting",
@@ -44,7 +44,7 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI APIs",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 7
+      "count": 9
     }
   ],
   "tools": [
@@ -1291,6 +1291,72 @@
       "sourceType": "official",
       "website": "https://cocoindex.io/blogs/cocomem/",
       "notes": "macOS and Linux, Python 3.11 or later; no Windows yet. `cocomem init` finds the agents' session folders, builds the index, starts a background process that keeps it current (it stops after three idle hours) and offers to connect agents: `cocomem install <agent>` adds an MCP server, a skill or instructions, and for Claude Code a skill and two hooks (SessionStart and PostCompact) in settings.json."
+    },
+    {
+      "id": "agents-md-chain",
+      "name": "AGENTS.md Chain",
+      "category": "Code Analysis",
+      "description": "Inspects Codex AGENTS.md startup order, overrides, fallbacks, and the project byte budget.",
+      "url": "https://github.com/emptygpt/agents-md-chain",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "leevar-battery",
+      "name": "LEEVAR Battery",
+      "category": "Agent Training & Eval",
+      "description": "Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.",
+      "url": "https://github.com/forevercrab321-svg/leevar-battery",
+      "crossPlatform": true,
+      "install": "git clone https://github.com/forevercrab321-svg/leevar-battery && cd leevar-battery && deno task demo",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
+      "id": "trustabl-agent-reliability-analyzer",
+      "name": "Agent Reliability Analyzer",
+      "category": "Agent Security",
+      "description": "Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules (no LLM, no code upload), then applies suggested fixes as targeted edits.",
+      "url": "https://github.com/trustabl/agent-reliability-analyzer",
+      "stars": 94,
+      "crossPlatform": true,
+      "install": "brew install trustabl/tap/trustabl / scoop install trustabl / docker run --rm -v \"$PWD:/repo\" ghcr.io/trustabl/trustabl:latest scan /repo",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Scans download the latest detection rules and vulnerability data by default; --no-rules-update runs offline from the cache. Directly downloaded binaries check for a new release at most once a day on interactive scans and install it after a checksums.txt check; Homebrew, Scoop, npm, Docker and plugin installs are never replaced. Disable with TRUSTABL_NO_UPDATE=1. Telemetry is off by default and asked about on the first interactive scan; schema in TELEMETRY.md. The Claude Code plugin auto-downloads a pinned binary. Also runs as a local stdio MCP server (trustabl mcp)."
+    },
+    {
+      "id": "trustabl-probe",
+      "name": "Trustabl Probe",
+      "category": "Agent Security",
+      "description": "Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.",
+      "url": "https://github.com/trustabl/agent-network-access-probe",
+      "stars": 71,
+      "crossPlatform": true,
+      "install": "brew tap trustabl/autofix && brew install autofix / scoop bucket add trustabl https://github.com/trustabl/scoop-autofix && scoop install autofix",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Binary is named autofix. Needs Docker or OpenShell for sandbox runs. Tools whose code has real-world side effects skip sandbox execution unless --allow-write-tools is passed. Generated fixes use an OpenAI-compatible endpoint you configure (optional). Attestation signing uses Sigstore keyless signing, which records an entry in Sigstore's public transparency log; --no-sign skips it."
     }
   ]
 }
