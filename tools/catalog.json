@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-11-16",
-  "totalTools": 117,
+  "totalTools": 119,
   "categories": [
     {
       "name": "Code Analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Formatting & Linting",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI APIs",
@@ -1317,6 +1317,18 @@
       "license": "MIT",
       "source": "github",
       "sourceType": "community"
+    },
+    {
+      "id": "leevar-battery",
+      "name": "LEEVAR Battery",
+      "category": "Agent Training & Eval",
+      "description": "Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.",
+      "url": "https://github.com/forevercrab321-svg/leevar-battery",
+      "crossPlatform": true,
+      "install": "git clone https://github.com/forevercrab321-svg/leevar-battery && cd leevar-battery && deno task demo",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
     }
   ]
 }
