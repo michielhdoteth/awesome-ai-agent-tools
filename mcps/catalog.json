@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Security",
@@ -4759,6 +4759,29 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "12happy-mcp",
+      "name": "12happy MCP",
+      "category": "Monitoring",
+      "github": "https://github.com/12happyhq/12happy-mcp",
+      "stars": 0,
+      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything.",
+      "install": "claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.12hpy.com/mcp",
+      "npmPackage": "12happy-mcp",
+      "lastUpdated": "2026-12-14",
+      "tags": [
+        "uptime",
+        "monitoring",
+        "incidents",
+        "heartbeat"
+      ],
+      "notes": "stdio server (npm 12happy-mcp, Node 20+) for the hosted 12happy API; needs a 12happy API key, and the Free plan includes one. Read-only tools are marked, and delete_monitor is marked destructive. Also in the official MCP registry as io.github.12happyhq/12happy-mcp."
     },
     {
       "id": "umpirix",
