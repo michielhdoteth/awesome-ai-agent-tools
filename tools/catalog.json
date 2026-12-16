@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 122,
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Agent Memory",
@@ -1367,6 +1367,16 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "agentbox",
+      "name": "AgentBox",
+      "category": "AI Coding CLIs",
+      "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM (local Docker, a Linux VM on macOS, or a cloud sandbox) with its own git branch; git credentials stay on the host.",
+      "url": "https://github.com/madarco/agentbox",
+      "stars": 600,
+      "crossPlatform": true,
+      "install": "npm -g install @madarco/agentbox"
     }
   ]
 }
