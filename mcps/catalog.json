@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -6061,6 +6061,26 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "crawler",
+      "name": "Crawler",
+      "category": "Developer Tools",
+      "github": "https://github.com/YaroslavKupriyanov/Crawler",
+      "stars": 0,
+      "description": "Read-only code recon for AI agents: one call returns a folder map of classes and functions with line numbers, one method with every call site, or an exact line range.",
+      "install": "brew tap YKupriyanov/tap https://gitlab.com/YKupriyanov/homebrew-tap.git && brew trust YKupriyanov/tap && brew install --cask crawler",
+      "license": "GPL-3.0",
+      "verified": false,
+      "website": "https://gitlab.com/YKupriyanov/Crawler",
+      "tags": [
+        "code-search",
+        "codebase-map",
+        "context",
+        "read-only",
+        "macos"
+      ],
+      "notes": "Native C++ stdio server (`crawler --mcp`) with one read-only tool, crawl(path, queries). Prebuilt binary for macOS 11+ on Apple Silicon, signed and notarized by Apple; source on GitLab under GPLv3 (the GitHub repo is a mirror). Maker self-submission."
     }
   ]
 }
