@@ -6061,6 +6061,31 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "datarelay-web-to-llm",
+      "name": "DataRelay Web to LLM (via Apify MCP)",
+      "category": "Research & Data",
+      "github": "https://github.com/apify/apify-mcp-server",
+      "url": "https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper",
+      "stars": 0,
+      "description": "Seven hosted tools that turn websites, articles, PDFs and audio into Markdown and text for LLMs and RAG, served through the official Apify MCP server. Bring your own Apify token; pay-per-result. Author-submitted.",
+      "install": "claude mcp add --transport http datarelay-web-to-llm \"https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper\" --header \"Authorization: Bearer $APIFY_TOKEN\"",
+      "license": "MIT",
+      "website": "https://datarelay.tools/",
+      "remote": "streamable-http",
+      "verified": false,
+      "sourceType": "community",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "web-to-markdown",
+        "rag",
+        "pdf",
+        "transcription",
+        "apify",
+        "remote"
+      ],
+      "notes": "The github link is the open-source Apify MCP server that serves these tools; the tools themselves are hosted Apify Actors by DataRelay (not open source). Listed in the official MCP Registry as io.github.datarelay-tools/web-to-llm. Submitted by the DataRelay team."
     }
   ]
 }
