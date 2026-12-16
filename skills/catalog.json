@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 124,
+  "lastUpdated": "2026-12-16",
+  "totalSkills": 125,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Design",
@@ -2330,6 +2330,22 @@
         "tree-sitter",
         "ast",
         "indexing"
+      ]
+    },
+    {
+      "id": "magic-hour-skills",
+      "name": "Magic Hour AI Media Skills",
+      "source": "magichourhq/skills",
+      "category": "Content",
+      "description": "Official collection of 22 AI video, image, and audio generation skills for coding agents using the Magic Hour MCP server or API (requires a Magic Hour API key/account).",
+      "install": "npx skills add magichourhq/skills",
+      "license": "MIT",
+      "tags": [
+        "video",
+        "image-generation",
+        "audio",
+        "media",
+        "mcp"
       ]
     }
   ]
