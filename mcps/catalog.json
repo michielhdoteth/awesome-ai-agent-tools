@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Mobile",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Travel",
@@ -6061,6 +6061,33 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "testmu-embody",
+      "name": "TestMu Embody",
+      "category": "Mobile",
+      "github": "https://github.com/LambdaTest/embody",
+      "stars": 38,
+      "description": "Hosted MCP server that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus cloud Chrome over CDP. Agents see the screen, tap, type, run shell commands and read device logs.",
+      "install": "claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "remote": true,
+      "website": "https://www.testmuai.com/embody/",
+      "documentation": "https://www.testmuai.com/support/docs/embody-overview/",
+      "tags": [
+        "ios",
+        "android",
+        "real-devices",
+        "simulator",
+        "emulator",
+        "macos",
+        "linux",
+        "computer-use",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Submitted by TestMu AI (the publisher). Hosted Streamable HTTP endpoint https://embody-mcp.lambdatest.com/mcp with OAuth sign-in in the browser; tools/list is public and tool calls need a TestMu AI account. The skills repo is Apache-2.0; the hosted service is commercial, billed per minute in credits, with a free plan of 500 credits and no card. Each machine is wiped when its lease ends. No Windows machines."
     }
   ]
 }
