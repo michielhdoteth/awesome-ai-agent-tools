@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-16",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 23
+      "count": 24
     },
     {
       "name": "AI & Machine Learning",
@@ -6061,6 +6061,27 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "google-jobs-api",
+      "name": "Google Jobs API",
+      "category": "Search",
+      "url": "https://mcp.apify.com?tools=johnvc/Google-Jobs-Scraper",
+      "description": "Hosted MCP tool on Apify that searches Google Jobs by query and location and returns listings as JSON (title, company, location, salary, highlights, apply links). Unofficial, not a Google product; needs an Apify API token, pay per results page.",
+      "install": "claude mcp add --transport http google-jobs \"https://mcp.apify.com?tools=johnvc/Google-Jobs-Scraper\" --header \"Authorization: Bearer <APIFY_TOKEN>\"",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-16",
+      "website": "https://apify.com/johnvc/Google-Jobs-Scraper",
+      "tags": [
+        "jobs",
+        "job-search",
+        "google-jobs",
+        "apify",
+        "remote-mcp"
+      ],
+      "notes": "The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Unofficial Apify actor, not a Google product."
     }
   ]
 }
