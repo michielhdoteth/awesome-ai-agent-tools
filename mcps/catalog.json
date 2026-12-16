@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-16",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Data Engineering",
@@ -1882,7 +1882,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -6061,6 +6061,26 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "seedtopic-mcp",
+      "name": "SeedTopic MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "stars": 0,
+      "description": "Zero-dependency Python 3.10+ stdio MCP server for Reddit subreddit rule prechecks, order previews, and logged-out visibility verification.",
+      "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp@v0.1.0 seedtopic-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://seedtopic.com/en/home",
+      "tags": [
+        "reddit",
+        "community",
+        "marketing",
+        "python",
+        "stdio"
+      ],
+      "notes": "Zero-dependency MIT Python 3.10+ stdio server (5 read-only tools + 2 confirmation-gated write tools) calling SeedTopic REST API. Maker self-submission. Docs: https://seedtopic.com/api-docs#mcp"
     }
   ]
 }
