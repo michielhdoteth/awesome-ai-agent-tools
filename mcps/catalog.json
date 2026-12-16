@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-16",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Finance",
@@ -6061,6 +6061,30 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "cadground",
+      "name": "CADground",
+      "category": "Design",
+      "github": "https://github.com/flatlogic/cadground",
+      "description": "Inspect and measure 3D scans and reconstruct editable CAD in a running CADground workspace.",
+      "install": "npx --yes cadground@latest mcp",
+      "installCommand": "npx --yes cadground@latest mcp",
+      "npmPackage": "cadground",
+      "stars": 136,
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "3d",
+        "cad",
+        "point-cloud",
+        "inspection",
+        "stdio"
+      ],
+      "notes": "Requires Node.js 24+. Start the local editor separately with npx cadground@latest, open its browser workspace and load a scan, then run the stdio MCP connector. Keep the workspace open. The connector needs no API key; the chosen AI client/provider is configured separately. The published cadground 0.4.0 manifest has no install lifecycle scripts. Setup: https://github.com/flatlogic/cadground/blob/master/docs/npm-package.md#connect-an-external-agent"
     }
   ]
 }
