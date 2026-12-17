@@ -6061,6 +6061,27 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "scrapingrabbit-mcp",
+      "name": "ScrapingRabbit MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+      "website": "https://scrapingrabbit.com/integrations/mcp",
+      "stars": 0,
+      "description": "Ready-made tools for YouTube transcripts and channels, TikTok and Instagram profiles, Amazon and Walmart products, and Google Search, Maps and News results as JSON, via a local stdio server.",
+      "install": "claude mcp add scrapingrabbit --env SCRAPINGRABBIT_API_KEY=sr_live_your_key -- npx -y scrapingrabbit-mcp",
+      "license": "MIT",
+      "verified": false,
+      "documentation": "https://scrapingrabbit.com/llms.txt",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ],
+      "notes": "Built by the submitter. The server code is MIT; the scrapingrabbit.com API it calls is a paid service. Needs an API key; a new account gets 1,000 free credits once, no card. Failed calls are not charged. The npm package has no preinstall, install or postinstall script; its prepare script only compiles TypeScript and does not run on registry installs."
     }
   ]
 }

@@ -2331,6 +2331,22 @@
         "ast",
         "indexing"
       ]
+    },
+    {
+      "id": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "source": "scrapingrabbit/scrapingrabbit-skills",
+      "category": "Data",
+      "description": "Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.",
+      "install": "npx skills add scrapingrabbit/scrapingrabbit-skills",
+      "license": "MIT",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ]
     }
   ]
 }
