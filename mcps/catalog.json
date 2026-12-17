@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-18",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Browser Automation",
@@ -6061,6 +6061,31 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "layer-guard",
+      "name": "Layer Guard",
+      "category": "Developer Tools",
+      "github": "https://github.com/ztxtech/layer-guard",
+      "stars": 1,
+      "description": "Checks agent file paths against project placement rules and issues short-lived write receipts.",
+      "install": "claude mcp add layer-guard -- uvx --isolated --python 3.13 --from \"git+https://github.com/ztxtech/layer-guard@3bc612ebea270f3ec90773bcdf7ea153858d6765\" layer-guard-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://ztxtech.github.io/layer-guard/",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "mcp",
+        "guardrails",
+        "file-placement",
+        "hooks",
+        "claude-code",
+        "codex",
+        "stdio"
+      ],
+      "notes": "Local stdio server with check_file_creation and list_categories tools. Reads global and project rules and stores short-lived receipts in ~/.local/state/layer-guard/receipts; no network calls or telemetry. Install is pinned to commit 3bc612e and requires Python 3.13+ and uv. Maintainer self-submission; prepared with AI assistance."
     }
   ]
 }
