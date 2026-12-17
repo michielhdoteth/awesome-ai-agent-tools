@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Marketing",
@@ -6061,6 +6061,25 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "web2md",
+      "name": "Web2MD",
+      "category": "Research & Data",
+      "github": "https://github.com/io-oi-ai/web2md/tree/main/mcp-server",
+      "stars": 1,
+      "description": "Converts webpage URLs, or up to 50 at once, into clean Markdown for LLMs from Claude Desktop, Cursor and other MCP clients.",
+      "install": "npx -y web2md-mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "markdown",
+        "web-to-markdown",
+        "web-scraping",
+        "chrome-extension",
+        "cli"
+      ],
+      "notes": "Needs a Web2MD API key (WEB2MD_API_KEY or web2md login). agent_convert tools work through the Web2MD Chrome extension (Agent Bridge); web2md-mcp-setup registers a native messaging host and writes MCP config for Claude Code, Codex, Claude Desktop and Cursor."
     }
   ]
 }
