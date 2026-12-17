@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Browser Automation",
@@ -6061,6 +6061,29 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "agentest",
+      "name": "agentest",
+      "category": "Developer Tools",
+      "github": "https://github.com/srpadmanabhuni/agentest",
+      "stars": 86,
+      "description": "Lets a coding agent check a recorded AI agent run (OpenTelemetry trace) offline and deterministically for wrong tool calls, skipped approvals and false success claims, with no LLM judge",
+      "install": "uvx --from \"agentest-ai[mcp]\" agentest mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "testing",
+        "agents",
+        "opentelemetry",
+        "traces",
+        "ci",
+        "python"
+      ],
+      "notes": "Local stdio server; reads trace files you pass it and makes no network calls. Install docs: https://github.com/srpadmanabhuni/agentest/blob/main/docs/MCP.md"
     }
   ]
 }
