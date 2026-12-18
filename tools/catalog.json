@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 122,
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Formatting & Linting",
@@ -1367,6 +1367,16 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "memory-cloud",
+      "name": "Memory Cloud",
+      "category": "Agent Memory",
+      "description": "Cloud memory shared across AI Agents: saves project conventions, decisions and lessons from Claude Code, Codex, Cursor and other supported Agents, and recalls them in another Agent, on another computer, or in a new session or project. The local connector syncs authorized Agent sessions to the hosted service; stdio MCP server with MemoryCloud_recall and MemoryCloud_write.",
+      "url": "https://github.com/DomiAi2026/memory-cloud",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "curl -fsSL https://www.memcloud.app/install.sh | sh"
     }
   ]
 }
