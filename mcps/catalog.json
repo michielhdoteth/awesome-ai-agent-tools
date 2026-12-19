@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 218,
+  "lastUpdated": "2026-12-19",
+  "totalServers": 219,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 20
+      "count": 21
     },
     {
       "name": "AI & Machine Learning",
@@ -1956,7 +1956,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -4032,7 +4032,7 @@
       "category": "Security",
       "github": "https://github.com/bernik-bot/ichi-mcp",
       "stars": 0,
-      "description": "Internet Cyber Health Index MCP server — query the daily internet-wide cyber-health band, critical vulnerability advisories, and feed source health from AI agents",
+      "description": "Internet Cyber Health Index MCP server \u2014 query the daily internet-wide cyber-health band, critical vulnerability advisories, and feed source health from AI agents",
       "install": "uvx --from git+https://github.com/bernik-bot/ichi-mcp ichi-mcp",
       "license": "MIT",
       "verified": false,
@@ -4337,6 +4337,29 @@
         "hosting"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://ginta.app/mcp with OAuth 2.1 sign-in; free plan, custom domains on paid plans. The linked repository holds the public connector configs (MIT); the server itself is closed source."
+    },
+    {
+      "id": "hire-overseas",
+      "name": "Hire Overseas",
+      "category": "Search",
+      "github": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+      "stars": 1,
+      "description": "Search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, benchmark salaries, calculate savings, and request introductions",
+      "install": "claude mcp add --transport http hire-overseas https://api.hireoverseas.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "recruiting",
+        "hiring",
+        "remote-talent",
+        "salary-benchmarks",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Keyless hosted Streamable HTTP remote MCP server at https://api.hireoverseas.com/mcp (no API key required for search; OAuth at https://api.hireoverseas.com/mcp/app). Official MCP Registry: io.github.Hire-Overseas/hire-overseas-mcp. Website: https://www.hireoverseas.com"
     }
   ]
 }
