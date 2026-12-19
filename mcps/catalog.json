@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-19",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Data Engineering",
@@ -1882,7 +1882,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -6061,6 +6061,28 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "traxy",
+      "name": "traxy",
+      "category": "Marketing",
+      "github": "https://github.com/traxy-ai/traxy-plugin",
+      "stars": 0,
+      "description": "AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP, and automate LinkedIn and email outbound with optional user approval.",
+      "install": "npx -y traxy-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://traxy.ai",
+      "tags": [
+        "b2b-leads",
+        "icp-prospecting",
+        "outbound",
+        "linkedin",
+        "email",
+        "gtm",
+        "marketing"
+      ],
+      "notes": "Remote Streamable HTTP MCP server at https://api.traxy.ai/api/v1/mcp with OAuth. Official MCP Registry: ai.traxy.api/traxy. Docs: https://docs.traxy.ai/integrations/ai-clients"
     }
   ]
 }
