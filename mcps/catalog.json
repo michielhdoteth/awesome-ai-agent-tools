@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Marketing",
@@ -6061,6 +6061,25 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "twocut-calculators",
+      "name": "TwoCut Calculators",
+      "category": "Research & Data",
+      "github": "https://github.com/okyono4747/twocut-calculators-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, deck, stairs) that return worked steps.",
+      "install": "claude mcp add --transport http twocut https://mcp.twocutweb.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://twocutweb.com/tools/",
+      "tags": [
+        "calculator",
+        "construction",
+        "diy",
+        "remote-mcp"
+      ],
+      "notes": "Remote Streamable HTTP endpoint https://mcp.twocutweb.com/mcp, no auth, free; nothing to install locally. Maker self-submission. Docs: https://github.com/okyono4747/twocut-calculators-mcp"
     }
   ]
 }
