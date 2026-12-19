@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-20",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Monitoring",
@@ -6061,6 +6061,30 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "reevesagents",
+      "name": "reevesagents",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/EschatiaLabs/reevesagents",
+      "stars": 409,
+      "description": "Spawn, read and steer Claude Code, Codex, Kimi, OpenCode and other coding CLIs that run side by side in tmux, each on its own login.",
+      "install": "npx -y reevesagents mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://reevesagents.com",
+      "lastUpdated": "2026-12-20",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "tmux",
+        "claude-code",
+        "codex"
+      ],
+      "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
     }
   ]
 }
