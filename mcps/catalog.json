@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Finance",
@@ -6061,6 +6061,29 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "blenderapi",
+      "name": "BlenderAPI",
+      "category": "Design",
+      "description": "Official remote Streamable HTTP MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
+      "install": "claude mcp add --transport http blenderapi https://blenderapi.com/mcp --header \"Authorization: Bearer <BLENDERAPI_KEY>\"",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://blenderapi.com/mcp",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "blender",
+        "3d",
+        "rendering",
+        "cycles",
+        "gpu",
+        "remote"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://blenderapi.com/mcp. initialize and tools/list are public (11 tools). Paid tools take an API key as Authorization: Bearer and fail closed unless the call sends confirm: true against a quote. The API key, preflight and quotes are free; renders are paid from prepaid credit ($5 minimum). No public source repository; the hosted endpoint is the product."
     }
   ]
 }
