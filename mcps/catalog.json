@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Data Engineering",
@@ -6061,6 +6061,29 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "bulkpublish",
+      "name": "BulkPublish",
+      "category": "Marketing",
+      "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "website": "https://www.bulkpublish.com",
+      "stars": 1,
+      "description": "Hosted MCP server for BulkPublish (https://www.bulkpublish.com): schedule and publish posts, upload media, handle inbox and comments, and read analytics across 15 social networks.",
+      "install": "claude mcp add --transport http bulkpublish https://mcp.bulkpublish.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "marketing",
+        "analytics",
+        "remote"
+      ],
+      "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     }
   ]
 }
