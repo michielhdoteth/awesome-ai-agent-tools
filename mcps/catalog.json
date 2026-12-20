@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-20",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Agent Orchestration",
@@ -6061,6 +6061,27 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "sealedin-mcp",
+      "name": "SealedIn MCP",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/sealedin/sealedin.github.io",
+      "description": "Model, price and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes.",
+      "install": "npx -y sealedin-mcp@0.2.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-20",
+      "tags": [
+        "mcp",
+        "privacy",
+        "ai-router",
+        "uncensored",
+        "abliterated"
+      ],
+      "notes": "Official adapter source is in mcp/. Node.js 22+. Public discovery is free and read-only; remote endpoint https://sealedin-mcp.vercel.app/mcp needs no key and never runs inference. Local inference is opt-in and prepaid. No install hooks or auto-update daemon in the package; npx runs the pinned version. Privacy boundaries: https://sealedin.ai/trust. Submitted on behalf of the operator with AI assistance."
     }
   ]
 }
