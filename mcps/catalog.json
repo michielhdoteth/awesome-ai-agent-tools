@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "totalServers": 309,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 35
     },
     {
       "name": "Browser Automation",
@@ -32,11 +32,11 @@
     },
     {
       "name": "Communication",
-      "count": 21
+      "count": 26
     },
     {
       "name": "Search",
-      "count": 23
+      "count": 24
     },
     {
       "name": "AI & Machine Learning",
@@ -44,11 +44,11 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Monitoring",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Security",
@@ -64,11 +64,11 @@
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Marketing",
-      "count": 28
+      "count": 33
     },
     {
       "name": "Data Engineering",
@@ -6061,6 +6061,358 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "book-with-human",
+      "name": "BookWithHuman",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/book-with-human-mcp",
+      "stars": 1,
+      "description": "Real human assistants call venues that do not offer online booking and lock in your slot",
+      "install": "claude mcp add --transport http book-with-human https://bookwithhuman.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "booking",
+        "phone-calls",
+        "human-in-the-loop",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://bookwithhuman.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/book-with-human-mcp. Docs: https://bookwithhuman.com/connect"
+    },
+    {
+      "id": "florist-drop",
+      "name": "FloristDrop",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/florist-drop-mcp",
+      "stars": 1,
+      "description": "Same-day local flower delivery arranged directly with top-rated neighborhood florists",
+      "install": "claude mcp add --transport http florist-drop https://floristdrop.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "flowers",
+        "delivery",
+        "gifting",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://floristdrop.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/florist-drop-mcp. Docs: https://floristdrop.com/connect"
+    },
+    {
+      "id": "get-real-quotes",
+      "name": "GetRealQuotes",
+      "category": "Research & Data",
+      "github": "https://github.com/IRL-MCPs/get-real-quotes-mcp",
+      "stars": 1,
+      "description": "Real human operators call local vendors and return 3 itemized quotes",
+      "install": "claude mcp add --transport http get-real-quotes https://getrealquotes.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "quotes",
+        "vendors",
+        "procurement",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://getrealquotes.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/get-real-quotes-mcp. Docs: https://getrealquotes.com/connect"
+    },
+    {
+      "id": "human-cancel",
+      "name": "HumanCancel",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/human-cancel-mcp",
+      "stars": 1,
+      "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills",
+      "install": "claude mcp add --transport http human-cancel https://humancancel.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "subscriptions",
+        "bills",
+        "negotiation",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://humancancel.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/human-cancel-mcp. Docs: https://humancancel.com/connect"
+    },
+    {
+      "id": "human-secret-shop",
+      "name": "HumanSecretShop",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/human-secret-shop-mcp",
+      "stars": 1,
+      "description": "Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding",
+      "install": "claude mcp add --transport http human-secret-shop https://humansecretshop.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "mystery-shopping",
+        "competitive-intelligence",
+        "audits",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://humansecretshop.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/human-secret-shop-mcp. Docs: https://humansecretshop.com/connect"
+    },
+    {
+      "id": "ink-card",
+      "name": "InkCardHQ",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/ink-card-mcp",
+      "stars": 1,
+      "description": "Real pen-written cards and physical gift cards, mailed from our card desk",
+      "install": "claude mcp add --transport http ink-card https://inkcardhq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "handwritten-cards",
+        "gift-cards",
+        "mail",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://inkcardhq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/ink-card-mcp. Docs: https://inkcardhq.com/connect"
+    },
+    {
+      "id": "overseas-salary",
+      "name": "OverseasSalary",
+      "category": "Search",
+      "github": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+      "stars": 1,
+      "description": "Global 2026 offshore salary benchmark estimates and hiring plans",
+      "install": "claude mcp add --transport http overseas-salary https://overseassalary.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "salaries",
+        "compensation",
+        "benchmarks",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://overseassalary.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/overseas-salary-mcp. Docs: https://overseassalary.com/connect"
+    },
+    {
+      "id": "file-it",
+      "name": "PortalFiler",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/IRL-MCPs/file-it-mcp",
+      "stars": 1,
+      "description": "Submit legacy web forms and business or civic portals with verified confirmation proof",
+      "install": "claude mcp add --transport http file-it https://portalfiler.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "filings",
+        "forms",
+        "permits",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://portalfiler.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/file-it-mcp. Docs: https://portalfiler.com/connect"
+    },
+    {
+      "id": "post-escrow",
+      "name": "PostEscrow",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/post-escrow-mcp",
+      "stars": 1,
+      "description": "Direct-publisher guest posts backed by 12-month live escrow",
+      "install": "claude mcp add --transport http post-escrow https://postescrow.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "guest-posts",
+        "seo",
+        "escrow",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://postescrow.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/post-escrow-mcp. Docs: https://postescrow.com/connect"
+    },
+    {
+      "id": "print-drop",
+      "name": "PrintDropHQ",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/print-drop-mcp",
+      "stars": 1,
+      "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets",
+      "install": "claude mcp add --transport http print-drop https://printdrophq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "printing",
+        "fulfillment",
+        "shipping",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://printdrophq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/print-drop-mcp. Docs: https://printdrophq.com/connect"
+    },
+    {
+      "id": "real-user-qa",
+      "name": "RealUserQA",
+      "category": "Developer Tools",
+      "github": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+      "stars": 1,
+      "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video",
+      "install": "claude mcp add --transport http real-user-qa https://realuserqa.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "qa",
+        "testing",
+        "bug-reports",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://realuserqa.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/real-user-qa-mcp. Docs: https://realuserqa.com/connect"
+    },
+    {
+      "id": "send-real-ink",
+      "name": "SendRealInk",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+      "stars": 1,
+      "description": "Send real handwritten letters on heavy stationery with real pen ink and postage stamps",
+      "install": "claude mcp add --transport http send-real-ink https://sendrealink.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "handwritten-letters",
+        "mail",
+        "outreach",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://sendrealink.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/send-real-ink-mcp. Docs: https://sendrealink.com/connect"
+    },
+    {
+      "id": "share-my-report",
+      "name": "ShareMyReport",
+      "category": "Developer Tools",
+      "github": "https://github.com/IRL-MCPs/share-my-report-mcp",
+      "stars": 1,
+      "description": "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages",
+      "install": "claude mcp add --transport http share-my-report https://sharemyreport.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "reports",
+        "publishing",
+        "markdown",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://sharemyreport.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/share-my-report-mcp. Docs: https://sharemyreport.com/connect"
+    },
+    {
+      "id": "stayed-live",
+      "name": "StayedLive",
+      "category": "Monitoring",
+      "github": "https://github.com/IRL-MCPs/stayed-live-mcp",
+      "stars": 1,
+      "description": "24/7 website, competitor change, restock, and backlink takedown monitor",
+      "install": "claude mcp add --transport http stayed-live https://stayedlive.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "website-monitoring",
+        "change-detection",
+        "alerts",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://stayedlive.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/stayed-live-mcp. Docs: https://stayedlive.com/connect"
+    },
+    {
+      "id": "submit-my-dir",
+      "name": "SubmitMyDir",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+      "stars": 1,
+      "description": "Launch your product across 50+ startup & AI directories",
+      "install": "claude mcp add --transport http submit-my-dir https://submitmydir.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "directories",
+        "product-launch",
+        "marketing",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://submitmydir.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/submit-my-dir-mcp. Docs: https://submitmydir.com/connect"
+    },
+    {
+      "id": "usps-proof",
+      "name": "MailProof",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/usps-proof-mcp",
+      "stars": 1,
+      "description": "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat",
+      "install": "claude mcp add --transport http usps-proof https://mailproofhq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "usps",
+        "certified-mail",
+        "physical-mail",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://mailproofhq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/usps-proof-mcp. Docs: https://mailproofhq.com/connect"
     }
   ]
 }
