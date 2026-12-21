@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-21",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Agent Orchestration",
@@ -6061,6 +6061,30 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "lobu",
+      "name": "Lobu",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/lobu-ai/lobu",
+      "website": "https://lobu.ai/mcp/",
+      "stars": 244,
+      "description": "Open-source context layer and ontology for AI agents: defines entities, relationships, segments, and metrics once so every agent reads them the same way, with permission-aware shared memory and organization connector approval policies",
+      "install": "npx @lobu/cli@latest connect",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "context",
+        "ontology",
+        "memory",
+        "mcp",
+        "knowledge-graph"
+      ],
+      "notes": "Hosted Streamable HTTP MCP endpoint at https://lobu.ai/mcp with OAuth sign-in (Lobu account required). `npx @lobu/cli@latest connect` detects a supported client and installs the MCP config and optional skill bundle, writing client config files. The engine is Apache-2.0 and self-hostable; the Mac and Chrome companion apps are free but not open source. Submitted by a Lobu maintainer."
     }
   ]
 }
