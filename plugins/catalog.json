@@ -927,6 +927,22 @@
       "endpoint": "https://api.phoenix.so/mcp",
       "lastUpdated": "2026-12-14",
       "notes": "The plugin is MIT; the hosted service is not open source. Rush account required (OAuth sign-in). Skills start a cloud run only when the person names Rush or says yes when asked. No hooks or telemetry. Also installs in Codex, Cursor and Gemini CLI."
+    },
+    {
+      "id": "agent-roundtable",
+      "name": "Agent Roundtable",
+      "category": "Codex",
+      "platform": "Codex",
+      "stars": 1,
+      "installs": null,
+      "description": "Read-only multidisciplinary decision-review plugin with 20 workflow skills, separately installable native role definitions, and offline roster/report controls.",
+      "websiteUrl": "https://github.com/amirrezaardebili/agent-roundtable",
+      "installCommand": "codex plugin marketplace add amirrezaardebili/agent-roundtable\ncodex plugin add agent-roundtable@agent-roundtable-community",
+      "license": "MIT",
+      "github": "https://github.com/amirrezaardebili/agent-roundtable",
+      "source": "github",
+      "sourceType": "community",
+      "notes": "Plugin installs skills; project installer installs native role definitions separately. Optional external model calls require user-provided keys and consent. Local report rendering does not call models. Review source and installation scope before enabling."
     }
   ]
 }
