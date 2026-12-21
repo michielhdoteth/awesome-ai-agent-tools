@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 122,
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Agent Memory",
@@ -1367,6 +1367,16 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "claude-limit-saver",
+      "name": "Claude Limit Saver",
+      "category": "AI Coding CLIs",
+      "description": "Local Rust CLI that compresses prompts/context, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network.",
+      "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+      "stars": 2,
+      "crossPlatform": true,
+      "install": "cargo install claude-limit-saver"
     }
   ]
 }
