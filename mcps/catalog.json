@@ -2404,7 +2404,7 @@
       "category": "AI & Machine Learning",
       "github": "https://github.com/mnemoverse/mcp-memory-server",
       "stars": 21,
-      "description": "Hosted persistent memory over MCP: recall is re-ranked by feedback on whether a memory helped, unused memories decay by recency, one key shared across Claude Code, Cursor, VS Code and ChatGPT",
+      "description": "Persistent memory across Claude Code, Cursor, VS Code and ChatGPT. The ChatGPT plugin uses OAuth. For clients using API keys, use a separate key per client. Feedback influences recall.",
       "install": "npx -y @mnemoverse/mcp-memory-server",
       "license": "MIT",
       "verified": false,
