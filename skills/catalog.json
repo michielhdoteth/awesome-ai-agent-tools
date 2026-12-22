@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 127,
+  "totalSkills": 128,
   "categories": [
     {
       "name": "Development",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Data",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Security",
@@ -2381,6 +2381,22 @@
         "writing",
         "rewriting",
         "multilingual"
+      ]
+    },
+    {
+      "id": "youtube-transcript",
+      "name": "YouTube Transcript",
+      "source": "Plainprobe/plainprobe-skills",
+      "category": "Data",
+      "description": "Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.",
+      "install": "npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript",
+      "license": "MIT",
+      "tags": [
+        "youtube",
+        "transcripts",
+        "rag",
+        "apify",
+        "video"
       ]
     }
   ]
