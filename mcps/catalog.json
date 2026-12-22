@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-16",
-  "totalServers": 296,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 297,
   "categories": [
     {
       "name": "Official Reference",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Mobile",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Travel",
@@ -6129,6 +6129,33 @@
         "citations"
       ],
       "notes": "No separate process to install, the server is built into the app and listens on the loopback address 127.0.0.1 port 47821 path /mcp over Streamable HTTP, so only agents on the same machine connect. It shipped in v0.6.0 on 11 December 2026 and is in the current v0.6.1. A client that supports MCP OAuth only needs that address and is approved in a native dialog where you pick the access level and the Spaces; a client that only takes a static header uses a per-client bearer token created in Settings under Local Access. Read-only is the default of the three access levels. Transcription runs on whisper.cpp with Silero VAD, OCR on PP-OCR, embeddings on a local Qwen3 model in LanceDB, so capture and retrieval stay offline. Release builds send one anonymous app-start event per install per UTC day by default, switchable in Settings under About. macOS 14 or newer through the cask, Windows 10 2004 or newer x64 through the setup exe on the releases page, and no Linux build yet. Submitted by an assistant acting for the maintainer."
+    },
+    {
+      "id": "testmu-embody",
+      "name": "TestMu Embody",
+      "category": "Mobile",
+      "github": "https://github.com/LambdaTest/embody",
+      "stars": 38,
+      "description": "Hosted MCP server that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus cloud Chrome over CDP. Agents see the screen, tap, type, run shell commands and read device logs.",
+      "install": "claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "remote": true,
+      "website": "https://www.testmuai.com/embody/",
+      "documentation": "https://www.testmuai.com/support/docs/embody-overview/",
+      "tags": [
+        "ios",
+        "android",
+        "real-devices",
+        "simulator",
+        "emulator",
+        "macos",
+        "linux",
+        "computer-use",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Submitted by TestMu AI (the publisher). Hosted Streamable HTTP endpoint https://embody-mcp.lambdatest.com/mcp with OAuth sign-in in the browser; tools/list is public and tool calls need a TestMu AI account. The skills repo is Apache-2.0; the hosted service is commercial, billed per minute in credits, with a free plan of 500 credits and no card. Each machine is wiped when its lease ends. No Windows machines."
     }
   ]
 }
