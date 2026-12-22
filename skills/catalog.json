@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-19",
-  "totalSkills": 129,
+  "lastUpdated": "2026-12-22",
+  "totalSkills": 130,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Content",
@@ -2413,6 +2413,23 @@
         "outreach",
         "cli",
         "lead-generation"
+      ]
+    },
+    {
+      "id": "orca-starter",
+      "name": "orca-starter",
+      "source": "Tains-Max/orca-starter",
+      "category": "Productivity",
+      "description": "Open-source plain-Markdown AI starting manual and dual SKILL.md pack (orca-starter + orca-for-everyone) with zero daemon and zero telemetry: 6 working habits, 6 safety red lines, true-vs-shared quota cheat sheet, scout-proven-skills-first workflow, and persistent Never-Again memory across Orca, Claude Code, Codex, Cursor, Windsurf, Antigravity, and web chats.",
+      "install": "npx skills add Tains-Max/orca-starter",
+      "license": "MIT",
+      "tags": [
+        "starter-manual",
+        "workflow",
+        "quota-safety",
+        "guardrails",
+        "memory",
+        "cross-platform"
       ]
     }
   ]
