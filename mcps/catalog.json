@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 346,
+  "lastUpdated": "2026-12-22",
+  "totalServers": 349,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 40
+      "count": 42
     },
     {
       "name": "Browser Automation",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Agent Orchestration",
@@ -7246,6 +7246,68 @@
         "remote"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://blenderapi.com/mcp. initialize and tools/list are public (11 tools). Paid tools take an API key as Authorization: Bearer and fail closed unless the call sends confirm: true against a quote. The API key, preflight and quotes are free; renders are paid from prepaid credit ($5 minimum). No public source repository; the hosted endpoint is the product."
+    },
+    {
+      "id": "kyb",
+      "name": "KYB",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/alex09x/kyb",
+      "stars": 59,
+      "description": "Search a Git-backed knowledge base for project decisions, open tasks and incidents across agent sessions.",
+      "install": "brew install alex09x/apps/kyb",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "agent-memory",
+        "knowledge-base",
+        "git",
+        "tasks"
+      ],
+      "notes": "Start the shared server with `brew services start kyb` and connect an HTTP MCP client to `/mcp` on port 9310. For read-only access to local sessions, run `kyb journal mcp` in the checkout."
+    },
+    {
+      "id": "prod-code",
+      "name": "prod-code",
+      "category": "Developer Tools",
+      "github": "https://github.com/alex09x/prod-code",
+      "stars": 36,
+      "description": "Navigate and refactor code, then run builds and tests on a remote development machine.",
+      "install": "brew install alex09x/apps/prod-code",
+      "license": "MIT OR Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "code-navigation",
+        "refactoring",
+        "remote-builds",
+        "testing"
+      ],
+      "notes": "Homebrew installs the client and server but starts neither. Configure a trusted remote node, set `PROD_CODE_REMOTE` and run `prod-code mcp` over stdio in the checkout."
+    },
+    {
+      "id": "xref",
+      "name": "XRef",
+      "category": "Developer Tools",
+      "github": "https://github.com/alex09x/xref",
+      "stars": 6,
+      "description": "Trace cross-references and call graphs in compiled binaries and read structured pseudo-C without running the binary.",
+      "install": "cargo install xref-code --locked",
+      "license": "MIT OR Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "reverse-engineering",
+        "binary-analysis",
+        "call-graphs"
+      ],
+      "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
     }
   ]
 }
