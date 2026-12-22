@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-16",
-  "totalServers": 301,
+  "lastUpdated": "2026-12-22",
+  "totalServers": 304,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Browser Automation",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Finance",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Marketing",
@@ -1882,7 +1882,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -6247,6 +6247,71 @@
         "stdio"
       ],
       "notes": "Requires Node.js 24+. Start the local editor separately with npx cadground@latest, open its browser workspace and load a scan, then run the stdio MCP connector. Keep the workspace open. The connector needs no API key; the chosen AI client/provider is configured separately. The published cadground 0.4.0 manifest has no install lifecycle scripts. Setup: https://github.com/flatlogic/cadground/blob/master/docs/npm-package.md#connect-an-external-agent"
+    },
+    {
+      "id": "cublet",
+      "name": "Cublet",
+      "category": "Developer Tools",
+      "github": "https://github.com/Undertone0809/Cublet",
+      "stars": 13,
+      "description": "Standalone Rust MCP server and macOS disk space analyzer for diagnosing APFS System Data growth and safely reclaiming verified rebuildable caches (Xcode, Docker, AI tools).",
+      "install": "brew install --cask cublet",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cublet.cc",
+      "tags": [
+        "macos",
+        "disk",
+        "cache",
+        "rust",
+        "cleanup"
+      ],
+      "notes": "Open-source MIT local MCP server. Maintainer self-submission. Docs: https://cublet.cc"
+    },
+    {
+      "id": "can-mcp",
+      "name": "Can MCP",
+      "category": "Design",
+      "url": "https://can.zeeland.studio/mcp",
+      "website": "https://can.zeeland.studio",
+      "stars": 0,
+      "description": "Local-first infinite canvas for notes, images, mind maps, and flowcharts on Web and macOS with an official MCP server and React SDK so coding agents can read and arrange visual boards.",
+      "install": "See https://can.zeeland.studio/mcp",
+      "license": "Proprietary",
+      "verified": false,
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "canvas",
+        "notes",
+        "mindmap",
+        "flowchart",
+        "local-first"
+      ],
+      "notes": "Free Web and macOS app with official MCP server. Maintainer self-submission. Docs: https://can.zeeland.studio/mcp"
+    },
+    {
+      "id": "memos-day-mcp",
+      "name": "Memos MCP",
+      "category": "Research & Data",
+      "url": "https://memos.day/docs/integrations/mcp/",
+      "website": "https://memos.day",
+      "stars": 0,
+      "description": "Personal notebook for thoughts, photos, and voice notes with an official 36-tool Streamable HTTP MCP server for agent note search, capture, and tagging.",
+      "install": "See https://memos.day/docs/integrations/mcp/",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "notes",
+        "voice",
+        "knowledge",
+        "streamable-http",
+        "mcp"
+      ],
+      "notes": "Personal notebook with official Streamable HTTP MCP endpoint. Maintainer self-submission. Docs: https://memos.day/docs/integrations/mcp/"
     }
   ]
 }
