@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 302,
+  "totalServers": 303,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Marketing",
@@ -6267,6 +6267,25 @@
         "macos"
       ],
       "notes": "Native C++ stdio server (`crawler --mcp`) with one read-only tool, crawl(path, queries). Prebuilt binary for macOS 11+ on Apple Silicon, signed and notarized by Apple; source on GitLab under GPLv3 (the GitHub repo is a mirror). Maker self-submission."
+    },
+    {
+      "id": "web2md",
+      "name": "Web2MD",
+      "category": "Research & Data",
+      "github": "https://github.com/io-oi-ai/web2md/tree/main/mcp-server",
+      "stars": 1,
+      "description": "Converts webpage URLs, or up to 50 at once, into clean Markdown for LLMs from Claude Desktop, Cursor and other MCP clients.",
+      "install": "npx -y web2md-mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "markdown",
+        "web-to-markdown",
+        "web-scraping",
+        "chrome-extension",
+        "cli"
+      ],
+      "notes": "Needs a Web2MD API key (WEB2MD_API_KEY or web2md login). agent_convert tools work through the Web2MD Chrome extension (Agent Bridge); web2md-mcp-setup registers a native messaging host and writes MCP config for Claude Code, Codex, Claude Desktop and Cursor."
     }
   ]
 }
