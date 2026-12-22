@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-19",
-  "totalServers": 332,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 333,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Marketing",
@@ -6936,6 +6936,25 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP endpoint at https://mcp.agnost.ai/mcp. OAuth 2.1 with dynamic client registration and PKCE, so an unauthenticated initialize returns 401. Agnost AI account required; works on the free plan. The hosted service is not open source. Nothing is installed locally, and there are no hooks or client-side telemetry."
+    },
+    {
+      "id": "twocut-calculators",
+      "name": "TwoCut Calculators",
+      "category": "Research & Data",
+      "github": "https://github.com/okyono4747/twocut-calculators-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, deck, stairs) that return worked steps.",
+      "install": "claude mcp add --transport http twocut https://mcp.twocutweb.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://twocutweb.com/tools/",
+      "tags": [
+        "calculator",
+        "construction",
+        "diy",
+        "remote-mcp"
+      ],
+      "notes": "Remote Streamable HTTP endpoint https://mcp.twocutweb.com/mcp, no auth, free; nothing to install locally. Maker self-submission. Docs: https://github.com/okyono4747/twocut-calculators-mcp"
     }
   ]
 }
