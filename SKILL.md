@@ -9,7 +9,7 @@ description: >
 
 # Awesome AI Agent Tools
 
-> Installable AI agent components for coding assistants: skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, and CLI tools.
+> Installable AI agent components for coding assistants: skills, MCP servers, agent workflows, agents, hooks, plugins, prompts, and CLI tools.
 
 ## What This Skill Does
 

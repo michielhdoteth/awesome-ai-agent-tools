@@ -73,13 +73,13 @@ const CATALOGS = [
     plural: 'loops',
   },
   {
-    file: 'subagents/catalog.json',
-    key: 'subagents',
-    name: 'Subagents',
-    title: 'Subagents Catalog',
+    file: 'agents/catalog.json',
+    key: 'agents',
+    name: 'Agents',
+    title: 'Agents Catalog',
     desc: 'Specialized agent definitions with model routing',
-    folder: 'subagents',
-    plural: 'subagents',
+    folder: 'agents',
+    plural: 'agents',
   },
   {
     file: 'hooks/catalog.json',
@@ -346,7 +346,7 @@ ${table}`;
 
 </div>
 
-Skills, MCP servers, agent workflows, subagents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
+Skills, MCP servers, agent workflows, agents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding assistants.
 
 **${totalCount}** installable components across **${categoryCount}** categories. Every entry is sourced from a real open-source project. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 

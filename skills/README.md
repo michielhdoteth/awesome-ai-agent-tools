@@ -2,21 +2,21 @@
 
 Reusable AI agent skills following the SKILL.md standard
 
-**124** entries across **9** categories.
+**130** entries across **9** categories.
 
 ## Categories
 
 - **Development** (36)
 - **Productivity** (22)
-- **Design** (14)
-- **Content** (13)
-- **Marketing** (12)
+- **Design** (15)
+- **Content** (15)
+- **Marketing** (13)
+- **Data** (11)
 - **DevOps** (9)
-- **Data** (9)
 - **Testing** (6)
 - **Security** (3)
 
-## All 124 skills
+## All 130 skills
 
 | Name                                             | Category     | Description                                                                                                                                                                                                                                      | Source                                                                                                          | Badges                                                                                                                                                                                                                                         |
 | ------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -144,6 +144,12 @@ Reusable AI agent skills following the SKILL.md standard
 | Browz                                            | Productivity | Does web tasks in a separate Browz browser profile per task over MCP or CDP, and hands sign-ins to a person; Browz desktop app required (free plan).                                                                                             | [GoBrowz/browz-agent-recipes](https://github.com/GoBrowz/browz-agent-recipes)                                   | ![Stars](https://img.shields.io/github/stars/GoBrowz/browz-agent-recipes?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/GoBrowz/browz-agent-recipes?style=flat)                                   |
 | Health Vietnam Clinical & Nutrition Skills       | Data         | 5 evidence-based clinical and nutrition SKILL.md skills (medical Q&A, lab interpretation, WHO Asia-Pacific nutrition/GLP-1 planning, maternal wellness, 15-language navigation) with a zero-auth Remote MCP server and 16 clinical calculators.  | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)                           | ![Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/healthvietnam/healthvietnam.com?style=flat)                           |
 | CocoIndex Code                                   | Development  | AST-based semantic code search: the agent indexes a repository and searches it with the ccc CLI.                                                                                                                                                 | [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)                                   | ![Stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex-code?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/cocoindex-io/cocoindex-code?style=flat)                                   |
+| Magic Hour AI Media Skills                       | Content      | Official collection of 22 AI video, image, and audio generation skills for coding agents using the Magic Hour MCP server or API (requires a Magic Hour API key/account).                                                                         | [magichourhq/skills](https://github.com/magichourhq/skills)                                                     | ![Stars](https://img.shields.io/github/stars/magichourhq/skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/magichourhq/skills?style=flat)                                                     |
+| ScrapingRabbit                                   | Data         | Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.                                                                                                                                    | [scrapingrabbit/scrapingrabbit-skills](https://github.com/scrapingrabbit/scrapingrabbit-skills)                 | ![Stars](https://img.shields.io/github/stars/scrapingrabbit/scrapingrabbit-skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/scrapingrabbit/scrapingrabbit-skills?style=flat)                 |
+| HumanPen                                         | Content      | Rewrites .docx/.pptx documents natively in their original language (35 languages, incl. Arabic), whole file or selected/flagged passages, keeping formatting, tables, citations and formulas; HumanPen account and credits required.             | [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)                                           | ![Stars](https://img.shields.io/github/stars/humanpen/humanpen-skill?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/humanpen/humanpen-skill?style=flat)                                           |
+| YouTube Transcript                               | Data         | Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.                                                                                                | [Plainprobe/plainprobe-skills](https://github.com/Plainprobe/plainprobe-skills)                                 | ![Stars](https://img.shields.io/github/stars/Plainprobe/plainprobe-skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Plainprobe/plainprobe-skills?style=flat)                                 |
+| FirstSales                                       | Marketing    | Runs FirstSales cold email work through its CLI: campaign results, contacts, reply inbox and lead signals, with each write shown as a dry run first.                                                                                             | [firstsalesio/firstsales-skills](https://github.com/firstsalesio/firstsales-skills)                             | ![Stars](https://img.shields.io/github/stars/firstsalesio/firstsales-skills?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/firstsalesio/firstsales-skills?style=flat)                             |
+| Mova UI                                          | Design       | Agent skill (skills/mova-ui/SKILL.md) and offline source-copy CLI for 220+ MIT-licensed interactive React motion components and View Transitions effects.                                                                                        | [Undertone0809/mova-ui](https://github.com/Undertone0809/mova-ui)                                               | ![Stars](https://img.shields.io/github/stars/Undertone0809/mova-ui?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/Undertone0809/mova-ui?style=flat)                                               |
 
 ---
 
