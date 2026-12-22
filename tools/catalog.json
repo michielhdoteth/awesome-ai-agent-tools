@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-11-16",
-  "totalTools": 113,
+  "lastUpdated": "2026-12-15",
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Git Utilities",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud & DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "AI Coding CLIs",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 4
+      "count": 7
     },
     {
       "name": "Formatting & Linting",
@@ -44,11 +44,11 @@
     },
     {
       "name": "API Testing",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Monitoring",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Terminal Enhancement",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 7
+      "count": 8
     },
     {
       "name": "AI APIs",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 7
+      "count": 9
     }
   ],
   "tools": [
@@ -699,6 +699,19 @@
       "install": "brew install dool"
     },
     {
+      "id": "12happy-cli",
+      "name": "12happy CLI",
+      "category": "Monitoring",
+      "description": "Checks a URL from New York, Amsterdam and Tel Aviv and prints each location's HTTP status, response time and SSL days left; --json output, exit code 1 when a location gets no answer.",
+      "url": "https://github.com/12happyhq/12happy-cli",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx 12happy check example.com",
+      "license": "MIT",
+      "website": "https://www.12hpy.com/cli",
+      "notes": "No account, key, telemetry or config file; sends only the URL to 12happy's hosted check API. Useful as a post-deploy smoke test for agents and CI (pipe-safe, no prompts)."
+    },
+    {
       "id": "starship",
       "name": "Starship",
       "category": "Terminal Enhancement",
@@ -839,6 +852,16 @@
       "install": "npx drevon init"
     },
     {
+      "id": "valorbrain-cli",
+      "name": "ValorBrain CLI",
+      "category": "Agent Memory",
+      "description": "Zero-dependency Node CLI for shared agent memory: store and search dated facts, decisions and handoffs on the hosted ValorBrain service, and bridge stdio MCP clients to it.",
+      "url": "https://github.com/ValorBrain/valorbrain-cli",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "npx @valorbrain/cli init --agent"
+    },
+    {
       "id": "yylo-benchmark",
       "name": "YYLO Benchmark",
       "category": "Agent Training & Eval",
@@ -942,11 +965,11 @@
       "id": "system-one-api",
       "name": "System One API",
       "category": "AI APIs",
-      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars≈2).",
+      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars\u22482).",
       "url": "https://github.com/ziyu/system-one-sdk",
       "stars": 2,
       "crossPlatform": true,
-      "install": "npm install @system-one-ai/core — docs https://system-one.dev/en/api"
+      "install": "npm install @system-one-ai/core \u2014 docs https://system-one.dev/en/api"
     },
     {
       "id": "talavine-code",
@@ -1253,6 +1276,107 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Self-updates by default: hooks ask npm for `latest` every four hours and swap in a new runtime after an npm provenance check and a self-test. Disable with THUMBGATE_NO_AUTO_UPDATE=1 or \"autoUpdate\": false in ~/.thumbgate/config.json. Installing the plugin adds six agent hooks, including a PreToolUse gate on every tool call. The published package is 827 files and 12 MB and needs Node 22 or newer. MIT CLI with paid tiers; telemetry is opt-in."
+    },
+    {
+      "id": "cocomem",
+      "name": "cocomem",
+      "category": "Agent Memory",
+      "description": "Searches the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor: SQLite FTS5 over the logs already on disk, no model. CLI, MCP server and skill.",
+      "url": "https://github.com/cocoindex-io/cocomem",
+      "stars": 21,
+      "crossPlatform": false,
+      "install": "uv tool install cocomem && cocomem init",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://cocoindex.io/blogs/cocomem/",
+      "notes": "macOS and Linux, Python 3.11 or later; no Windows yet. `cocomem init` finds the agents' session folders, builds the index, starts a background process that keeps it current (it stops after three idle hours) and offers to connect agents: `cocomem install <agent>` adds an MCP server, a skill or instructions, and for Claude Code a skill and two hooks (SessionStart and PostCompact) in settings.json."
+    },
+    {
+      "id": "agents-md-chain",
+      "name": "AGENTS.md Chain",
+      "category": "Code Analysis",
+      "description": "Inspects Codex AGENTS.md startup order, overrides, fallbacks, and the project byte budget.",
+      "url": "https://github.com/emptygpt/agents-md-chain",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/agents-md-chain",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "cli-contract-check",
+      "name": "CLI Contract Check",
+      "category": "API Testing",
+      "description": "Checks captured CLI JSON output, stable error codes, and exit codes against a declared contract for MCP tools and automation.",
+      "url": "https://github.com/emptygpt/cli-contract-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/emptygpt/cli-contract-check",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community"
+    },
+    {
+      "id": "leevar-battery",
+      "name": "LEEVAR Battery",
+      "category": "Agent Training & Eval",
+      "description": "Local Deno CLI that grades an agent's recorded transcripts on 18 behavior tests with a judge model you choose. Tests the samples cannot evidence are NOT TESTED and left out of the grade; failures get a fix section.",
+      "url": "https://github.com/forevercrab321-svg/leevar-battery",
+      "crossPlatform": true,
+      "install": "git clone https://github.com/forevercrab321-svg/leevar-battery && cd leevar-battery && deno task demo",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
+      "id": "trustabl-agent-reliability-analyzer",
+      "name": "Agent Reliability Analyzer",
+      "category": "Agent Security",
+      "description": "Scans AI agent and MCP server code for reliability and security misconfigurations with deterministic rules (no LLM, no code upload), then applies suggested fixes as targeted edits.",
+      "url": "https://github.com/trustabl/agent-reliability-analyzer",
+      "stars": 94,
+      "crossPlatform": true,
+      "install": "brew install trustabl/tap/trustabl / scoop install trustabl / docker run --rm -v \"$PWD:/repo\" ghcr.io/trustabl/trustabl:latest scan /repo",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Scans download the latest detection rules and vulnerability data by default; --no-rules-update runs offline from the cache. Directly downloaded binaries check for a new release at most once a day on interactive scans and install it after a checksums.txt check; Homebrew, Scoop, npm, Docker and plugin installs are never replaced. Disable with TRUSTABL_NO_UPDATE=1. Telemetry is off by default and asked about on the first interactive scan; schema in TELEMETRY.md. The Claude Code plugin auto-downloads a pinned binary. Also runs as a local stdio MCP server (trustabl mcp)."
+    },
+    {
+      "id": "trustabl-probe",
+      "name": "Trustabl Probe",
+      "category": "Agent Security",
+      "description": "Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from that evidence.",
+      "url": "https://github.com/trustabl/agent-network-access-probe",
+      "stars": 71,
+      "crossPlatform": true,
+      "install": "brew tap trustabl/autofix && brew install autofix / scoop bucket add trustabl https://github.com/trustabl/scoop-autofix && scoop install autofix",
+      "license": "Apache-2.0",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Binary is named autofix. Needs Docker or OpenShell for sandbox runs. Tools whose code has real-world side effects skip sandbox execution unless --allow-write-tools is passed. Generated fixes use an OpenAI-compatible endpoint you configure (optional). Attestation signing uses Sigstore keyless signing, which records an entry in Sigstore's public transparency log; --no-sign skips it."
+    },
+    {
+      "id": "compactionguard",
+      "name": "compactionguard",
+      "category": "Agent Memory",
+      "description": "Prevention-first context-compaction guard: snapshots agent constraints before compaction via PreCompact hook, re-injects dropped ones after, audits transcripts for retained/mutated/dropped rules. Local-only, no network.",
+      "url": "https://github.com/aniketatgithub/compactionguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "oncall-skills",
+      "name": "oncall-skills",
+      "category": "Cloud & DevOps",
+      "description": "Agent skills for production on-call work, led by a deterministic change-safety checker: 170 named rules judge Kubernetes/Terraform/SQL/GitHub Actions diffs before they ship, with published evals (83/83 scenarios, 0/31 false positives). Also runs as a GitHub Action and pre-commit hook.",
+      "url": "https://github.com/aniketatgithub/oncall-skills",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx skills add aniketatgithub/oncall-skills"
     }
   ]
 }
