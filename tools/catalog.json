@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 124,
+  "totalTools": 125,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Agent Memory",
@@ -1395,6 +1395,16 @@
       "source": "github",
       "sourceType": "official",
       "notes": "Single binary written in Rust and C; it does not link, load or call FFmpeg. MIT covers Retina's own code; bundled codec libraries keep their own licences (THIRD_PARTY_LICENSES.txt). Homebrew installs a prebuilt release binary (macOS Apple Silicon and Intel, Linux x86-64) plus an agent SKILL.md; Windows archives are on the releases page, or build with cargo install --locked --git https://github.com/ohernandezdev/retina retina. No network access or telemetry."
+    },
+    {
+      "id": "agentbox",
+      "name": "AgentBox",
+      "category": "AI Coding CLIs",
+      "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM (local Docker, a Linux VM on macOS, or a cloud sandbox) with its own git branch; git credentials stay on the host.",
+      "url": "https://github.com/madarco/agentbox",
+      "stars": 600,
+      "crossPlatform": true,
+      "install": "npm -g install @madarco/agentbox"
     }
   ]
 }
