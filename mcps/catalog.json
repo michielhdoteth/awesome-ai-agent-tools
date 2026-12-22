@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 287,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Security",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 22
+      "count": 28
     },
     {
       "name": "Data Engineering",
@@ -5938,6 +5938,152 @@
         "remote"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://allratestoday.com/api/mcp; the same tools also run locally as a stdio npm package (see the repository README). Some tools need an API key; historical data needs a paid plan."
+    },
+    {
+      "id": "hookcut-mcp",
+      "name": "Hookcut",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "stars": 0,
+      "description": "Turns long videos into branded, captioned vertical shorts. Your AI picks the moments.",
+      "install": "npx -y @cancelyoursaas/hookcut-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "video",
+        "shorts",
+        "captions",
+        "social-media",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/hookcut-mcp"
+    },
+    {
+      "id": "slidecut-mcp",
+      "name": "Slidecut",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "stars": 0,
+      "description": "Makes TikTok and Instagram photo slideshows. Your AI writes the slides, Slidecut renders them.",
+      "install": "npx -y @cancelyoursaas/slidecut-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "video",
+        "tiktok",
+        "instagram",
+        "slideshow",
+        "social-media",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/slidecut-mcp"
+    },
+    {
+      "id": "publishr-mcp",
+      "name": "Publishr",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/publishr-mcp",
+      "stars": 0,
+      "description": "Writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot and webhooks.",
+      "install": "npx -y @cancelyoursaas/publishr-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "seo",
+        "content",
+        "wordpress",
+        "ghost",
+        "blogging",
+        "marketing"
+      ],
+      "notes": "Requires uv. Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/publishr-mcp"
+    },
+    {
+      "id": "seo-mcp",
+      "name": "SEO MCP",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/seo-mcp",
+      "stars": 0,
+      "description": "Checks Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, AI readiness and AI visibility.",
+      "install": "npx -y @cancelyoursaas/seo-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "seo",
+        "search-console",
+        "ga4",
+        "indexnow",
+        "ai-visibility",
+        "marketing"
+      ],
+      "notes": "Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/seo-mcp"
+    },
+    {
+      "id": "ai-detector",
+      "name": "AI Detector",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/ai-detector",
+      "stars": 0,
+      "description": "Flags AI-sounding copy in sites and repos with explainable rules and a local classifier, as MCP, CLI and git-push gate.",
+      "install": "npx -y @cancelyoursaas/ai-detector",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "ai-detection",
+        "content",
+        "seo",
+        "cli",
+        "git-hooks"
+      ],
+      "notes": "Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/ai-detector"
+    },
+    {
+      "id": "x-mcp",
+      "name": "X MCP",
+      "category": "Marketing",
+      "github": "https://github.com/CancelYourSaas/x-mcp",
+      "stars": 0,
+      "description": "Finds top posts and reply opportunities on X, drafts, schedules and posts through a Chrome extension in your logged-in browser.",
+      "install": "npx -y @cancelyoursaas/x-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://cancelyoursaas.com",
+      "tags": [
+        "x-twitter",
+        "social-media",
+        "scheduling",
+        "posting",
+        "marketing"
+      ],
+      "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "traceroot",
+      "name": "traceroot",
+      "category": "Monitoring",
+      "github": "https://github.com/traceroot-ai/traceroot",
+      "stars": 1660,
+      "description": "Read-only remote MCP server for traceroot, an open-source AI agent observability platform. Lists and reads traces, sessions, detectors, alerts, datasets and evaluation runs, and runs read-only SQL on one project.",
+      "install": "claude mcp add --transport http traceroot https://mcp.traceroot.ai/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://traceroot.ai",
+      "tags": [
+        "observability",
+        "tracing",
+        "ai-agents",
+        "evaluation",
+        "monitoring",
+        "self-hosted"
+      ],
+      "notes": "Signs in with OAuth and reads one project you pick. Needs a traceroot account or a self-hosted instance. The ee/ directories in the repository have their own license. Maker self-submission. Docs: https://traceroot.ai/docs/mcp/get-started"
     }
   ]
 }
