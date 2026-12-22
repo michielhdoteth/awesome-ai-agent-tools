@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-16",
-  "totalSkills": 125,
+  "lastUpdated": "2026-12-19",
+  "totalSkills": 129,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Design",
@@ -32,11 +32,11 @@
     },
     {
       "name": "Marketing",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Data",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Security",
@@ -2346,6 +2346,73 @@
         "audio",
         "media",
         "mcp"
+      ]
+    },
+    {
+      "id": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "source": "scrapingrabbit/scrapingrabbit-skills",
+      "category": "Data",
+      "description": "Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.",
+      "install": "npx skills add scrapingrabbit/scrapingrabbit-skills",
+      "license": "MIT",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ]
+    },
+    {
+      "id": "humanpen-skill",
+      "name": "HumanPen",
+      "source": "humanpen/humanpen-skill",
+      "category": "Content",
+      "description": "Rewrites .docx/.pptx documents natively in their original language (35 languages, incl. Arabic), whole file or selected/flagged passages, keeping formatting, tables, citations and formulas; HumanPen account and credits required.",
+      "install": "npx skills add humanpen/humanpen-skill",
+      "license": "Apache-2.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "documents",
+        "docx",
+        "pptx",
+        "writing",
+        "rewriting",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "youtube-transcript",
+      "name": "YouTube Transcript",
+      "source": "Plainprobe/plainprobe-skills",
+      "category": "Data",
+      "description": "Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.",
+      "install": "npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript",
+      "license": "MIT",
+      "tags": [
+        "youtube",
+        "transcripts",
+        "rag",
+        "apify",
+        "video"
+      ]
+    },
+    {
+      "id": "firstsales",
+      "name": "FirstSales",
+      "source": "firstsalesio/firstsales-skills",
+      "category": "Marketing",
+      "description": "Runs FirstSales cold email work through its CLI: campaign results, contacts, reply inbox and lead signals, with each write shown as a dry run first.",
+      "install": "npx skills add firstsalesio/firstsales-skills",
+      "license": "MIT",
+      "tags": [
+        "cold-email",
+        "sales",
+        "outreach",
+        "cli",
+        "lead-generation"
       ]
     }
   ]
