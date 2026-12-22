@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-10",
-  "totalServers": 340,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 341,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Finance",
@@ -7110,6 +7110,26 @@
         "desktop",
         "accessibility",
         "mcp"
+      ]
+    },
+    {
+      "id": "ace-data-seedream-mcp",
+      "name": "Seedream MCP",
+      "category": "Design",
+      "github": "https://github.com/AceDataCloud/SeedreamMCP",
+      "stars": 4,
+      "description": "Extracts ordered transparent PNG layers from a reference image through the metered Seedream API.",
+      "install": "pip install mcp-seedream-pro, or connect to https://seedream.mcp.acedata.cloud/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://docs.acedata.cloud/en/mcp/seedream",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "image-editing",
+        "transparent-layers",
+        "remote"
       ]
     }
   ]
