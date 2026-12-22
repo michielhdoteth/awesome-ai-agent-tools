@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 335,
+  "lastUpdated": "2026-12-20",
+  "totalServers": 336,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Monitoring",
@@ -6998,6 +6998,30 @@
         "social"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://clinko.ai/mcp with OAuth 2.1 (PKCE + dynamic client registration); no local install. Published in the official MCP registry as ai.clinko/mcp. Public setup repo documents configuration for Claude Code, Cursor, Codex, WorkBuddy, Gemini CLI and other clients. Free for now with a daily search limit. Maker self-submission."
+    },
+    {
+      "id": "reevesagents",
+      "name": "reevesagents",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/EschatiaLabs/reevesagents",
+      "stars": 409,
+      "description": "Spawn, read and steer Claude Code, Codex, Kimi, OpenCode and other coding CLIs that run side by side in tmux, each on its own login.",
+      "install": "npx -y reevesagents mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://reevesagents.com",
+      "lastUpdated": "2026-12-20",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "orchestration",
+        "tmux",
+        "claude-code",
+        "codex"
+      ],
+      "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
     }
   ]
 }
