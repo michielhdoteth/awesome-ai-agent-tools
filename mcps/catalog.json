@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-21",
-  "totalServers": 339,
+  "lastUpdated": "2026-12-10",
+  "totalServers": 340,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Browser Automation",
@@ -7090,6 +7090,27 @@
         "knowledge-graph"
       ],
       "notes": "Hosted Streamable HTTP MCP endpoint at https://lobu.ai/mcp with OAuth sign-in (Lobu account required). `npx @lobu/cli@latest connect` detects a supported client and installs the MCP config and optional skill bundle, writing client config files. The engine is Apache-2.0 and self-hostable; the Mac and Chrome companion apps are free but not open source. Submitted by a Lobu maintainer."
+    },
+    {
+      "id": "universal-computer-use",
+      "name": "Universal Computer Use (UCU)",
+      "category": "Developer Tools",
+      "github": "https://github.com/betoxf/universal-computer-use",
+      "stars": 4,
+      "description": "macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps through the accessibility tree; most actions run in the background without moving the pointer.",
+      "install": "git clone https://github.com/betoxf/universal-computer-use.git && cd universal-computer-use/ucu && ./ucu install",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "macos",
+        "computer-use",
+        "desktop",
+        "accessibility",
+        "mcp"
+      ]
     }
   ]
 }
