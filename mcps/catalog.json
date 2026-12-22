@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 299,
+  "totalServers": 300,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Marketing",
@@ -6198,6 +6198,31 @@
         "defi"
       ],
       "notes": "Free MIT zero-dependency local Python server (stdio) plus Streamable-HTTP remote preview_x402_sample at https://x402.0xyyf.com/mcp. Maker self-submission."
+    },
+    {
+      "id": "datarelay-web-to-llm",
+      "name": "DataRelay Web to LLM (via Apify MCP)",
+      "category": "Research & Data",
+      "github": "https://github.com/apify/apify-mcp-server",
+      "url": "https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper",
+      "stars": 0,
+      "description": "Seven hosted tools that turn websites, articles, PDFs and audio into Markdown and text for LLMs and RAG, served through the official Apify MCP server. Bring your own Apify token; pay-per-result. Author-submitted.",
+      "install": "claude mcp add --transport http datarelay-web-to-llm \"https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper\" --header \"Authorization: Bearer $APIFY_TOKEN\"",
+      "license": "MIT",
+      "website": "https://datarelay.tools/",
+      "remote": "streamable-http",
+      "verified": false,
+      "sourceType": "community",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "web-to-markdown",
+        "rag",
+        "pdf",
+        "transcription",
+        "apify",
+        "remote"
+      ],
+      "notes": "The github link is the open-source Apify MCP server that serves these tools; the tools themselves are hosted Apify Actors by DataRelay (not open source). Listed in the official MCP Registry as io.github.datarelay-tools/web-to-llm. Submitted by the DataRelay team."
     }
   ]
 }
