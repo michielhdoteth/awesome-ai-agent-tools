@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-19",
-  "totalSkills": 129,
+  "lastUpdated": "2026-12-22",
+  "totalSkills": 130,
   "categories": [
     {
       "name": "Development",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Design",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Testing",
@@ -2413,6 +2413,24 @@
         "outreach",
         "cli",
         "lead-generation"
+      ]
+    },
+    {
+      "id": "mova-ui",
+      "name": "Mova UI",
+      "source": "Undertone0809/mova-ui",
+      "category": "Design",
+      "description": "Agent skill (skills/mova-ui/SKILL.md) and offline source-copy CLI for 220+ MIT-licensed interactive React motion components and View Transitions effects.",
+      "install": "npx skills add Undertone0809/mova-ui",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "react",
+        "ui",
+        "motion",
+        "components",
+        "design"
       ]
     }
   ]
