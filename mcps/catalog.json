@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-18",
-  "totalServers": 309,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 311,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 16
+      "count": 18
     },
     {
       "name": "Research & Data",
@@ -1127,9 +1127,9 @@
       "id": "dc-hub",
       "name": "DC Hub",
       "category": "Research & Data",
-      "github": "https://gitlab.com/azmartone671/dchub-mcp-server",
+      "github": "https://github.com/azmartone67/dchub-mcp-server",
       "stars": 3,
-      "description": "DC Hub is the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity. Connect at https://dchub.cloud/mcp and start with execute_plan. DC Hub Capacity Source listings now show up in AI-agent capacity answers, matched by size and city, each dated and linked to its page at https://dchub.cloud/listings.",
+      "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI).",
       "install": "Remote Streamable HTTP: https://dchub.cloud/mcp (DCHUB_API_KEY is optional)",
       "license": "MIT",
       "verified": true,
@@ -6427,6 +6427,54 @@
         "stdio"
       ],
       "notes": "Local stdio server with check_file_creation and list_categories tools. Reads global and project rules and stores short-lived receipts in ~/.local/state/layer-guard/receipts; no network calls or telemetry. Install is pinned to commit 3bc612e and requires Python 3.13+ and uv. Maintainer self-submission; prepared with AI assistance."
+    },
+    {
+      "id": "edge-signals",
+      "name": "Edge Signals",
+      "category": "Finance",
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "stars": 0,
+      "description": "Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals.",
+      "install": "Remote MCP: https://signals.edge.report/mcp (Registry: io.github.konstantinbozukov/edge-signals)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://signals.edge.report",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "finance",
+        "crypto",
+        "x402",
+        "remote",
+        "market-data"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://signals.edge.report/mcp. No API key: connecting and listing tools is free; tool calls are paid per call with x402 USDC on Base, from $0.001. The linked repository holds public integration kits and MCP configuration. Maker self-submission."
+    },
+    {
+      "id": "pathmint",
+      "name": "Pathmint",
+      "category": "Finance",
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "stars": 0,
+      "description": "Remote MCP server that checks an x402 seller before an agent pays: live vs ghost ping, listing-check, seller-payments and Messari gate.",
+      "install": "Remote MCP: https://pathmint.edge.report/mcp (Registry: io.github.konstantinbozukov/pathmint)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://pathmint.edge.report",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "finance",
+        "x402",
+        "remote",
+        "payments",
+        "trust"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://pathmint.edge.report/mcp. No API key: connecting and listing tools is free; tool calls are paid per call with x402 USDC on Base, from $0.01. The linked repository holds public integration kits and MCP configuration. Maker self-submission."
     }
   ]
 }
