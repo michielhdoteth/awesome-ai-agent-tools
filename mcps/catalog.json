@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 329,
+  "totalServers": 330,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 27
+      "count": 28
     },
     {
       "name": "AI & Machine Learning",
@@ -6869,6 +6869,29 @@
         "mcp"
       ],
       "notes": "Hosted Streamable HTTP remote MCP server at https://mailproofhq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/usps-proof-mcp. Docs: https://mailproofhq.com/connect"
+    },
+    {
+      "id": "hire-overseas",
+      "name": "Hire Overseas",
+      "category": "Search",
+      "github": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+      "stars": 1,
+      "description": "Search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, benchmark salaries, calculate savings, and request introductions",
+      "install": "claude mcp add --transport http hire-overseas https://api.hireoverseas.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "recruiting",
+        "hiring",
+        "remote-talent",
+        "salary-benchmarks",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Keyless hosted Streamable HTTP remote MCP server at https://api.hireoverseas.com/mcp (no API key required for search; OAuth at https://api.hireoverseas.com/mcp/app). Official MCP Registry: io.github.Hire-Overseas/hire-overseas-mcp. Website: https://www.hireoverseas.com"
     }
   ]
 }
