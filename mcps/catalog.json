@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-17",
-  "totalServers": 305,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 306,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Browser Automation",
@@ -6336,6 +6336,29 @@
         "read-only"
       ],
       "notes": "Hosted no-auth Streamable HTTP endpoint at https://thefacereport.com/api/mcp with 3 read-only tools and no photo upload or biometric identification; companion CC BY 4.0 reference dataset (n=36,895 norms, n=2,048,842 distributions) in the linked GitHub repo. Maker self-submission. Docs: https://thefacereport.com/plugin"
+    },
+    {
+      "id": "agentest",
+      "name": "agentest",
+      "category": "Developer Tools",
+      "github": "https://github.com/srpadmanabhuni/agentest",
+      "stars": 86,
+      "description": "Lets a coding agent check a recorded AI agent run (OpenTelemetry trace) offline and deterministically for wrong tool calls, skipped approvals and false success claims, with no LLM judge",
+      "install": "uvx --from \"agentest-ai[mcp]\" agentest mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "testing",
+        "agents",
+        "opentelemetry",
+        "traces",
+        "ci",
+        "python"
+      ],
+      "notes": "Local stdio server; reads trace files you pass it and makes no network calls. Install docs: https://github.com/srpadmanabhuni/agentest/blob/main/docs/MCP.md"
     }
   ]
 }
