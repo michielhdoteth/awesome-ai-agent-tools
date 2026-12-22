@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 303,
+  "lastUpdated": "2026-12-17",
+  "totalServers": 305,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Finance",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Marketing",
@@ -6286,6 +6286,56 @@
         "cli"
       ],
       "notes": "Needs a Web2MD API key (WEB2MD_API_KEY or web2md login). agent_convert tools work through the Web2MD Chrome extension (Agent Bridge); web2md-mcp-setup registers a native messaging host and writes MCP config for Claude Code, Codex, Claude Desktop and Cursor."
+    },
+    {
+      "id": "tarot-card-data-mcp",
+      "name": "Taro's Tarot Card Data",
+      "category": "Research & Data",
+      "github": "https://github.com/TaroSchenker/tarot-card-data",
+      "stars": 1,
+      "description": "Free no-key stdio and hosted Streamable HTTP MCP server for all 78 tarot cards: card lookup, suit/element/yes-no search, 1-10 card draws, and UTC daily card with 1909 Rider-Waite-Smith images.",
+      "install": "npx -y -p tarot-card-data tarot-card-data-mcp",
+      "license": "CC-BY-4.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://tarostarot.com/tarot-card-data",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "tarot",
+        "open-data",
+        "dataset",
+        "stdio",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Zero-dependency local stdio server (Node 18+) via `npx -y -p tarot-card-data tarot-card-data-mcp` or `node mcp/server.mjs`; hosted no-auth Streamable HTTP endpoint at https://tarostarot.com/api/tarot-card-data/mcp. Maker self-submission. Docs: https://tarostarot.com/tarot-card-data"
+    },
+    {
+      "id": "the-face-report-mcp",
+      "name": "The Face Report",
+      "category": "Design",
+      "github": "https://github.com/TaroSchenker/facial-measurement-norms",
+      "stars": 0,
+      "description": "Read-only hosted Streamable HTTP MCP server that classifies face shapes from four text observations, recommends hairstyles, glasses, and beard styles, and queries face shape statistics from 2M+ analyses.",
+      "install": "claude mcp add --transport http the-face-report https://thefacereport.com/api/mcp",
+      "license": "CC-BY-4.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thefacereport.com/plugin",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "face-shape",
+        "styling",
+        "design",
+        "statistics",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Hosted no-auth Streamable HTTP endpoint at https://thefacereport.com/api/mcp with 3 read-only tools and no photo upload or biometric identification; companion CC BY 4.0 reference dataset (n=36,895 norms, n=2,048,842 distributions) in the linked GitHub repo. Maker self-submission. Docs: https://thefacereport.com/plugin"
     }
   ]
 }
