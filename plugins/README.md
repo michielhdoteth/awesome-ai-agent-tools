@@ -2,11 +2,11 @@
 
 Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 
-**68** entries across **11** categories.
+**70** entries across **11** categories.
 
 ## Categories
 
-- **Claude Code** (22)
+- **Claude Code** (23)
 - **OpenCode** (10)
 - **Cross-Tool** (10)
 - **VS Code AI** (6)
@@ -14,11 +14,11 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 - **Windsurf** (4)
 - **JetBrains** (4)
 - **Copilot** (3)
-- **Codex** (2)
+- **Codex** (3)
 - **Hermes Agent** (1)
 - **Antigravity** (1)
 
-## All 68 plugins
+## All 70 plugins
 
 | Name                              | Category     | Description                                                                                                                                                                                                                                                                          | Source                                                                                                                      | Badges                                                                                                                                                                                                                                                     |
 | --------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -90,6 +90,8 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 | secuveri for Claude Code          | Claude Code  | Identity and age verification via the hosted secuveri MCP, with integration and workflow skills.                                                                                                                                                                                     | [secuveri/claude-plugin](https://github.com/secuveri/claude-plugin)                                                         | ![Stars](https://img.shields.io/github/stars/secuveri/claude-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/secuveri/claude-plugin?style=flat)                                                         |
 | Antigravity Context Intelligence  | Antigravity  | Context window monitor for Google Antigravity: token breakdown by category, cache hit rate and miss causes, compaction alerts, session cost and quota, in the Desktop side pane, an agy CLI statusline and TUI, and an IDE extension. Reads local session files; no extra LLM calls. | [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence)                 | ![Stars](https://img.shields.io/github/stars/souhhcong/antigravity-context-intelligence?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/souhhcong/antigravity-context-intelligence?style=flat)                 |
 | Rush for Claude Code              | Claude Code  | Hands a task to an agent on Rush's hosted cloud through a remote MCP server and brings back a pull request, review, report or files; six skills, including fix-a-bug and review-a-pr.                                                                                                | [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp)                                                                 | ![Stars](https://img.shields.io/github/stars/phnx-labs/rush-mcp?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/phnx-labs/rush-mcp?style=flat)                                                                 |
+| Agent Roundtable                  | Codex        | Read-only multidisciplinary decision-review plugin with 20 workflow skills, separately installable native role definitions, and offline roster/report controls.                                                                                                                      | [amirrezaardebili/agent-roundtable](https://github.com/amirrezaardebili/agent-roundtable)                                   | ![Stars](https://img.shields.io/github/stars/amirrezaardebili/agent-roundtable?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/amirrezaardebili/agent-roundtable?style=flat)                                   |
+| Mario Radar                       | Claude Code  | Tells the agent about breaches and flaws in the online services and packages a project uses, checks each alert against the code, and fixes it when asked. Includes an MCP server and a skill.                                                                                        | [SimplibotAI/mario-plugin](https://github.com/SimplibotAI/mario-plugin)                                                     | ![Stars](https://img.shields.io/github/stars/SimplibotAI/mario-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/SimplibotAI/mario-plugin?style=flat)                                                     |
 
 ---
 
