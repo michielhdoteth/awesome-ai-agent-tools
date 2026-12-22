@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 122,
+  "totalTools": 123,
   "categories": [
     {
       "name": "Code Analysis",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud & DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "AI Coding CLIs",
@@ -1367,6 +1367,16 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "git clone https://github.com/aniketatgithub/compactionguard && cd compactionguard && python -m compactionguard demo"
+    },
+    {
+      "id": "oncall-skills",
+      "name": "oncall-skills",
+      "category": "Cloud & DevOps",
+      "description": "Agent skills for production on-call work, led by a deterministic change-safety checker: 170 named rules judge Kubernetes/Terraform/SQL/GitHub Actions diffs before they ship, with published evals (83/83 scenarios, 0/31 false positives). Also runs as a GitHub Action and pre-commit hook.",
+      "url": "https://github.com/aniketatgithub/oncall-skills",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx skills add aniketatgithub/oncall-skills"
     }
   ]
 }
