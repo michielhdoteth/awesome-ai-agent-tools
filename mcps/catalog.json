@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-18",
-  "totalServers": 294,
+  "totalServers": 295,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Security",
@@ -1127,9 +1127,9 @@
       "id": "dc-hub",
       "name": "DC Hub",
       "category": "Research & Data",
-      "github": "https://github.com/azmartone67/dchub-mcp-server",
+      "github": "https://gitlab.com/azmartone671/dchub-mcp-server",
       "stars": 3,
-      "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI).",
+      "description": "DC Hub is the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity. Connect at https://dchub.cloud/mcp and start with execute_plan. DC Hub Capacity Source listings now show up in AI-agent capacity answers, matched by size and city, each dated and linked to its page at https://dchub.cloud/listings.",
       "install": "Remote Streamable HTTP: https://dchub.cloud/mcp (DCHUB_API_KEY is optional)",
       "license": "MIT",
       "verified": true,
@@ -6061,6 +6061,29 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "traceroot",
+      "name": "traceroot",
+      "category": "Monitoring",
+      "github": "https://github.com/traceroot-ai/traceroot",
+      "stars": 1660,
+      "description": "Read-only remote MCP server for traceroot, an open-source AI agent observability platform. Lists and reads traces, sessions, detectors, alerts, datasets and evaluation runs, and runs read-only SQL on one project.",
+      "install": "claude mcp add --transport http traceroot https://mcp.traceroot.ai/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://traceroot.ai",
+      "tags": [
+        "observability",
+        "tracing",
+        "ai-agents",
+        "evaluation",
+        "monitoring",
+        "self-hosted"
+      ],
+      "notes": "Signs in with OAuth and reads one project you pick. Needs a traceroot account or a self-hosted instance. The ee/ directories in the repository have their own license. Maker self-submission. Docs: https://traceroot.ai/docs/mcp/get-started"
     },
     {
       "id": "layer-guard",
