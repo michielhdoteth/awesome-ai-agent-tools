@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-16",
-  "totalSkills": 125,
+  "lastUpdated": "2026-11-28",
+  "totalSkills": 126,
   "categories": [
     {
       "name": "Development",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Data",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Security",
@@ -2346,6 +2346,22 @@
         "audio",
         "media",
         "mcp"
+      ]
+    },
+    {
+      "id": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "source": "scrapingrabbit/scrapingrabbit-skills",
+      "category": "Data",
+      "description": "Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.",
+      "install": "npx skills add scrapingrabbit/scrapingrabbit-skills",
+      "license": "MIT",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
       ]
     }
   ]
