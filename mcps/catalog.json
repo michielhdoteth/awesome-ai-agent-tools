@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 294,
+  "lastUpdated": "2026-12-10",
+  "totalServers": 295,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 23
+      "count": 24
     },
     {
       "name": "AI & Machine Learning",
@@ -1127,9 +1127,9 @@
       "id": "dc-hub",
       "name": "DC Hub",
       "category": "Research & Data",
-      "github": "https://gitlab.com/azmartone671/dchub-mcp-server",
+      "github": "https://github.com/azmartone67/dchub-mcp-server",
       "stars": 3,
-      "description": "DC Hub is the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity. Connect at https://dchub.cloud/mcp and start with execute_plan. DC Hub Capacity Source listings now show up in AI-agent capacity answers, matched by size and city, each dated and linked to its page at https://dchub.cloud/listings.",
+      "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI).",
       "install": "Remote Streamable HTTP: https://dchub.cloud/mcp (DCHUB_API_KEY is optional)",
       "license": "MIT",
       "verified": true,
@@ -6084,6 +6084,28 @@
         "self-hosted"
       ],
       "notes": "Signs in with OAuth and reads one project you pick. Needs a traceroot account or a self-hosted instance. The ee/ directories in the repository have their own license. Maker self-submission. Docs: https://traceroot.ai/docs/mcp/get-started"
+    },
+    {
+      "id": "sf-tech-events-luma",
+      "name": "SF Tech Events (Luma)",
+      "category": "Search",
+      "github": "https://github.com/KishSiva/luma-events-mcp",
+      "stars": 0,
+      "description": "Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. Free, no API key.",
+      "install": "claude mcp add --transport http sf-tech-events https://rynelabs.com/luma/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://rynelabs.com/luma",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "events",
+        "luma",
+        "san-francisco",
+        "remote"
+      ]
     }
   ]
 }
