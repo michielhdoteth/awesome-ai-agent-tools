@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 330,
+  "totalServers": 331,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Databases",
@@ -6892,6 +6892,27 @@
         "mcp"
       ],
       "notes": "Keyless hosted Streamable HTTP remote MCP server at https://api.hireoverseas.com/mcp (no API key required for search; OAuth at https://api.hireoverseas.com/mcp/app). Official MCP Registry: io.github.Hire-Overseas/hire-overseas-mcp. Website: https://www.hireoverseas.com"
+    },
+    {
+      "id": "finedata-mcp",
+      "name": "FineData MCP Server",
+      "category": "Browser Automation",
+      "github": "https://github.com/quality-network/finedata-mcp",
+      "stars": 0,
+      "description": "Web scraping and structured data extraction with JavaScript rendering, captcha solving and proxies",
+      "install": "uvx finedata-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://finedata.ai/mcp/",
+      "tags": [
+        "scraping",
+        "extraction",
+        "browser",
+        "proxies"
+      ],
+      "notes": "Local stdio or remote Streamable HTTP at https://mcp.finedata.ai/mcp. API key or OAuth 2.1. Submitted by the vendor, Quality Networks."
     }
   ]
 }
