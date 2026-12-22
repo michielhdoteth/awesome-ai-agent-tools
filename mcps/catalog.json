@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-20",
-  "totalServers": 336,
+  "lastUpdated": "2026-12-15",
+  "totalServers": 337,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 34
+      "count": 35
     },
     {
       "name": "Data Engineering",
@@ -7022,6 +7022,29 @@
         "codex"
       ],
       "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
+    },
+    {
+      "id": "bulkpublish",
+      "name": "BulkPublish",
+      "category": "Marketing",
+      "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "website": "https://www.bulkpublish.com",
+      "stars": 1,
+      "description": "Hosted MCP server for BulkPublish (https://www.bulkpublish.com): schedule and publish posts, upload media, handle inbox and comments, and read analytics across 15 social networks.",
+      "install": "claude mcp add --transport http bulkpublish https://mcp.bulkpublish.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "marketing",
+        "analytics",
+        "remote"
+      ],
+      "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     }
   ]
 }
