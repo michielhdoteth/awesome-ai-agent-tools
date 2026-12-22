@@ -3,7 +3,7 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-15",
   "totalServers": 294,
   "categories": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Databases",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Finance",
@@ -7223,6 +7223,29 @@
         "official"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://mcp.replynodes.com/mcp with OAuth or a ReplyNodes API key; the same MIT package runs locally over stdio. Free plan: 500 one-time credits, no card. Submitted by the ReplyNodes team."
+    },
+    {
+      "id": "blenderapi",
+      "name": "BlenderAPI",
+      "category": "Design",
+      "description": "Official remote Streamable HTTP MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
+      "install": "claude mcp add --transport http blenderapi https://blenderapi.com/mcp --header \"Authorization: Bearer <BLENDERAPI_KEY>\"",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://blenderapi.com/mcp",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "blender",
+        "3d",
+        "rendering",
+        "cycles",
+        "gpu",
+        "remote"
+      ],
+      "notes": "Remote Streamable HTTP MCP endpoint at https://blenderapi.com/mcp. initialize and tools/list are public (11 tools). Paid tools take an API key as Authorization: Bearer and fail closed unless the call sends confirm: true against a quote. The API key, preflight and quotes are free; renders are paid from prepaid credit ($5 minimum). No public source repository; the hosted endpoint is the product."
     }
   ]
 }
