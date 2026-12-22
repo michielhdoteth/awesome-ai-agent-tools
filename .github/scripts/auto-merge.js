@@ -15,6 +15,11 @@
  *
  * If the scope is unsafe, any previously enabled auto-merge is disabled.
  * Idempotent: repeated runs are no-ops.
+ *
+ * A PR that is already mergeable cannot be queued (GitHub answers "Pull
+ * request is in clean status"), so it is merged directly instead - at most one
+ * per sweep, because each merge leaves the remaining PRs behind base until
+ * sync-branches runs again.
  */
 
 const { graphql } = require('./lib/github');
@@ -64,6 +69,13 @@ const DISABLE = `
 mutation($input: DisablePullRequestAutoMergeInput!) {
   disablePullRequestAutoMerge(input: $input) {
     pullRequest { autoMergeRequest { mergeMethod enabledAt } }
+  }
+}`;
+
+const MERGE = `
+mutation($input: MergePullRequestInput!) {
+  mergePullRequest(input: $input) {
+    pullRequest { number merged }
   }
 }`;
 
@@ -124,9 +136,10 @@ async function main() {
   }
 
   let failures = 0;
+  const state = { mergedOne: false };
   for (const number of numbers) {
     try {
-      await decide(owner, name, number);
+      await decide(owner, name, number, state);
     } catch (e) {
       failures += 1;
       console.error(`PR #${number}: decision failed: ${e.message}`);
@@ -159,7 +172,7 @@ function evaluate(pr) {
   return { check, unsafe, hasCatalog, reasons, eligible: reasons.length === 0 };
 }
 
-async function decide(owner, name, number) {
+async function decide(owner, name, number, state = { mergedOne: false }) {
   const data = await graphql(QUERY, { owner, name, number });
   const pr = data.repository.pullRequest;
   if (!pr) { console.log(`PR #${number}: not found, skipping`); return; }
@@ -188,8 +201,20 @@ async function decide(owner, name, number) {
     await graphql(ENABLE, { input: { pullRequestId: pr.id, mergeMethod: 'SQUASH' } });
     console.log(`PR #${number}: auto-merge enabled (squash)`);
   } catch (e) {
-    // "clean status" means the PR needs no queueing; treat as no-op.
-    if (/clean status|already/i.test(e.message)) {
+    // "clean status" means the PR can merge right now, so GitHub will not
+    // queue it. Merge it directly, one per sweep: the next merge would make
+    // every remaining PR behind base until sync-branches runs again.
+    if (/clean status/i.test(e.message)) {
+      if (state.mergedOne) {
+        console.log(`PR #${number}: already mergeable, but one direct merge happened this sweep; next run`);
+        return;
+      }
+      await graphql(MERGE, { input: { pullRequestId: pr.id, mergeMethod: 'SQUASH' } });
+      state.mergedOne = true;
+      console.log(`PR #${number}: already mergeable; merged directly (squash)`);
+      return;
+    }
+    if (/already/i.test(e.message)) {
       console.log(`PR #${number}: auto-merge not needed (${e.message.slice(0, 120)})`);
       return;
     }
