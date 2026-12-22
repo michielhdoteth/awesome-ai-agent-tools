@@ -47,7 +47,7 @@ Top 5 shown:
 
 ## MCPs
 
-345 mcps across 20 categories: Research & Data (50) · Developer Tools (40) · Marketing (35) · Communication (28) · Search (28) · Design (23) · AI & Machine Learning (21) · Agent Orchestration (21) · Finance (18) · Security (15) · Browser Automation (12) · Monitoring (12) · Databases (9) · DevOps (9) · Official Reference (6) · Cloud Platforms (6) · Blockchain (5) · Mobile (4) · Travel (2) · Data Engineering (1)
+345 mcps across 20 categories: Research & Data (50) · Developer Tools (40) · Marketing (35) · Communication (28) · Search (28) · Design (22) · AI & Machine Learning (21) · Agent Orchestration (21) · Finance (18) · Security (15) · Browser Automation (13) · Monitoring (12) · Databases (9) · DevOps (9) · Official Reference (6) · Cloud Platforms (6) · Blockchain (5) · Mobile (4) · Travel (2) · Data Engineering (1)
 
 **[Browse all 345 mcps in mcps/](mcps/)** · [catalog.json](mcps/catalog.json)
 

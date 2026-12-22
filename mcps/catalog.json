@@ -7198,6 +7198,33 @@
       "notes": "Personal notebook with official Streamable HTTP MCP endpoint. Maintainer self-submission. Docs: https://memos.day/docs/integrations/mcp/"
     },
     {
+      "id": "replynodes",
+      "name": "ReplyNodes MCP",
+      "category": "Browser Automation",
+      "github": "https://github.com/replynodes/replynodes-mcp",
+      "stars": 4,
+      "description": "Web to Markdown extraction, web search, crawling and URL maps, plus brand intelligence and Reddit, YouTube, app store and Hacker News research",
+      "install": "claude mcp add --transport http replynodes https://mcp.replynodes.com/mcp; or locally: npx -y @replynodes/mcp (REPLYNODES_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://replynodes.com",
+      "npmPackage": "@replynodes/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "web-scraping",
+        "markdown",
+        "web-search",
+        "crawling",
+        "research",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.replynodes.com/mcp with OAuth or a ReplyNodes API key; the same MIT package runs locally over stdio. Free plan: 500 one-time credits, no card. Submitted by the ReplyNodes team."
+    },
+    {
       "id": "blenderapi",
       "name": "BlenderAPI",
       "category": "Design",
