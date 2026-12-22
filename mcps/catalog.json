@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 294,
+  "totalServers": 346,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,11 +12,11 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 40
     },
     {
       "name": "Browser Automation",
-      "count": 11
+      "count": 13
     },
     {
       "name": "Databases",
@@ -32,43 +32,43 @@
     },
     {
       "name": "Communication",
-      "count": 21
+      "count": 28
     },
     {
       "name": "Search",
-      "count": 23
+      "count": 28
     },
     {
       "name": "AI & Machine Learning",
-      "count": 19
+      "count": 21
     },
     {
       "name": "Agent Orchestration",
-      "count": 19
+      "count": 21
     },
     {
       "name": "Monitoring",
-      "count": 9
+      "count": 12
     },
     {
       "name": "Security",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Design",
-      "count": 19
+      "count": 23
     },
     {
       "name": "Finance",
-      "count": 16
+      "count": 18
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 50
     },
     {
       "name": "Marketing",
-      "count": 28
+      "count": 35
     },
     {
       "name": "Data Engineering",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Mobile",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Travel",
