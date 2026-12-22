@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 128,
+  "lastUpdated": "2026-12-19",
+  "totalSkills": 129,
   "categories": [
     {
       "name": "Development",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Data",
@@ -2397,6 +2397,22 @@
         "rag",
         "apify",
         "video"
+      ]
+    },
+    {
+      "id": "firstsales",
+      "name": "FirstSales",
+      "source": "firstsalesio/firstsales-skills",
+      "category": "Marketing",
+      "description": "Runs FirstSales cold email work through its CLI: campaign results, contacts, reply inbox and lead signals, with each write shown as a dry run first.",
+      "install": "npx skills add firstsalesio/firstsales-skills",
+      "license": "MIT",
+      "tags": [
+        "cold-email",
+        "sales",
+        "outreach",
+        "cli",
+        "lead-generation"
       ]
     }
   ]
