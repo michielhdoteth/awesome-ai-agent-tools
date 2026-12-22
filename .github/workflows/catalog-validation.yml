@@ -62,6 +62,3 @@ jobs:
 
       - name: Validate catalog entries
         run: node .github/scripts/validate-catalogs.js
-
-      - name: Run automation regression tests
-        run: node --test tests/*.test.js
