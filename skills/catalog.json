@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-11-28",
-  "totalSkills": 126,
+  "totalSkills": 127,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Design",
@@ -2362,6 +2362,25 @@
         "social-media",
         "ecommerce",
         "serp"
+      ]
+    },
+    {
+      "id": "humanpen-skill",
+      "name": "HumanPen",
+      "source": "humanpen/humanpen-skill",
+      "category": "Content",
+      "description": "Rewrites .docx/.pptx documents natively in their original language (35 languages, incl. Arabic), whole file or selected/flagged passages, keeping formatting, tables, citations and formulas; HumanPen account and credits required.",
+      "install": "npx skills add humanpen/humanpen-skill",
+      "license": "Apache-2.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "documents",
+        "docx",
+        "pptx",
+        "writing",
+        "rewriting",
+        "multilingual"
       ]
     }
   ]
