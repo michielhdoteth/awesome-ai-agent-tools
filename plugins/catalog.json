@@ -4,15 +4,15 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-11-01",
-  "totalPlugins": 67,
+  "totalPlugins": 70,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Codex",
-      "count": 2
+      "count": 3
     },
     {
       "name": "OpenCode",
@@ -927,6 +927,38 @@
       "endpoint": "https://api.phoenix.so/mcp",
       "lastUpdated": "2026-12-14",
       "notes": "The plugin is MIT; the hosted service is not open source. Rush account required (OAuth sign-in). Skills start a cloud run only when the person names Rush or says yes when asked. No hooks or telemetry. Also installs in Codex, Cursor and Gemini CLI."
+    },
+    {
+      "id": "agent-roundtable",
+      "name": "Agent Roundtable",
+      "category": "Codex",
+      "platform": "Codex",
+      "stars": 1,
+      "installs": null,
+      "description": "Read-only multidisciplinary decision-review plugin with 20 workflow skills, separately installable native role definitions, and offline roster/report controls.",
+      "websiteUrl": "https://github.com/amirrezaardebili/agent-roundtable",
+      "installCommand": "codex plugin marketplace add amirrezaardebili/agent-roundtable\ncodex plugin add agent-roundtable@agent-roundtable-community",
+      "license": "MIT",
+      "github": "https://github.com/amirrezaardebili/agent-roundtable",
+      "source": "github",
+      "sourceType": "community",
+      "notes": "Plugin installs skills; project installer installs native role definitions separately. Optional external model calls require user-provided keys and consent. Local report rendering does not call models. Review source and installation scope before enabling."
+    },
+    {
+      "id": "mario-radar",
+      "name": "Mario Radar",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 53,
+      "description": "Tells the agent about breaches and flaws in the online services and packages a project uses, checks each alert against the code, and fixes it when asked. Includes an MCP server and a skill.",
+      "websiteUrl": "https://marioradar.com",
+      "installCommand": "/plugin marketplace add SimplibotAI/mario-plugin\n/plugin install mario@mario",
+      "license": "MIT",
+      "github": "https://github.com/SimplibotAI/mario-plugin",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "notes": "Maker self-submission. Needs Python 3.9+ and a free Mario Radar account. Hooks: SessionStart fetches open alerts (at most one call every 4 hours); PostToolUse on Edit/Write/Bash checks locally for new dependencies; PreToolUse on Bash sends the list of tool names (names and versions, never code or secret values) before a deploy or push. The hooks act only in a project connected to Mario Radar and never block. No install scripts, no dependencies."
     }
   ]
 }

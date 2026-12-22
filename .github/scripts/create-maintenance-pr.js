@@ -59,17 +59,17 @@ async function main() {
 
   const status = git('status', '--porcelain', '--',
     'skills/catalog.json', 'mcps/catalog.json', 'loops/catalog.json',
-    'subagents/catalog.json', 'hooks/catalog.json', 'plugins/catalog.json',
+    'agents/catalog.json', 'hooks/catalog.json', 'plugins/catalog.json',
     'prompts/catalog.json', 'tools/catalog.json', 'mods/catalog.json',
     'readme.md', 'skills/README.md', 'mcps/README.md', 'loops/README.md',
-    'subagents/README.md', 'hooks/README.md', 'plugins/README.md',
+    'agents/README.md', 'hooks/README.md', 'plugins/README.md',
     'prompts/README.md', 'tools/README.md', 'mods/README.md');
   const paths = [
     'skills/catalog.json', 'mcps/catalog.json', 'loops/catalog.json',
-    'subagents/catalog.json', 'hooks/catalog.json', 'plugins/catalog.json',
+    'agents/catalog.json', 'hooks/catalog.json', 'plugins/catalog.json',
     'prompts/catalog.json', 'tools/catalog.json', 'mods/catalog.json',
     'readme.md', 'skills/README.md', 'mcps/README.md', 'loops/README.md',
-    'subagents/README.md', 'hooks/README.md', 'plugins/README.md',
+    'agents/README.md', 'hooks/README.md', 'plugins/README.md',
     'prompts/README.md', 'tools/README.md', 'mods/README.md',
   ];
   const patch = gitOutput('diff', '--binary', 'HEAD', '--', ...paths);

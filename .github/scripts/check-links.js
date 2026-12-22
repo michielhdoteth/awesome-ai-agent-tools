@@ -30,7 +30,7 @@ const CATALOGS = [
   { folder: 'skills', key: 'skills' },
   { folder: 'mcps', key: 'servers' },
   { folder: 'loops', key: 'loops' },
-  { folder: 'subagents', key: 'subagents' },
+  { folder: 'agents', key: 'agents' },
   { folder: 'hooks', key: 'hooks' },
   { folder: 'plugins', key: 'plugins' },
   { folder: 'prompts', key: 'prompts' },
