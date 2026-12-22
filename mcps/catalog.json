@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-20",
-  "totalServers": 338,
+  "lastUpdated": "2026-12-21",
+  "totalServers": 339,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Agent Orchestration",
@@ -2404,7 +2404,7 @@
       "category": "AI & Machine Learning",
       "github": "https://github.com/mnemoverse/mcp-memory-server",
       "stars": 21,
-      "description": "Persistent memory across Claude Code, Cursor, VS Code and ChatGPT. The ChatGPT plugin uses OAuth. For clients using API keys, use a separate key per client. Feedback influences recall.",
+      "description": "Hosted persistent memory over MCP: recall is re-ranked by feedback on whether a memory helped, unused memories decay by recency, one key shared across Claude Code, Cursor, VS Code and ChatGPT",
       "install": "npx -y @mnemoverse/mcp-memory-server",
       "license": "MIT",
       "verified": false,
@@ -7066,6 +7066,30 @@
         "abliterated"
       ],
       "notes": "Official adapter source is in mcp/. Node.js 22+. Public discovery is free and read-only; remote endpoint https://sealedin-mcp.vercel.app/mcp needs no key and never runs inference. Local inference is opt-in and prepaid. No install hooks or auto-update daemon in the package; npx runs the pinned version. Privacy boundaries: https://sealedin.ai/trust. Submitted on behalf of the operator with AI assistance."
+    },
+    {
+      "id": "lobu",
+      "name": "Lobu",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/lobu-ai/lobu",
+      "website": "https://lobu.ai/mcp/",
+      "stars": 244,
+      "description": "Open-source context layer and ontology for AI agents: defines entities, relationships, segments, and metrics once so every agent reads them the same way, with permission-aware shared memory and organization connector approval policies",
+      "install": "npx @lobu/cli@latest connect",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "context",
+        "ontology",
+        "memory",
+        "mcp",
+        "knowledge-graph"
+      ],
+      "notes": "Hosted Streamable HTTP MCP endpoint at https://lobu.ai/mcp with OAuth sign-in (Lobu account required). `npx @lobu/cli@latest connect` detects a supported client and installs the MCP config and optional skill bundle, writing client config files. The engine is Apache-2.0 and self-hostable; the Mac and Chrome companion apps are free but not open source. Submitted by a Lobu maintainer."
     }
   ]
 }
