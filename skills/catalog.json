@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-19",
-  "totalSkills": 125,
+  "totalSkills": 129,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 13
+      "count": 15
     },
     {
       "name": "Design",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Data",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Security",
@@ -2330,6 +2330,73 @@
         "tree-sitter",
         "ast",
         "indexing"
+      ]
+    },
+    {
+      "id": "magic-hour-skills",
+      "name": "Magic Hour AI Media Skills",
+      "source": "magichourhq/skills",
+      "category": "Content",
+      "description": "Official collection of 22 AI video, image, and audio generation skills for coding agents using the Magic Hour MCP server or API (requires a Magic Hour API key/account).",
+      "install": "npx skills add magichourhq/skills",
+      "license": "MIT",
+      "tags": [
+        "video",
+        "image-generation",
+        "audio",
+        "media",
+        "mcp"
+      ]
+    },
+    {
+      "id": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "source": "scrapingrabbit/scrapingrabbit-skills",
+      "category": "Data",
+      "description": "Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.",
+      "install": "npx skills add scrapingrabbit/scrapingrabbit-skills",
+      "license": "MIT",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ]
+    },
+    {
+      "id": "humanpen-skill",
+      "name": "HumanPen",
+      "source": "humanpen/humanpen-skill",
+      "category": "Content",
+      "description": "Rewrites .docx/.pptx documents natively in their original language (35 languages, incl. Arabic), whole file or selected/flagged passages, keeping formatting, tables, citations and formulas; HumanPen account and credits required.",
+      "install": "npx skills add humanpen/humanpen-skill",
+      "license": "Apache-2.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "documents",
+        "docx",
+        "pptx",
+        "writing",
+        "rewriting",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "youtube-transcript",
+      "name": "YouTube Transcript",
+      "source": "Plainprobe/plainprobe-skills",
+      "category": "Data",
+      "description": "Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.",
+      "install": "npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript",
+      "license": "MIT",
+      "tags": [
+        "youtube",
+        "transcripts",
+        "rag",
+        "apify",
+        "video"
       ]
     },
     {
