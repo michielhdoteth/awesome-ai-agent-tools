@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 333,
+  "lastUpdated": "2026-12-19",
+  "totalServers": 334,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Data Engineering",
@@ -6955,6 +6955,28 @@
         "remote-mcp"
       ],
       "notes": "Remote Streamable HTTP endpoint https://mcp.twocutweb.com/mcp, no auth, free; nothing to install locally. Maker self-submission. Docs: https://github.com/okyono4747/twocut-calculators-mcp"
+    },
+    {
+      "id": "traxy",
+      "name": "traxy",
+      "category": "Marketing",
+      "github": "https://github.com/traxy-ai/traxy-plugin",
+      "stars": 0,
+      "description": "AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP, and automate LinkedIn and email outbound with optional user approval.",
+      "install": "npx -y traxy-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://traxy.ai",
+      "tags": [
+        "b2b-leads",
+        "icp-prospecting",
+        "outbound",
+        "linkedin",
+        "email",
+        "gtm",
+        "marketing"
+      ],
+      "notes": "Remote Streamable HTTP MCP server at https://api.traxy.ai/api/v1/mcp with OAuth. Official MCP Registry: ai.traxy.api/traxy. Docs: https://docs.traxy.ai/integrations/ai-clients"
     }
   ]
 }
