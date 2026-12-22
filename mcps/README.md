@@ -2,7 +2,7 @@
 
 Curated Model Context Protocol servers for AI-assisted development
 
-**345** entries across **20** categories.
+**346** entries across **20** categories.
 
 ## Categories
 
@@ -11,7 +11,7 @@ Curated Model Context Protocol servers for AI-assisted development
 - **Marketing** (35)
 - **Communication** (28)
 - **Search** (28)
-- **Design** (22)
+- **Design** (23)
 - **AI & Machine Learning** (21)
 - **Agent Orchestration** (21)
 - **Finance** (18)
@@ -27,7 +27,7 @@ Curated Model Context Protocol servers for AI-assisted development
 - **Travel** (2)
 - **Data Engineering** (1)
 
-## All 345 mcps
+## All 346 mcps
 
 | Name                                      | Category              | Description                                                                                                                                                                                                                                                                                                                                               | Source                                                                                                                | Badges                                                                                                                                                                                                                                               |
 | ----------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -376,6 +376,7 @@ Curated Model Context Protocol servers for AI-assisted development
 | Can MCP                                   | Design                | Local-first infinite canvas for notes, images, mind maps, and flowcharts on Web and macOS with an official MCP server and React SDK so coding agents can read and arrange visual boards.                                                                                                                                                                  | [can.zeeland.studio](https://can.zeeland.studio/mcp)                                                                  |                                                                                                                                                                                                                                                      |
 | Memos MCP                                 | Research & Data       | Personal notebook for thoughts, photos, and voice notes with an official 36-tool Streamable HTTP MCP server for agent note search, capture, and tagging.                                                                                                                                                                                                  | [memos.day](https://memos.day/docs/integrations/mcp/)                                                                 |                                                                                                                                                                                                                                                      |
 | ReplyNodes MCP                            | Browser Automation    | Web to Markdown extraction, web search, crawling and URL maps, plus brand intelligence and Reddit, YouTube, app store and Hacker News research                                                                                                                                                                                                            | [replynodes/replynodes-mcp](https://github.com/replynodes/replynodes-mcp)                                             | ![Stars](https://img.shields.io/github/stars/replynodes/replynodes-mcp?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/replynodes/replynodes-mcp?style=flat)                                             |
+| BlenderAPI                                | Design                | Official remote Streamable HTTP MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.                                                                                                                                           |                                                                                                                       |                                                                                                                                                                                                                                                      |
 
 ---
 
