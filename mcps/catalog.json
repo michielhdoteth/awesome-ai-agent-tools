@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 293,
+  "lastUpdated": "2026-12-21",
+  "totalServers": 294,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Research & Data",
@@ -5938,6 +5938,27 @@
         "remote"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://allratestoday.com/api/mcp; the same tools also run locally as a stdio npm package (see the repository README). Some tools need an API key; historical data needs a paid plan."
+    },
+    {
+      "id": "quantdinger-mcp",
+      "name": "QuantDinger MCP",
+      "category": "Finance",
+      "github": "https://github.com/OpenByteInc/QuantDinger",
+      "stars": 14578,
+      "description": "Compare saved backtests and inspect the trading costs and parameters used in each run.",
+      "install": "uvx quantdinger-mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-21",
+      "tags": [
+        "backtesting",
+        "finance",
+        "python",
+        "stdio"
+      ],
+      "notes": "Setup: https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server. Set QUANTDINGER_BASE_URL and QUANTDINGER_AGENT_TOKEN for a hosted or self-hosted backend. Use read-only access for comparisons. Writes and trading require additional permissions. Hosted jobs may consume credits."
     },
     {
       "id": "hookcut-mcp",
