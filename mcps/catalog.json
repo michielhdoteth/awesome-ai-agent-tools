@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 331,
+  "lastUpdated": "2026-12-19",
+  "totalServers": 332,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Security",
@@ -6913,6 +6913,29 @@
         "proxies"
       ],
       "notes": "Local stdio or remote Streamable HTTP at https://mcp.finedata.ai/mcp. API key or OAuth 2.1. Submitted by the vendor, Quality Networks."
+    },
+    {
+      "id": "agnost-ai",
+      "name": "Agnost AI MCP",
+      "category": "Monitoring",
+      "description": "Official remote MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs.",
+      "install": "claude mcp add --transport http agnost https://mcp.agnost.ai/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://docs.agnost.ai/agnost-mcp-server",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "agent-monitoring",
+        "evals",
+        "llm-observability",
+        "remote",
+        "oauth",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://mcp.agnost.ai/mcp. OAuth 2.1 with dynamic client registration and PKCE, so an unauthenticated initialize returns 401. Agnost AI account required; works on the free plan. The hosted service is not open source. Nothing is installed locally, and there are no hooks or client-side telemetry."
     }
   ]
 }
