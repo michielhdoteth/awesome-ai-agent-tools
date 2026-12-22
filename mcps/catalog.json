@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalServers": 346,
+  "lastUpdated": "2026-12-22",
+  "totalServers": 347,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7246,6 +7246,30 @@
         "remote"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://blenderapi.com/mcp. initialize and tools/list are public (11 tools). Paid tools take an API key as Authorization: Bearer and fail closed unless the call sends confirm: true against a quote. The API key, preflight and quotes are free; renders are paid from prepaid credit ($5 minimum). No public source repository; the hosted endpoint is the product."
+    },
+    {
+      "id": "seonix",
+      "name": "Seonix",
+      "category": "Marketing",
+      "github": "https://github.com/seonix-ai/mcp",
+      "website": "https://seonix.ai/mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for SEO work on a website: site audit and fix plan, Search Console and GA4 data, keyword research, content plan, article scoring and publishing.",
+      "install": "claude mcp add --transport http seonix https://api.seonix.ai/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "seo",
+        "content",
+        "search-console",
+        "analytics",
+        "remote"
+      ],
+      "notes": "OAuth 2.1 sign-in with a Seonix account; the free plan works. The MIT license covers the client config and skills in the repo; the server itself is hosted and closed source. Some tools change the connected site or account. Maker self-submission."
     }
   ]
 }
