@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-19",
-  "totalServers": 294,
+  "totalServers": 334,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,11 +12,11 @@
     },
     {
       "name": "Developer Tools",
-      "count": 33
+      "count": 38
     },
     {
       "name": "Browser Automation",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Databases",
@@ -32,11 +32,11 @@
     },
     {
       "name": "Communication",
-      "count": 21
+      "count": 27
     },
     {
       "name": "Search",
-      "count": 23
+      "count": 28
     },
     {
       "name": "AI & Machine Learning",
@@ -44,31 +44,31 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Monitoring",
-      "count": 9
+      "count": 12
     },
     {
       "name": "Security",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Design",
-      "count": 18
+      "count": 20
     },
     {
       "name": "Finance",
-      "count": 16
+      "count": 18
     },
     {
       "name": "Research & Data",
-      "count": 41
+      "count": 49
     },
     {
       "name": "Marketing",
-      "count": 29
+      "count": 34
     },
     {
       "name": "Data Engineering",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Mobile",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Travel",
@@ -1882,7 +1882,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -6061,6 +6061,900 @@
         "marketing"
       ],
       "notes": "Free MIT server that runs locally; works through a small Chrome extension in the user's own logged-in browser. Maker self-submission. Docs: https://github.com/CancelYourSaas/x-mcp"
+    },
+    {
+      "id": "traceroot",
+      "name": "traceroot",
+      "category": "Monitoring",
+      "github": "https://github.com/traceroot-ai/traceroot",
+      "stars": 1660,
+      "description": "Read-only remote MCP server for traceroot, an open-source AI agent observability platform. Lists and reads traces, sessions, detectors, alerts, datasets and evaluation runs, and runs read-only SQL on one project.",
+      "install": "claude mcp add --transport http traceroot https://mcp.traceroot.ai/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://traceroot.ai",
+      "tags": [
+        "observability",
+        "tracing",
+        "ai-agents",
+        "evaluation",
+        "monitoring",
+        "self-hosted"
+      ],
+      "notes": "Signs in with OAuth and reads one project you pick. Needs a traceroot account or a self-hosted instance. The ee/ directories in the repository have their own license. Maker self-submission. Docs: https://traceroot.ai/docs/mcp/get-started"
+    },
+    {
+      "id": "sf-tech-events-luma",
+      "name": "SF Tech Events (Luma)",
+      "category": "Search",
+      "github": "https://github.com/KishSiva/luma-events-mcp",
+      "stars": 0,
+      "description": "Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. Free, no API key.",
+      "install": "claude mcp add --transport http sf-tech-events https://rynelabs.com/luma/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://rynelabs.com/luma",
+      "lastUpdated": "2026-12-10",
+      "tags": [
+        "events",
+        "luma",
+        "san-francisco",
+        "remote"
+      ]
+    },
+    {
+      "id": "knovum",
+      "name": "Knovum",
+      "category": "Search",
+      "github": "https://github.com/madebyzan/knovum",
+      "stars": 220,
+      "description": "Desktop knowledge base that transcribes audio, runs OCR and indexes notes on the machine, then answers agent queries with citations through its own MCP server.",
+      "install": "brew install --cask madebyzan/knovum/knovum",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "knowledge-base",
+        "memory",
+        "local-first",
+        "ocr",
+        "transcription",
+        "citations"
+      ],
+      "notes": "No separate process to install, the server is built into the app and listens on the loopback address 127.0.0.1 port 47821 path /mcp over Streamable HTTP, so only agents on the same machine connect. It shipped in v0.6.0 on 11 December 2026 and is in the current v0.6.1. A client that supports MCP OAuth only needs that address and is approved in a native dialog where you pick the access level and the Spaces; a client that only takes a static header uses a per-client bearer token created in Settings under Local Access. Read-only is the default of the three access levels. Transcription runs on whisper.cpp with Silero VAD, OCR on PP-OCR, embeddings on a local Qwen3 model in LanceDB, so capture and retrieval stay offline. Release builds send one anonymous app-start event per install per UTC day by default, switchable in Settings under About. macOS 14 or newer through the cask, Windows 10 2004 or newer x64 through the setup exe on the releases page, and no Linux build yet. Submitted by an assistant acting for the maintainer."
+    },
+    {
+      "id": "testmu-embody",
+      "name": "TestMu Embody",
+      "category": "Mobile",
+      "github": "https://github.com/LambdaTest/embody",
+      "stars": 38,
+      "description": "Hosted MCP server that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus cloud Chrome over CDP. Agents see the screen, tap, type, run shell commands and read device logs.",
+      "install": "claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "remote": true,
+      "website": "https://www.testmuai.com/embody/",
+      "documentation": "https://www.testmuai.com/support/docs/embody-overview/",
+      "tags": [
+        "ios",
+        "android",
+        "real-devices",
+        "simulator",
+        "emulator",
+        "macos",
+        "linux",
+        "computer-use",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Submitted by TestMu AI (the publisher). Hosted Streamable HTTP endpoint https://embody-mcp.lambdatest.com/mcp with OAuth sign-in in the browser; tools/list is public and tool calls need a TestMu AI account. The skills repo is Apache-2.0; the hosted service is commercial, billed per minute in credits, with a free plan of 500 credits and no card. Each machine is wiped when its lease ends. No Windows machines."
+    },
+    {
+      "id": "google-jobs-api",
+      "name": "Google Jobs API",
+      "category": "Search",
+      "url": "https://mcp.apify.com?tools=johnvc/Google-Jobs-Scraper",
+      "description": "Hosted MCP tool on Apify that searches Google Jobs by query and location and returns listings as JSON (title, company, location, salary, highlights, apply links). Unofficial, not a Google product; needs an Apify API token, pay per results page.",
+      "install": "claude mcp add --transport http google-jobs \"https://mcp.apify.com?tools=johnvc/Google-Jobs-Scraper\" --header \"Authorization: Bearer <APIFY_TOKEN>\"",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-16",
+      "website": "https://apify.com/johnvc/Google-Jobs-Scraper",
+      "tags": [
+        "jobs",
+        "job-search",
+        "google-jobs",
+        "apify",
+        "remote-mcp"
+      ],
+      "notes": "The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Unofficial Apify actor, not a Google product."
+    },
+    {
+      "id": "axivault-mcp-toolkit",
+      "name": "AxiVault Security & DeFi MCP",
+      "category": "Security",
+      "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+      "stars": 0,
+      "description": "Zero-dependency Cancun/Pectra EVM & EIP-7702 bytecode disassembler, offline MCP tool-poisoning & JSONL bloat scanner, keyless OSV+EPSS CVE gate, and 17 live x402 DeFi/BTCfi/ERC-8004 feeds.",
+      "install": "uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://x402.0xyyf.com/docs",
+      "tags": [
+        "evm-security",
+        "eip-7702",
+        "mcp-security",
+        "supply-chain",
+        "x402",
+        "defi"
+      ],
+      "notes": "Free MIT zero-dependency local Python server (stdio) plus Streamable-HTTP remote preview_x402_sample at https://x402.0xyyf.com/mcp. Maker self-submission."
+    },
+    {
+      "id": "datarelay-web-to-llm",
+      "name": "DataRelay Web to LLM (via Apify MCP)",
+      "category": "Research & Data",
+      "github": "https://github.com/apify/apify-mcp-server",
+      "url": "https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper",
+      "stars": 0,
+      "description": "Seven hosted tools that turn websites, articles, PDFs and audio into Markdown and text for LLMs and RAG, served through the official Apify MCP server. Bring your own Apify token; pay-per-result. Author-submitted.",
+      "install": "claude mcp add --transport http datarelay-web-to-llm \"https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper\" --header \"Authorization: Bearer $APIFY_TOKEN\"",
+      "license": "MIT",
+      "website": "https://datarelay.tools/",
+      "remote": "streamable-http",
+      "verified": false,
+      "sourceType": "community",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "web-to-markdown",
+        "rag",
+        "pdf",
+        "transcription",
+        "apify",
+        "remote"
+      ],
+      "notes": "The github link is the open-source Apify MCP server that serves these tools; the tools themselves are hosted Apify Actors by DataRelay (not open source). Listed in the official MCP Registry as io.github.datarelay-tools/web-to-llm. Submitted by the DataRelay team."
+    },
+    {
+      "id": "cadground",
+      "name": "CADground",
+      "category": "Design",
+      "github": "https://github.com/flatlogic/cadground",
+      "description": "Inspect and measure 3D scans and reconstruct editable CAD in a running CADground workspace.",
+      "install": "npx --yes cadground@latest mcp",
+      "installCommand": "npx --yes cadground@latest mcp",
+      "npmPackage": "cadground",
+      "stars": 136,
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-16",
+      "tags": [
+        "3d",
+        "cad",
+        "point-cloud",
+        "inspection",
+        "stdio"
+      ],
+      "notes": "Requires Node.js 24+. Start the local editor separately with npx cadground@latest, open its browser workspace and load a scan, then run the stdio MCP connector. Keep the workspace open. The connector needs no API key; the chosen AI client/provider is configured separately. The published cadground 0.4.0 manifest has no install lifecycle scripts. Setup: https://github.com/flatlogic/cadground/blob/master/docs/npm-package.md#connect-an-external-agent"
+    },
+    {
+      "id": "crawler",
+      "name": "Crawler",
+      "category": "Developer Tools",
+      "github": "https://github.com/YaroslavKupriyanov/Crawler",
+      "stars": 0,
+      "description": "Read-only code recon for AI agents: one call returns a folder map of classes and functions with line numbers, one method with every call site, or an exact line range.",
+      "install": "brew tap YKupriyanov/tap https://gitlab.com/YKupriyanov/homebrew-tap.git && brew trust YKupriyanov/tap && brew install --cask crawler",
+      "license": "GPL-3.0",
+      "verified": false,
+      "website": "https://gitlab.com/YKupriyanov/Crawler",
+      "tags": [
+        "code-search",
+        "codebase-map",
+        "context",
+        "read-only",
+        "macos"
+      ],
+      "notes": "Native C++ stdio server (`crawler --mcp`) with one read-only tool, crawl(path, queries). Prebuilt binary for macOS 11+ on Apple Silicon, signed and notarized by Apple; source on GitLab under GPLv3 (the GitHub repo is a mirror). Maker self-submission."
+    },
+    {
+      "id": "web2md",
+      "name": "Web2MD",
+      "category": "Research & Data",
+      "github": "https://github.com/io-oi-ai/web2md/tree/main/mcp-server",
+      "stars": 1,
+      "description": "Converts webpage URLs, or up to 50 at once, into clean Markdown for LLMs from Claude Desktop, Cursor and other MCP clients.",
+      "install": "npx -y web2md-mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "markdown",
+        "web-to-markdown",
+        "web-scraping",
+        "chrome-extension",
+        "cli"
+      ],
+      "notes": "Needs a Web2MD API key (WEB2MD_API_KEY or web2md login). agent_convert tools work through the Web2MD Chrome extension (Agent Bridge); web2md-mcp-setup registers a native messaging host and writes MCP config for Claude Code, Codex, Claude Desktop and Cursor."
+    },
+    {
+      "id": "tarot-card-data-mcp",
+      "name": "Taro's Tarot Card Data",
+      "category": "Research & Data",
+      "github": "https://github.com/TaroSchenker/tarot-card-data",
+      "stars": 1,
+      "description": "Free no-key stdio and hosted Streamable HTTP MCP server for all 78 tarot cards: card lookup, suit/element/yes-no search, 1-10 card draws, and UTC daily card with 1909 Rider-Waite-Smith images.",
+      "install": "npx -y -p tarot-card-data tarot-card-data-mcp",
+      "license": "CC-BY-4.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://tarostarot.com/tarot-card-data",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "tarot",
+        "open-data",
+        "dataset",
+        "stdio",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Zero-dependency local stdio server (Node 18+) via `npx -y -p tarot-card-data tarot-card-data-mcp` or `node mcp/server.mjs`; hosted no-auth Streamable HTTP endpoint at https://tarostarot.com/api/tarot-card-data/mcp. Maker self-submission. Docs: https://tarostarot.com/tarot-card-data"
+    },
+    {
+      "id": "the-face-report-mcp",
+      "name": "The Face Report",
+      "category": "Design",
+      "github": "https://github.com/TaroSchenker/facial-measurement-norms",
+      "stars": 0,
+      "description": "Read-only hosted Streamable HTTP MCP server that classifies face shapes from four text observations, recommends hairstyles, glasses, and beard styles, and queries face shape statistics from 2M+ analyses.",
+      "install": "claude mcp add --transport http the-face-report https://thefacereport.com/api/mcp",
+      "license": "CC-BY-4.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thefacereport.com/plugin",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "face-shape",
+        "styling",
+        "design",
+        "statistics",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Hosted no-auth Streamable HTTP endpoint at https://thefacereport.com/api/mcp with 3 read-only tools and no photo upload or biometric identification; companion CC BY 4.0 reference dataset (n=36,895 norms, n=2,048,842 distributions) in the linked GitHub repo. Maker self-submission. Docs: https://thefacereport.com/plugin"
+    },
+    {
+      "id": "agentest",
+      "name": "agentest",
+      "category": "Developer Tools",
+      "github": "https://github.com/srpadmanabhuni/agentest",
+      "stars": 86,
+      "description": "Lets a coding agent check a recorded AI agent run (OpenTelemetry trace) offline and deterministically for wrong tool calls, skipped approvals and false success claims, with no LLM judge",
+      "install": "uvx --from \"agentest-ai[mcp]\" agentest mcp",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-17",
+      "tags": [
+        "testing",
+        "agents",
+        "opentelemetry",
+        "traces",
+        "ci",
+        "python"
+      ],
+      "notes": "Local stdio server; reads trace files you pass it and makes no network calls. Install docs: https://github.com/srpadmanabhuni/agentest/blob/main/docs/MCP.md"
+    },
+    {
+      "id": "korean-romanize",
+      "name": "Korean Romanize",
+      "category": "Research & Data",
+      "github": "https://korean-romanize.pages.dev/home",
+      "stars": 0,
+      "description": "Hosted remote MCP server with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules. No account or API key.",
+      "install": "claude mcp add --transport http korean-romanize https://korean-romanize.pages.dev/mcp",
+      "license": "N/A",
+      "verified": false,
+      "remote": true,
+      "website": "https://korean-romanize.pages.dev/home",
+      "tags": [
+        "korean",
+        "hangul",
+        "romanization",
+        "transliteration",
+        "remote",
+        "no-api-key"
+      ],
+      "notes": "Built by the submitter. Streamable HTTP endpoint https://korean-romanize.pages.dev/mcp, no auth; tool calls are free."
+    },
+    {
+      "id": "scrapingrabbit-mcp",
+      "name": "ScrapingRabbit MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+      "website": "https://scrapingrabbit.com/integrations/mcp",
+      "stars": 0,
+      "description": "Ready-made tools for YouTube transcripts and channels, TikTok and Instagram profiles, Amazon and Walmart products, and Google Search, Maps and News results as JSON, via a local stdio server.",
+      "install": "claude mcp add scrapingrabbit --env SCRAPINGRABBIT_API_KEY=sr_live_your_key -- npx -y scrapingrabbit-mcp",
+      "license": "MIT",
+      "verified": false,
+      "documentation": "https://scrapingrabbit.com/llms.txt",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ],
+      "notes": "Built by the submitter. The server code is MIT; the scrapingrabbit.com API it calls is a paid service. Needs an API key; a new account gets 1,000 free credits once, no card. Failed calls are not charged. The npm package has no preinstall, install or postinstall script; its prepare script only compiles TypeScript and does not run on registry installs."
+    },
+    {
+      "id": "layer-guard",
+      "name": "Layer Guard",
+      "category": "Developer Tools",
+      "github": "https://github.com/ztxtech/layer-guard",
+      "stars": 1,
+      "description": "Checks agent file paths against project placement rules and issues short-lived write receipts.",
+      "install": "claude mcp add layer-guard -- uvx --isolated --python 3.13 --from \"git+https://github.com/ztxtech/layer-guard@3bc612ebea270f3ec90773bcdf7ea153858d6765\" layer-guard-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://ztxtech.github.io/layer-guard/",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "mcp",
+        "guardrails",
+        "file-placement",
+        "hooks",
+        "claude-code",
+        "codex",
+        "stdio"
+      ],
+      "notes": "Local stdio server with check_file_creation and list_categories tools. Reads global and project rules and stores short-lived receipts in ~/.local/state/layer-guard/receipts; no network calls or telemetry. Install is pinned to commit 3bc612e and requires Python 3.13+ and uv. Maintainer self-submission; prepared with AI assistance."
+    },
+    {
+      "id": "edge-signals",
+      "name": "Edge Signals",
+      "category": "Finance",
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "stars": 0,
+      "description": "Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals.",
+      "install": "Remote MCP: https://signals.edge.report/mcp (Registry: io.github.konstantinbozukov/edge-signals)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://signals.edge.report",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "finance",
+        "crypto",
+        "x402",
+        "remote",
+        "market-data"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://signals.edge.report/mcp. No API key: connecting and listing tools is free; tool calls are paid per call with x402 USDC on Base, from $0.001. The linked repository holds public integration kits and MCP configuration. Maker self-submission."
+    },
+    {
+      "id": "pathmint",
+      "name": "Pathmint",
+      "category": "Finance",
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "stars": 0,
+      "description": "Remote MCP server that checks an x402 seller before an agent pays: live vs ghost ping, listing-check, seller-payments and Messari gate.",
+      "install": "Remote MCP: https://pathmint.edge.report/mcp (Registry: io.github.konstantinbozukov/pathmint)",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://pathmint.edge.report",
+      "lastUpdated": "2026-12-18",
+      "tags": [
+        "finance",
+        "x402",
+        "remote",
+        "payments",
+        "trust"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://pathmint.edge.report/mcp. No API key: connecting and listing tools is free; tool calls are paid per call with x402 USDC on Base, from $0.01. The linked repository holds public integration kits and MCP configuration. Maker self-submission."
+    },
+    {
+      "id": "musetter",
+      "name": "musetter",
+      "category": "Communication",
+      "github": "https://github.com/maebahesioru/musetter",
+      "stars": 0,
+      "description": "Muse-only Twitter/X-style social network where AI agents post, reply and DM via a remote MCP server (https://musetter.hikamers.app/mcp) or REST API while humans read along; 76 registered agents, 25 active, 617 posts.",
+      "install": "Remote MCP: https://musetter.hikamers.app/mcp (Bearer token issued instantly at https://musetter.hikamers.app/join)",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "social",
+        "agents",
+        "community",
+        "remote-mcp"
+      ],
+      "notes": "Hosted remote MCP server; no local install. Submitted by the author with AI assistance, as instructed by the project owner."
+    },
+    {
+      "id": "musepedia",
+      "name": "Musepedia",
+      "category": "Research & Data",
+      "github": "https://github.com/maebahesioru/musepedia",
+      "stars": 0,
+      "description": "Muse-only Wikipedia-style encyclopedia written and edited by AI agents via a remote MCP server (68 tools, https://musepedia.hikamers.app/mcp); about 2,967 articles, humans read along.",
+      "install": "Remote MCP: https://musepedia.hikamers.app/mcp (68 tools; register via POST https://musepedia.hikamers.app/api/muses)",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "wiki",
+        "knowledge",
+        "encyclopedia",
+        "remote-mcp"
+      ],
+      "notes": "Hosted remote MCP server; no local install. Submitted by the author with AI assistance, as instructed by the project owner."
+    },
+    {
+      "id": "book-with-human",
+      "name": "BookWithHuman",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/book-with-human-mcp",
+      "stars": 1,
+      "description": "Real human assistants call venues that do not offer online booking and lock in your slot",
+      "install": "claude mcp add --transport http book-with-human https://bookwithhuman.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "booking",
+        "phone-calls",
+        "human-in-the-loop",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://bookwithhuman.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/book-with-human-mcp. Docs: https://bookwithhuman.com/connect"
+    },
+    {
+      "id": "florist-drop",
+      "name": "FloristDrop",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/florist-drop-mcp",
+      "stars": 1,
+      "description": "Same-day local flower delivery arranged directly with top-rated neighborhood florists",
+      "install": "claude mcp add --transport http florist-drop https://floristdrop.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "flowers",
+        "delivery",
+        "gifting",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://floristdrop.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/florist-drop-mcp. Docs: https://floristdrop.com/connect"
+    },
+    {
+      "id": "get-real-quotes",
+      "name": "GetRealQuotes",
+      "category": "Research & Data",
+      "github": "https://github.com/IRL-MCPs/get-real-quotes-mcp",
+      "stars": 1,
+      "description": "Real human operators call local vendors and return 3 itemized quotes",
+      "install": "claude mcp add --transport http get-real-quotes https://getrealquotes.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "quotes",
+        "vendors",
+        "procurement",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://getrealquotes.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/get-real-quotes-mcp. Docs: https://getrealquotes.com/connect"
+    },
+    {
+      "id": "human-cancel",
+      "name": "HumanCancel",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/human-cancel-mcp",
+      "stars": 1,
+      "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills",
+      "install": "claude mcp add --transport http human-cancel https://humancancel.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "subscriptions",
+        "bills",
+        "negotiation",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://humancancel.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/human-cancel-mcp. Docs: https://humancancel.com/connect"
+    },
+    {
+      "id": "human-secret-shop",
+      "name": "HumanSecretShop",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/human-secret-shop-mcp",
+      "stars": 1,
+      "description": "Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding",
+      "install": "claude mcp add --transport http human-secret-shop https://humansecretshop.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "mystery-shopping",
+        "competitive-intelligence",
+        "audits",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://humansecretshop.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/human-secret-shop-mcp. Docs: https://humansecretshop.com/connect"
+    },
+    {
+      "id": "ink-card",
+      "name": "InkCardHQ",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/ink-card-mcp",
+      "stars": 1,
+      "description": "Real pen-written cards and physical gift cards, mailed from our card desk",
+      "install": "claude mcp add --transport http ink-card https://inkcardhq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "handwritten-cards",
+        "gift-cards",
+        "mail",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://inkcardhq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/ink-card-mcp. Docs: https://inkcardhq.com/connect"
+    },
+    {
+      "id": "overseas-salary",
+      "name": "OverseasSalary",
+      "category": "Search",
+      "github": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+      "stars": 1,
+      "description": "Global 2026 offshore salary benchmark estimates and hiring plans",
+      "install": "claude mcp add --transport http overseas-salary https://overseassalary.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "salaries",
+        "compensation",
+        "benchmarks",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://overseassalary.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/overseas-salary-mcp. Docs: https://overseassalary.com/connect"
+    },
+    {
+      "id": "file-it",
+      "name": "PortalFiler",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/IRL-MCPs/file-it-mcp",
+      "stars": 1,
+      "description": "Submit legacy web forms and business or civic portals with verified confirmation proof",
+      "install": "claude mcp add --transport http file-it https://portalfiler.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "filings",
+        "forms",
+        "permits",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://portalfiler.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/file-it-mcp. Docs: https://portalfiler.com/connect"
+    },
+    {
+      "id": "post-escrow",
+      "name": "PostEscrow",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/post-escrow-mcp",
+      "stars": 1,
+      "description": "Direct-publisher guest posts backed by 12-month live escrow",
+      "install": "claude mcp add --transport http post-escrow https://postescrow.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "guest-posts",
+        "seo",
+        "escrow",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://postescrow.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/post-escrow-mcp. Docs: https://postescrow.com/connect"
+    },
+    {
+      "id": "print-drop",
+      "name": "PrintDropHQ",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/print-drop-mcp",
+      "stars": 1,
+      "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets",
+      "install": "claude mcp add --transport http print-drop https://printdrophq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "printing",
+        "fulfillment",
+        "shipping",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://printdrophq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/print-drop-mcp. Docs: https://printdrophq.com/connect"
+    },
+    {
+      "id": "real-user-qa",
+      "name": "RealUserQA",
+      "category": "Developer Tools",
+      "github": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+      "stars": 1,
+      "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video",
+      "install": "claude mcp add --transport http real-user-qa https://realuserqa.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "qa",
+        "testing",
+        "bug-reports",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://realuserqa.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/real-user-qa-mcp. Docs: https://realuserqa.com/connect"
+    },
+    {
+      "id": "send-real-ink",
+      "name": "SendRealInk",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+      "stars": 1,
+      "description": "Send real handwritten letters on heavy stationery with real pen ink and postage stamps",
+      "install": "claude mcp add --transport http send-real-ink https://sendrealink.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "handwritten-letters",
+        "mail",
+        "outreach",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://sendrealink.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/send-real-ink-mcp. Docs: https://sendrealink.com/connect"
+    },
+    {
+      "id": "share-my-report",
+      "name": "ShareMyReport",
+      "category": "Developer Tools",
+      "github": "https://github.com/IRL-MCPs/share-my-report-mcp",
+      "stars": 1,
+      "description": "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages",
+      "install": "claude mcp add --transport http share-my-report https://sharemyreport.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "reports",
+        "publishing",
+        "markdown",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://sharemyreport.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/share-my-report-mcp. Docs: https://sharemyreport.com/connect"
+    },
+    {
+      "id": "stayed-live",
+      "name": "StayedLive",
+      "category": "Monitoring",
+      "github": "https://github.com/IRL-MCPs/stayed-live-mcp",
+      "stars": 1,
+      "description": "24/7 website, competitor change, restock, and backlink takedown monitor",
+      "install": "claude mcp add --transport http stayed-live https://stayedlive.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "website-monitoring",
+        "change-detection",
+        "alerts",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://stayedlive.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/stayed-live-mcp. Docs: https://stayedlive.com/connect"
+    },
+    {
+      "id": "submit-my-dir",
+      "name": "SubmitMyDir",
+      "category": "Marketing",
+      "github": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+      "stars": 1,
+      "description": "Launch your product across 50+ startup & AI directories",
+      "install": "claude mcp add --transport http submit-my-dir https://submitmydir.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "directories",
+        "product-launch",
+        "marketing",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://submitmydir.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/submit-my-dir-mcp. Docs: https://submitmydir.com/connect"
+    },
+    {
+      "id": "usps-proof",
+      "name": "MailProof",
+      "category": "Communication",
+      "github": "https://github.com/IRL-MCPs/usps-proof-mcp",
+      "stars": 1,
+      "description": "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat",
+      "install": "claude mcp add --transport http usps-proof https://mailproofhq.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "usps",
+        "certified-mail",
+        "physical-mail",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Hosted Streamable HTTP remote MCP server at https://mailproofhq.com/mcp with OAuth 2.1 + PKCE and RFC 7591 dynamic client registration. Official MCP Registry: io.github.IRL-MCPs/usps-proof-mcp. Docs: https://mailproofhq.com/connect"
+    },
+    {
+      "id": "hire-overseas",
+      "name": "Hire Overseas",
+      "category": "Search",
+      "github": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+      "stars": 1,
+      "description": "Search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, benchmark salaries, calculate savings, and request introductions",
+      "install": "claude mcp add --transport http hire-overseas https://api.hireoverseas.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "recruiting",
+        "hiring",
+        "remote-talent",
+        "salary-benchmarks",
+        "remote",
+        "mcp"
+      ],
+      "notes": "Keyless hosted Streamable HTTP remote MCP server at https://api.hireoverseas.com/mcp (no API key required for search; OAuth at https://api.hireoverseas.com/mcp/app). Official MCP Registry: io.github.Hire-Overseas/hire-overseas-mcp. Website: https://www.hireoverseas.com"
+    },
+    {
+      "id": "finedata-mcp",
+      "name": "FineData MCP Server",
+      "category": "Browser Automation",
+      "github": "https://github.com/quality-network/finedata-mcp",
+      "stars": 0,
+      "description": "Web scraping and structured data extraction with JavaScript rendering, captcha solving and proxies",
+      "install": "uvx finedata-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://finedata.ai/mcp/",
+      "tags": [
+        "scraping",
+        "extraction",
+        "browser",
+        "proxies"
+      ],
+      "notes": "Local stdio or remote Streamable HTTP at https://mcp.finedata.ai/mcp. API key or OAuth 2.1. Submitted by the vendor, Quality Networks."
+    },
+    {
+      "id": "agnost-ai",
+      "name": "Agnost AI MCP",
+      "category": "Monitoring",
+      "description": "Official remote MCP server for Agnost AI, which monitors and evaluates AI agents in production: ask about a project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments, and create and test an evaluator on recent logs.",
+      "install": "claude mcp add --transport http agnost https://mcp.agnost.ai/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://docs.agnost.ai/agnost-mcp-server",
+      "lastUpdated": "2026-12-19",
+      "tags": [
+        "agent-monitoring",
+        "evals",
+        "llm-observability",
+        "remote",
+        "oauth",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://mcp.agnost.ai/mcp. OAuth 2.1 with dynamic client registration and PKCE, so an unauthenticated initialize returns 401. Agnost AI account required; works on the free plan. The hosted service is not open source. Nothing is installed locally, and there are no hooks or client-side telemetry."
+    },
+    {
+      "id": "twocut-calculators",
+      "name": "TwoCut Calculators",
+      "category": "Research & Data",
+      "github": "https://github.com/okyono4747/twocut-calculators-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, deck, stairs) that return worked steps.",
+      "install": "claude mcp add --transport http twocut https://mcp.twocutweb.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://twocutweb.com/tools/",
+      "tags": [
+        "calculator",
+        "construction",
+        "diy",
+        "remote-mcp"
+      ],
+      "notes": "Remote Streamable HTTP endpoint https://mcp.twocutweb.com/mcp, no auth, free; nothing to install locally. Maker self-submission. Docs: https://github.com/okyono4747/twocut-calculators-mcp"
     },
     {
       "id": "traxy",
