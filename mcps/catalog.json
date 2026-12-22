@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalServers": 306,
+  "totalServers": 307,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Marketing",
@@ -6359,6 +6359,28 @@
         "python"
       ],
       "notes": "Local stdio server; reads trace files you pass it and makes no network calls. Install docs: https://github.com/srpadmanabhuni/agentest/blob/main/docs/MCP.md"
+    },
+    {
+      "id": "korean-romanize",
+      "name": "Korean Romanize",
+      "category": "Research & Data",
+      "github": "https://korean-romanize.pages.dev/home",
+      "stars": 0,
+      "description": "Hosted remote MCP server with one read-only romanize tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules. No account or API key.",
+      "install": "claude mcp add --transport http korean-romanize https://korean-romanize.pages.dev/mcp",
+      "license": "N/A",
+      "verified": false,
+      "remote": true,
+      "website": "https://korean-romanize.pages.dev/home",
+      "tags": [
+        "korean",
+        "hangul",
+        "romanization",
+        "transliteration",
+        "remote",
+        "no-api-key"
+      ],
+      "notes": "Built by the submitter. Streamable HTTP endpoint https://korean-romanize.pages.dev/mcp, no auth; tool calls are free."
     }
   ]
 }
