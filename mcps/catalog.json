@@ -1620,6 +1620,27 @@
       ]
     },
     {
+      "id": "extractivio",
+      "name": "Extractivio",
+      "category": "Finance",
+      "github": "https://github.com/gjarrosson/extractivio-mcp",
+      "website": "https://www.extractivio.com/docs/mcp",
+      "stars": 0,
+      "description": "Hosted remote MCP server that converts text-based PDF bank and credit card statements into structured transactions with a per-row running-balance check",
+      "install": "Remote MCP: https://www.extractivio.com/api/mcp (Registry: io.github.gjarrosson/extractivio)",
+      "license": "CC-BY-4.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "finance",
+        "bank-statements",
+        "pdf",
+        "accounting",
+        "remote"
+      ]
+    },
+    {
       "id": "mcp-server-asana",
       "name": "Asana MCP Server",
       "category": "Communication",
@@ -6198,6 +6219,33 @@
         "defi"
       ],
       "notes": "Free MIT zero-dependency local Python server (stdio) plus Streamable-HTTP remote preview_x402_sample at https://x402.0xyyf.com/mcp. Maker self-submission."
+    },
+    {
+      "id": "veille",
+      "name": "Veille",
+      "category": "Security",
+      "github": "https://github.com/veilleio/veille-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Veille fraud prevention API: email, phone, IP, domain, VAT and IBAN checks",
+      "install": "claude mcp add --transport http veille https://mcp.veille.io/ --header \"x-api-key: YOUR_API_KEY\"; or locally: npx -y @veilleio/mcp (VEILLE_API_KEY)",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.veille.io",
+      "npmPackage": "@veilleio/mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "fraud-prevention",
+        "email-validation",
+        "ip-reputation",
+        "vat",
+        "iban",
+        "remote",
+        "official"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.veille.io/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools: email validation with a 0-100 risk score and an SMTP deliverability check, domain checks (disposable, webmail, MX), IP reputation (VPN, proxy, Tor, datacenter, bots), phone number validation (line type, carrier), EU VAT validation against VIES, IBAN validation with bank details and ECB exchange rates, plus usage. Requires a Veille API key; calls consume credits. Submitted by the Veille team."
     },
     {
       "id": "datarelay-web-to-llm",
