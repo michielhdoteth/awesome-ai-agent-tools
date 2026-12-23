@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 130,
+  "totalTools": 129,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 28
+      "count": 27
     },
     {
       "name": "Agent Memory",
@@ -884,16 +884,6 @@
       "stars": 147,
       "crossPlatform": true,
       "install": "curl -fsSL https://www.looptroop.ovh/install | sh"
-    },
-    {
-      "id": "molt",
-      "name": "molt",
-      "category": "AI Coding CLIs",
-      "description": "A coding agent that won't say done on a false claim. Verification on disk. Receipts for accepts and refusals. Terminal and desktop. OpenAI compatible or Anthropic.",
-      "url": "https://github.com/solvyxtech/molt",
-      "stars": 0,
-      "crossPlatform": true,
-      "install": "git clone https://github.com/solvyxtech/molt && cd molt && npm install && npm run build && npm start"
     },
     {
       "id": "ordewell",

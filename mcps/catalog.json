@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "totalServers": 348,
   "categories": [
     {
       "name": "Official Reference",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Communication",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 49
     },
     {
       "name": "Marketing",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Mobile",
@@ -672,23 +672,6 @@
       ]
     },
     {
-      "id": "docker",
-      "name": "Docker MCP",
-      "category": "DevOps",
-      "github": "https://github.com/docker/mcp-gateway",
-      "stars": 1587,
-      "description": "Container management and MCP server discovery with 300+ catalog entries",
-      "install": "Via Docker Desktop",
-      "license": "Apache-2.0",
-      "verified": true,
-      "tags": [
-        "docker",
-        "containers",
-        "devops",
-        "management"
-      ]
-    },
-    {
       "id": "kubernetes",
       "name": "Kubernetes MCP",
       "category": "DevOps",
@@ -1121,25 +1104,6 @@
         "backtesting",
         "strategy",
         "finance"
-      ]
-    },
-    {
-      "id": "dc-hub",
-      "name": "DC Hub",
-      "category": "Research & Data",
-      "github": "https://github.com/azmartone67/dchub-mcp-server",
-      "stars": 3,
-      "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI).",
-      "install": "Remote Streamable HTTP: https://dchub.cloud/mcp (DCHUB_API_KEY is optional)",
-      "license": "MIT",
-      "verified": true,
-      "tags": [
-        "data-center",
-        "power",
-        "grid",
-        "site-selection",
-        "remote",
-        "dcpi"
       ]
     },
     {
@@ -1695,7 +1659,7 @@
       "id": "solidping",
       "name": "SolidPing",
       "category": "Monitoring",
-      "github": "https://github.com/fclairamb/solidping",
+      "github": "https://github.com/solidping/solidping",
       "stars": 12,
       "description": "Self-hostable uptime monitor with a built-in MCP server. Create, run and diagnose checks across 43 types, read results and incidents, manage status pages and maintenance windows. Remote (OAuth 2.1) or stdio.",
       "install": "claude mcp add --transport http solidping https://solidping.io/api/v1/mcp",
@@ -2498,7 +2462,7 @@
       "id": "statsnet",
       "name": "Statsnet MCP",
       "category": "Research & Data",
-      "github": "https://github.com/usenetstate/statsnet-mcp",
+      "github": "https://github.com/statsnethq/statsnet-mcp",
       "stars": 0,
       "description": "Background check any company in the world: registration, executives, courts and finances",
       "install": "Remote MCP: https://statsnet.co/mcp (Registry: io.github.usenetstate/statsnet)",
@@ -5392,7 +5356,7 @@
       "id": "scanify",
       "name": "Scanify",
       "category": "Security",
-      "github": "https://github.com/techkar1m/scanify-mcp",
+      "github": "https://github.com/scanify-to/scanify-mcp",
       "stars": 0,
       "description": "Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons.",
       "install": "claude mcp add --transport http scanify https://mcp.scanify.to/mcp",
@@ -5686,30 +5650,6 @@
         "cli"
       ],
       "notes": "`plain install` writes the MCP server entry to the Claude Code, Cursor and VS Code configs. generate_artifact publishes the result to inplain.app and returns a shareable URL. Not related to plain.com."
-    },
-    {
-      "id": "autocat-mcp",
-      "name": "AutoCat Scan MCP",
-      "category": "Blockchain",
-      "github": "https://github.com/ij8055563-wq/auto-cat/tree/main/mcp",
-      "stars": 0,
-      "description": "Read-only Solana token screen for agents: price, market cap, liquidity, mint and freeze authority, RugCheck score, plus 176 free tools and 50 decoded Solana errors. No API key, no wallet.",
-      "install": "git clone https://github.com/ij8055563-wq/auto-cat && node mcp/index.js",
-      "license": "MIT",
-      "verified": false,
-      "source": "github",
-      "sourceType": "official",
-      "lastUpdated": "2026-12-12",
-      "tags": [
-        "solana",
-        "mcp",
-        "blockchain",
-        "token-scan",
-        "rug-check",
-        "read-only",
-        "no-api-key"
-      ],
-      "notes": "Submitted by the maintainer. Read-only by design: no signing, no wallet, no transaction building."
     },
     {
       "id": "zaptoll",
