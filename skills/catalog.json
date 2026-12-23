@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalSkills": 130,
+  "totalSkills": 129,
   "categories": [
     {
       "name": "Development",
-      "count": 36
+      "count": 35
     },
     {
       "name": "Productivity",
@@ -1202,11 +1202,11 @@
     {
       "id": "voltagent-awesome-agent-skills",
       "name": "VoltAgent Awesome Agent Skills",
-      "source": "VoltAgent/awesome-agent-skills",
+      "source": "VoltAgent/claude-code-skills",
       "category": "Productivity",
       "installs": 26700,
       "description": "Primary ecosystem directory with 1000+ indexed AI agent skills. Discover, compare, and install skills.",
-      "install": "Reference directory - browse at github.com/VoltAgent/awesome-agent-skills",
+      "install": "Reference directory - browse at github.com/VoltAgent/claude-code-skills",
       "license": "MIT",
       "verified": true,
       "local": false,
@@ -1254,24 +1254,6 @@
       ]
     },
     {
-      "id": "dynamods-skills",
-      "name": "DynamoDS Skills",
-      "source": "DynamoDS/skills",
-      "category": "Development",
-      "installs": 0,
-      "description": "Enterprise org-level skills for Dynamo. Organized by team and domain with shared standards.",
-      "install": "npx skills add DynamoDS/skills",
-      "license": "MIT",
-      "verified": true,
-      "local": false,
-      "tags": [
-        "enterprise",
-        "org-level",
-        "standards",
-        "team"
-      ]
-    },
-    {
       "id": "open-design-skills",
       "name": "Open Agent Skill Registry",
       "source": "https://openagentskill.com",
@@ -1310,11 +1292,11 @@
     {
       "id": "understand-anything",
       "name": "Understand-Anything",
-      "source": "Egonex-AI/understand-anything",
+      "source": "KnowifyLab/Understand-Anything",
       "category": "Development",
       "installs": 59400,
       "description": "Code knowledge graphs for AI agents. Builds semantic understanding of any codebase with visual dependency maps and architecture diagrams.",
-      "install": "npx skills add Egonex-AI/understand-anything",
+      "install": "npx skills add KnowifyLab/Understand-Anything",
       "license": "MIT",
       "verified": true,
       "local": false,
