@@ -4,11 +4,11 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 128,
+  "totalTools": 131,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 14
+      "count": 16
     },
     {
       "name": "Git Utilities",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Agent Memory",
@@ -1260,7 +1260,7 @@
       "url": "https://github.com/arynull/skillden",
       "stars": 0,
       "crossPlatform": true,
-      "install": "pip install git+https://github.com/arynull/skillden",
+      "install": "pip install skillden",
       "license": "MIT",
       "source": "github",
       "sourceType": "official"
@@ -1438,6 +1438,36 @@
       "stars": 2,
       "crossPlatform": true,
       "install": "cargo install claude-limit-saver"
+    },
+    {
+      "id": "trodden",
+      "name": "Trodden",
+      "category": "Code Analysis",
+      "description": "Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. Optional agent hooks, written only by `trodden init`, give the sign after a wrong guess.",
+      "url": "https://github.com/pzzaworks/trodden",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install trodden"
+    },
+    {
+      "id": "byheart",
+      "name": "Byheart",
+      "category": "Code Analysis",
+      "description": "Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Optional agent hooks, written only by `byheart init`, check code after the agent writes it.",
+      "url": "https://github.com/pzzaworks/byheart",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install byheart"
+    },
+    {
+      "id": "unsaid",
+      "name": "Unsaid",
+      "category": "AI Coding CLIs",
+      "description": "Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open. Runs the agent CLIs you already have, in separate copies of the repository.",
+      "url": "https://github.com/pzzaworks/unsaid",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install unsaid"
     }
   ]
 }
