@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalSkills": 130,
+  "lastUpdated": "2026-12-23",
+  "totalSkills": 131,
   "categories": [
     {
       "name": "Development",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Marketing",
@@ -1894,6 +1894,23 @@
         "static-site",
         "publish",
         "deployment"
+      ]
+    },
+    {
+      "id": "depot-skills",
+      "name": "Depot Skills",
+      "source": "depot/skills",
+      "category": "DevOps",
+      "description": "Four skills for building Docker images, running GitHub Actions jobs, and debugging CI on Depot. Requires a Depot account.",
+      "install": "npx skills add depot/skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "docker",
+        "github-actions",
+        "ci-cd",
+        "container-builds"
       ]
     },
     {
