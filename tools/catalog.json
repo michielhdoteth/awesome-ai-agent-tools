@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalTools": 127,
+  "lastUpdated": "2026-12-23",
+  "totalTools": 128,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 8
+      "count": 9
     },
     {
       "name": "AI APIs",
@@ -1425,6 +1425,17 @@
       "stars": 2,
       "crossPlatform": true,
       "install": "cargo install claude-limit-saver"
+    },
+    {
+      "id": "neomundi-evidence-verify",
+      "name": "NeoMundi Evidence Verify",
+      "category": "Agent Training & Eval",
+      "description": "Verify AI measurement archives offline and use the exit code in CI.",
+      "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install neomundi-evidence-verify",
+      "license": "Apache-2.0"
     }
   ]
 }
