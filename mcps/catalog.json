@@ -6525,6 +6525,29 @@
       "notes": "Hosted Streamable HTTP endpoint at https://pathmint.edge.report/mcp. No API key: connecting and listing tools is free; tool calls are paid per call with x402 USDC on Base, from $0.01. The linked repository holds public integration kits and MCP configuration. Maker self-submission."
     },
     {
+      "id": "kandle",
+      "name": "Kandle",
+      "category": "Finance",
+      "github": "https://github.com/Kernel-Hunter/kandle",
+      "stars": 83,
+      "description": "MCP server for the Kandle charting app: read candles and indicators, draw on the chart, set alerts, run scripts and take screenshots.",
+      "install": "npx -y --package=https://github.com/Kernel-Hunter/kandle/releases/download/v0.22.0/kandle-mcp-0.22.0.tgz kandle-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://kernel-hunter.github.io/kandle/",
+      "lastUpdated": "2026-12-23",
+      "tags": [
+        "finance",
+        "charts",
+        "crypto",
+        "trading",
+        "market-data"
+      ],
+      "notes": "Runs locally over stdio and pairs with the Kandle web app with a code. Runs only when the client starts it; the version is pinned in the release URL. Maker self-submission."
+    },
+    {
       "id": "musetter",
       "name": "musetter",
       "category": "Communication",
