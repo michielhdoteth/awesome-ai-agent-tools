@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-15",
-  "totalTools": 127,
+  "totalTools": 128,
   "categories": [
     {
       "name": "Code Analysis",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Package Managers",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Docker & Containers",
@@ -1251,6 +1251,19 @@
       "source": "github",
       "sourceType": "official",
       "website": "https://universal-agent-plugins.com/"
+    },
+    {
+      "id": "skillden",
+      "name": "skillden",
+      "category": "Package Managers",
+      "description": "Package manager for agent skills: discover, vet (security scanner), and install skills into Claude Code, Cursor, or generic agent dirs, with version constraints and project pinning.",
+      "url": "https://github.com/arynull/skillden",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install git+https://github.com/arynull/skillden",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
     },
     {
       "id": "browser-use-permission-layer",
