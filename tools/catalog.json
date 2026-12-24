@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalTools": 131,
+  "lastUpdated": "2026-12-24",
+  "totalTools": 132,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 8
+      "count": 9
     },
     {
       "name": "AI APIs",
@@ -969,11 +969,11 @@
       "id": "system-one-api",
       "name": "System One API",
       "category": "AI APIs",
-      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars≈2).",
+      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars\u22482).",
       "url": "https://github.com/ziyu/system-one-sdk",
       "stars": 2,
       "crossPlatform": true,
-      "install": "npm install @system-one-ai/core — docs https://system-one.dev/en/api"
+      "install": "npm install @system-one-ai/core \u2014 docs https://system-one.dev/en/api"
     },
     {
       "id": "talavine-code",
@@ -1470,6 +1470,18 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "voice-agent-benchmark-landscape",
+      "name": "Voice Agent Benchmark Landscape",
+      "category": "Agent Training & Eval",
+      "description": "MIT/CC0 source-audited catalog and zero-dependency Node CLI validator of 16 public voice-agent, ASR, diarization, and spoken tool-use benchmarks (Zenodo DOI 10.5281/zenodo.25570051).",
+      "url": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
+      "website": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/Sophon-LLC/voice-agent-benchmark-landscape && node scripts/validate-catalog.mjs",
+      "license": "MIT"
     }
   ]
 }
