@@ -7358,7 +7358,7 @@
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
     }
   ],
-    {
+    
       "id": "carsxe",
       "name": "CarsXE MCP Server",
       "category": "Research & Data",
@@ -7386,22 +7386,3 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-}
