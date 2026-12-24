@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalSkills": 130,
+  "lastUpdated": "2026-12-24",
+  "totalSkills": 131,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Content",
@@ -2296,6 +2296,24 @@
         "cdp",
         "browser-profiles",
         "human-in-the-loop"
+      ]
+    },
+    {
+      "id": "agent-kanban",
+      "name": "Agent Kanban",
+      "source": "nickfast2025/agent-kanban",
+      "category": "Productivity",
+      "installs": 0,
+      "description": "Opens a local Codex board to trace a task across chats, review token usage by topic and check reasoning effort suggestions.",
+      "install": "npx skills add nickfast2025/agent-kanban --skill agent-kanban -a codex",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "codex",
+        "chat-history",
+        "token-usage",
+        "productivity"
       ]
     },
     {
