@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Media & Video",
@@ -1425,6 +1425,19 @@
       "stars": 2,
       "crossPlatform": true,
       "install": "cargo install claude-limit-saver"
+    },
+    {
+      "id": "txguard",
+      "name": "txguard",
+      "category": "Agent Security",
+      "description": "Flight recorder for AI agents: journals mutating tool calls outside the workspace, gates destructive shell forms with deterministic policy checks, and verified undo restores the before-state without clobbering later edits. Stdlib-only Python, no model calls, no telemetry.",
+      "url": "https://github.com/aniketatgithub/txguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install git+https://github.com/aniketatgithub/txguard",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
     },
     {
       "id": "trodden",
