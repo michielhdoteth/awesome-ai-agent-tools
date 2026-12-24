@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "lastUpdated": "2026-12-24",
+  "totalServers": 352,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7356,6 +7356,27 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "whichprogram",
+      "name": "whichprogram",
+      "category": "Marketing",
+      "github": "https://github.com/blogmojo/whichprogram-connectors",
+      "stars": 0,
+      "description": "Find affiliate programs by country or network and compare commissions and cookie windows.",
+      "install": "claude mcp add --transport http whichprogram https://www.whichprogram.com/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.whichprogram.com/mcp/help",
+      "tags": [
+        "affiliate-marketing",
+        "market-research",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
     }
   ]
 }
