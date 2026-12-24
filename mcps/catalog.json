@@ -7356,6 +7356,27 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "proxy-workbench",
+      "name": "Proxy Workbench",
+      "category": "Monitoring",
+      "github": "https://github.com/DavidVoitenko/proxy-workbench",
+      "stars": 33,
+      "description": "Read the status of a local free VPN and proxy app: how many checked proxies are available, how the gateway is doing and how far a search job has got.",
+      "install": "pip install \"proxy-workbench[mcp] @ https://github.com/DavidVoitenko/proxy-workbench/releases/download/v4.1.0/proxy_workbench-4.1.0-py3-none-any.whl\"",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "proxy",
+        "vpn",
+        "monitoring",
+        "local"
+      ],
+      "notes": "Start the app first, then run `python -m proxy_workbench.mcp_status` over stdio. It talks only to 127.0.0.1 and is read-only by default; starting or cancelling a job needs a separate opt-in. A pip install does not update itself. The app contacts GitHub and public server lists; `PROXY_WORKBENCH_UPDATES=off` stops the daily update check."
     }
   ]
 }
