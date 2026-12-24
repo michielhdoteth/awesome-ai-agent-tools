@@ -3,7 +3,7 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "totalPlugins": 71,
   "categories": [
     {
@@ -965,10 +965,10 @@
       "name": "FewerOC",
       "category": "OpenCode",
       "platform": "OpenCode",
-      "stars": 2,
+      "stars": 12,
       "installs": null,
       "description": "OpenCode V2 plugin that deterministically trims redundant old tool output before each model request and keeps digest-verified recovery handles for handle-bearing omissions; free proprietary freeware (not open source).",
-      "websiteUrl": "https://github.com/DanielStrandt/FewerOC",
+      "websiteUrl": "https://github.com/RUBRIC2013/FewerOC",
       "installCommand": "opencode plugin add feweroc",
       "license": "Proprietary"
     }
