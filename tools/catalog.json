@@ -63,8 +63,8 @@
       "count": 4
     },
     {
-      "name": "Agent Security11
-      "count": 10
+      "name": "Agent Security",
+      "count": 11
     },
     {
       "name": "Media & Video",
@@ -1496,19 +1496,6 @@
                 "license": "MIT",
                 "source": "github",
                 "sourceType": "official"
-        }
-
-
-
-
-
-
-
-
-
-
-
-
-
+ }
   ]
 }
