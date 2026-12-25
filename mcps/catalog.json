@@ -1641,6 +1641,28 @@
       ]
     },
     {
+      "id": "nyxsynth-mcp",
+      "name": "NyxSynth MCP",
+      "category": "Finance",
+      "github": "https://github.com/NyxSynth/nyxsynth-mcp",
+      "stars": 0,
+      "description": "Zero-dependency Python MCP server and HTTP 402 SDK with timed spend caps, SQLite WAL crash-recovery reservations, and kill-switch audit logs.",
+      "install": "pip install nyxsynth-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "mcp",
+        "x402",
+        "http-402",
+        "payments",
+        "spend-limits",
+        "python"
+      ]
+    },
+    {
       "id": "mcp-server-asana",
       "name": "Asana MCP Server",
       "category": "Communication",
