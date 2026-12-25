@@ -7383,6 +7383,29 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "litmiq-mcp-security-server",
+      "name": "Litmiq MCP Security Server",
+      "category": "Security",
+      "github": "https://github.com/litmiq/mcp-security-server",
+      "stars": 0,
+      "description": "Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade, scorecard links and Security Index lookups. No API key.",
+      "install": "claude mcp add --transport http litmiq https://litmiq.com/api/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://litmiq.com/mcp",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "security",
+        "mcp-security",
+        "static-analysis",
+        "ai-agents",
+        "remote"
+      ]
     }
   ]
 }
