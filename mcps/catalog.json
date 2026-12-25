@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-24",
-  "totalServers": 352,
+  "lastUpdated": "2026-12-25",
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Finance",
@@ -7356,6 +7356,33 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "category": "Design",
+      "description": "Official remote MCP server that prices a model call before making it: lists live model prices, quotes one request as a hard maximum cost, then runs chat, image, video, music or speech only inside that cap.",
+      "github": "https://github.com/AL-Global-Org/martllm",
+      "stars": 1,
+      "install": "claude mcp add --transport http martllm https://api.martllm.com/mcp --header \"Authorization: Bearer <MARTLLM_API_KEY>\"",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://martllm.com/docs/mcp",
+      "lastUpdated": "2026-12-23",
+      "tags": [
+        "media",
+        "image-generation",
+        "video",
+        "music",
+        "speech",
+        "cost-control",
+        "remote",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
     },
     {
       "id": "whichprogram",
