@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Agent Orchestration",
@@ -7383,6 +7383,29 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "superaligned",
+      "name": "Superaligned",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/superaligned-to/superaligned",
+      "stars": 10,
+      "description": "Self-hosted memory shared by Claude Code, Codex, Cursor and other AI tools, with recall, save and correct tools.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/superaligned-to/superaligned/main/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://superaligned.to",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "memory",
+        "agent-memory",
+        "mcp",
+        "self-hosted",
+        "rust"
+      ],
+      "notes": "The installer adds the `superaligned` command, sets up a local database in ~/.superaligned and connects the AI tools it finds, which includes hooks that look up and save memories automatically. `superaligned service install` keeps the server and a background worker running. MCP is at http://127.0.0.1:8787/mcp or over stdio with `superaligned mcp`. Free and local by default, with an optional paid hosted version."
     }
   ]
 }
