@@ -7383,6 +7383,31 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "xswap-to",
+      "name": "xswap.to",
+      "category": "Blockchain",
+      "description": "Official remote MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links.",
+      "github": "https://github.com/sagteam-dev/xswap",
+      "stars": 0,
+      "install": "claude mcp add --transport http xswap https://xswap.to/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://xswap.to/developers/",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "crypto",
+        "swap",
+        "cross-chain",
+        "payments",
+        "remote",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP at https://xswap.to/mcp, no account or API key. create_swap places a real swap order and returns a deposit address; nothing moves until the user sends the deposit from their own wallet. Rates float, so a quote is an estimate. The MIT license covers the repository; the hosted service is not open source."
     }
   ]
 }
