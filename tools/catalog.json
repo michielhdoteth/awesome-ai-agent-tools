@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalTools": 132,
+  "totalTools": 133,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Agent Memory",
@@ -1483,6 +1483,16 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "agent-onboard",
+      "name": "agent-onboard",
+      "category": "AI Coding CLIs",
+      "description": "One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux. No WSL, admin rights, or preinstalled Node.js; bring your own API key. MIT, no telemetry.",
+      "url": "https://github.com/dingjiai/agent-onboard",
+      "stars": 4,
+      "crossPlatform": true,
+      "install": "See the Quick Start section in the GitHub README (one command per platform)"
     }
   ]
 }
