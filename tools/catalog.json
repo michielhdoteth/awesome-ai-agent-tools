@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalTools": 128,
+  "lastUpdated": "2026-12-25",
+  "totalTools": 133,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 14
+      "count": 16
     },
     {
       "name": "Git Utilities",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 27
+      "count": 29
     },
     {
       "name": "Agent Memory",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Media & Video",
@@ -1425,6 +1425,64 @@
       "stars": 2,
       "crossPlatform": true,
       "install": "cargo install claude-limit-saver"
+    },
+    {
+      "id": "txguard",
+      "name": "txguard",
+      "category": "Agent Security",
+      "description": "Flight recorder for AI agents: journals mutating tool calls outside the workspace, gates destructive shell forms with deterministic policy checks, and verified undo restores the before-state without clobbering later edits. Stdlib-only Python, no model calls, no telemetry.",
+      "url": "https://github.com/aniketatgithub/txguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install git+https://github.com/aniketatgithub/txguard",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
+      "id": "trodden",
+      "name": "Trodden",
+      "category": "Code Analysis",
+      "description": "Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. Optional agent hooks, written only by `trodden init`, give the sign after a wrong guess.",
+      "url": "https://github.com/pzzaworks/trodden",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install trodden"
+    },
+    {
+      "id": "byheart",
+      "name": "Byheart",
+      "category": "Code Analysis",
+      "description": "Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Optional agent hooks, written only by `byheart init`, check code after the agent writes it.",
+      "url": "https://github.com/pzzaworks/byheart",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install byheart"
+    },
+    {
+      "id": "unsaid",
+      "name": "Unsaid",
+      "category": "AI Coding CLIs",
+      "description": "Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open. Runs the agent CLIs you already have, in separate copies of the repository.",
+      "url": "https://github.com/pzzaworks/unsaid",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "cargo install unsaid"
+    },
+    {
+      "id": "superagent",
+      "name": "Superagent",
+      "category": "AI Coding CLIs",
+      "description": "MIT desktop app (macOS; Windows beta) that runs Claude Code, Codex and Antigravity in parallel, each on its own git worktree, with a Conductor chat that splits work across them and a built-in browser.",
+      "url": "https://github.com/pungme/superagent-desktop",
+      "stars": 41,
+      "crossPlatform": true,
+      "install": "brew install --cask pungme/tap/superagent",
+      "website": "https://superagent.computer",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
     },
     {
       "id": "neomundi-evidence-verify",
