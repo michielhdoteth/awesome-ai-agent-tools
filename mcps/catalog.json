@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "totalServers": 350,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
@@ -7356,6 +7356,28 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "category": "Finance",
+      "github": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+      "stars": 0,
+      "description": "Live crypto news ranked by market impact, with search, topics and an AI digest, via a free remote MCP server with no API key.",
+      "install": "Remote Streamable HTTP: https://www.mooncatcherwire.com/mcp (no key or account needed)",
+      "license": "Unknown",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "crypto",
+        "news",
+        "finance",
+        "remote",
+        "no-auth"
+      ],
+      "notes": "Read-only tools. Rate limits without an account: 30 requests a minute and 1,000 a day per IP. Setup: https://www.mooncatcherwire.com/agents/"
     }
   ]
 }
