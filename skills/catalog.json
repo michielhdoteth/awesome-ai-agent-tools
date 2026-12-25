@@ -2304,7 +2304,7 @@
       "source": "nickfast2025/agent-kanban",
       "category": "Productivity",
       "installs": 0,
-      "description": "Opens a local Codex board to trace a task across chats, review token usage by topic and check reasoning effort suggestions.",
+      "description": "Groups selected Codex turns from different chats into one timeline per topic and suggests when to raise, lower or keep reasoning effort based on test results, rework and feedback.",
       "install": "npx skills add nickfast2025/agent-kanban --skill agent-kanban -a codex",
       "license": "MIT",
       "verified": false,
