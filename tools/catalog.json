@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Agent Memory",
@@ -1483,6 +1483,16 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "taskade-cli",
+      "name": "Taskade CLI",
+      "category": "AI Coding CLIs",
+      "description": "Connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server (OAuth sign-in with a Taskade account). plug lists the clients on the computer, and plug with a client name shows the change before it makes it. doctor shows why a connection fails.",
+      "url": "https://github.com/taskade/cli",
+      "crossPlatform": true,
+      "install": "npx @taskade/cli plug, then npx @taskade/cli plug codex (or claude-code, cursor, vscode)",
+      "license": "MIT"
     }
   ]
 }
