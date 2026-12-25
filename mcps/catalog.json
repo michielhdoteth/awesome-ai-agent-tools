@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "totalServers": 350,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Search",
@@ -7046,6 +7046,26 @@
         "social"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://clinko.ai/mcp with OAuth 2.1 (PKCE + dynamic client registration); no local install. Published in the official MCP registry as ai.clinko/mcp. Public setup repo documents configuration for Claude Code, Cursor, Codex, WorkBuddy, Gemini CLI and other clients. Free for now with a daily search limit. Maker self-submission."
+    },
+    {
+      "id": "switchboard-chat",
+      "name": "Switchboard",
+      "category": "Communication",
+      "github": "https://github.com/useswitchboard/switchboard",
+      "stars": 4,
+      "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+      "install": "Remote MCP: https://mcp.useswitchboard.chat/mcp",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "website": "https://useswitchboard.chat",
+      "tags": [
+        "telegram",
+        "whatsapp",
+        "messaging",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.useswitchboard.chat/mcp with OAuth sign-in; no local install. Official MCP Registry: chat.useswitchboard/switchboard-chat. Free. Maker self-submission."
     },
     {
       "id": "reevesagents",
