@@ -7356,6 +7356,31 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "openplacerules",
+      "name": "OpenPlaceRules",
+      "category": "Research & Data",
+      "github": "https://github.com/openplacerules/openplacerules.github.io",
+      "website": "https://openplacerules.org",
+      "stars": 1,
+      "description": "Looks up place rules for a location and activity (camera glasses, recording, AI capture, robots, drones) from an open registry of 900+ entries, mostly linked to official sources.",
+      "install": "npx -y github:openplacerules/openplacerules.github.io",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "place-rules",
+        "location",
+        "regulations",
+        "robots",
+        "drones",
+        "open-data",
+        "stdio"
+      ],
+      "notes": "Local stdio server, read-only, no API key. Also runs as docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0 (MCP Registry: org.openplacerules/mcp). Tools: check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Data ODbL-1.0. Information only, not legal advice. Maker self-submission."
     }
   ]
 }
