@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "lastUpdated": "2026-12-23",
+  "totalServers": 352,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 17
     },
     {
       "name": "Design",
@@ -7356,6 +7356,21 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "sophon-mcp",
+      "name": "Sophon MCP",
+      "category": "Security",
+      "github": "https://github.com/Sophon-LLC/sophon-mcp",
+      "website": "https://sophon-llc.github.io/",
+      "stars": 0,
+      "description": "Zero-dependency MIT MCP server (stdio + Streamable HTTP) for local PDF redaction/metadata leak auditing and querying 16 voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures.",
+      "install": "git clone https://github.com/Sophon-LLC/sophon-mcp && node sophon-mcp/src/index.mjs",
+      "transport": [
+        "stdio",
+        "streamable-http"
+      ],
+      "license": "MIT"
     }
   ]
 }
