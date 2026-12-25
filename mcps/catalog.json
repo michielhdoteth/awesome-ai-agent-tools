@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "lastUpdated": "2026-12-26",
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Finance",
@@ -7383,6 +7383,31 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "motionprompt-mcp",
+      "name": "MotionPrompt MCP",
+      "category": "Design",
+      "description": "Read-only MCP server that searches 22,816 AI video generations and their original prompts across 30 models by text, model, category, aspect ratio, duration and mode.",
+      "github": "https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts",
+      "stars": 0,
+      "install": "git clone https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts && claude mcp add motionprompt -- node <repo>/mcp/server.mjs",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://dxstudio.dev/prompts/",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "mcp",
+        "video",
+        "ai-video",
+        "prompts",
+        "search",
+        "read-only",
+        "stdio"
+      ],
+      "notes": "Maker self-submission. Zero-dependency Node.js 18+ stdio server: no npm install, no API key, no login. It reads the public catalog JSON/GZIP files under https://dxstudio.dev/prompts/data/ and caches them in memory for 10 minutes. Tools: search_prompts, get_prompt, list_models, catalog_stats. Also published to the official MCP Registry as io.github.dxstudiobiz-oss/motionprompt-mcp v1.1.0 (MCPB bundle on GitHub Releases). Every tool result appends a short links object (gallery, $7 Top-50 PDF pack, sponsor page). Prompt and video rights stay with each original creator; check sourceUrl before reuse."
     }
   ]
 }
