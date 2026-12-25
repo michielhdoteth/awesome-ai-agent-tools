@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "lastUpdated": "2026-12-25",
+  "totalServers": 352,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Finance",
@@ -7356,6 +7356,26 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
+    },
+    {
+      "id": "veida-ai",
+      "name": "Veida AI MCP",
+      "category": "Design",
+      "github": "https://github.com/Kirandai/veida-mcp-bridge",
+      "website": "https://veida.ai/",
+      "stars": 0,
+      "description": "Unlimited free AI image generator. Remote Streamable HTTP MCP server for 14-model image generation and 4K photo editing (GPT Image 2.6, Nano Banana 3, Seedream 5.5)",
+      "install": "claude mcp add --transport http veida https://veida.ai/api/mcp",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "image-generation",
+        "photo-editing",
+        "design",
+        "ai-image",
+        "remote",
+        "mcp"
+      ]
     }
   ]
 }
