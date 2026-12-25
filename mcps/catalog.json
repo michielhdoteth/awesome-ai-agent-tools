@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 349,
+  "totalServers": 350,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Finance",
@@ -7356,6 +7356,28 @@
         "call-graphs"
       ],
       "notes": "Run `xref -b /path/to/binary mcp` to start a read-only stdio server for one file. Live process inspection requires a separate opt-in."
-    }
+    },
+    {
+      "id": "creative-workshop",
+      "name": "CreativeWorkshop",
+      "category": "Design",
+      "github": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+      "stars": 89,
+      "description": "Offline MCP toolbox for local image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+      "install": "git clone https://github.com/imagine-art/CreativeWorkshop-for-Agents, then point your MCP client at bin/cw-mcp (bin\\cw-mcp.cmd on Windows)",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+            "image-editing",
+            "video-editing",
+            "offline",
+            "local-first",
+            "official"
+      ],
+      "notes": "Runs locally on your own files; nothing is uploaded. Each tool engine installs into its own isolated sandbox the first time it is used. An optional cw-sync helper, if installed, checks for new tools in the background every 6 hours and can be removed with cw-sync uninstall. Also ships a CLI (bin/cw) and an agent skill (skills/creative-workshop/SKILL.md)."
+}
   ]
 }
