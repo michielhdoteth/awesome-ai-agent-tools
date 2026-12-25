@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalTools": 132,
+  "totalTools": 133,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Media & Video",
@@ -1483,6 +1483,19 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
-    }
+    },
+        {
+                "id": "agentvault",
+                "name": "AgentVault",
+                "category": "Agent Security",
+                "description": "Zero-dependency Python sandbox runtime for AI agents enforcing spend limits, domain and tool allowlists, and MCP containment.",
+                "url": "https://github.com/ofraMesseJ/AgentVault",
+                "stars": 0,
+                "crossPlatform": true,
+                "install": "git clone https://github.com/ofraMesseJ/AgentVault.git && cd AgentVault && python install.py",
+                "license": "MIT",
+                "source": "github",
+                "sourceType": "official"
+ }
   ]
 }
