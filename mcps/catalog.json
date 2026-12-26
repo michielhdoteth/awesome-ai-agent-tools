@@ -7404,6 +7404,31 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "openingsfirst",
+      "name": "OpeningsFirst",
+      "category": "Search",
+      "description": "Official remote MCP server for job search: lists open jobs read from employers' own career pages, mainly in the US and India, with the posting date and apply link, shows which US employers filed visa applications for a job title, and keeps a resume and tracked applications between chats.",
+      "github": "https://github.com/arpitpatel25/openingsfirst-mcp",
+      "stars": 0,
+      "install": "claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://openingsfirst.com/guides/best-mcp-servers-for-job-search",
+      "lastUpdated": "2026-12-23",
+      "tags": [
+        "jobs",
+        "job-search",
+        "career",
+        "resume",
+        "remote",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP at https://openingsfirst.com/mcp, OAuth sign-in with an OpeningsFirst account. One full application free, then a paid membership. It stores the resume, searches and applications you save; you can export or delete them. The MIT repo holds the client setup and Claude/Codex skills, not the service code."
     }
   ]
 }
