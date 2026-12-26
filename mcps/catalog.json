@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud Platforms",
-      "count": 6
+      "count": 7
     },
     {
       "name": "DevOps",
@@ -7404,6 +7404,23 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "apidly",
+      "name": "Apidly MCP Server",
+      "category": "Cloud Platforms",
+      "github": "https://github.com/apidly-ltd/apidly-mcp",
+      "stars": 2,
+      "description": "Let AI assistants price, launch and manage GPU servers on Apidly. Read-only by default; writes need --allow-writes",
+      "install": "claude mcp add --env APIDLY_API_KEY=your-key --transport stdio apidly -- npx -y --allow-remote=root https://apidly.com/downloads/apidly-mcp.tgz --read-only",
+      "license": "Apache-2.0",
+      "verified": false,
+      "tags": [
+        "gpu",
+        "cloud",
+        "servers",
+        "billing"
+      ]
     }
   ]
 }
