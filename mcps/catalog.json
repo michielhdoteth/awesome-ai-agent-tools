@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "lastUpdated": "2026-12-26",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 29
+      "count": 30
     },
     {
       "name": "AI & Machine Learning",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -60,15 +60,15 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7404,6 +7404,84 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "mirtung-b2b-intel-mcp",
+      "name": "Mirtung B2B & Research Intel MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/miltung/mirtung-b2b-intel-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for SEC EDGAR filings (Form D/10-K/13F), unified OpenAlex/arXiv/PubMed RAG papers, Eventbrite/Meetup events, Chrome Web Store Manifest V3 leads, and Hacker News.",
+      "install": "npx -y mirtung-b2b-intel-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "sec-edgar",
+        "arxiv",
+        "pubmed",
+        "openalex",
+        "rag",
+        "chrome-web-store",
+        "hacker-news",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (Apify provides a free $5/month tier with no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-b2b-intel-mcp)."
+    },
+    {
+      "id": "mirtung-growth-sales-mcp",
+      "name": "Mirtung Growth & Sales Intel MCP",
+      "category": "Marketing",
+      "github": "https://github.com/miltung/mirtung-growth-sales-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for Y Combinator startup & hiring signals, Greenhouse/Ashby/Lever ATS jobs, website contacts & tech stack enrichment, Shopify catalogs, and Apple App Store reviews.",
+      "install": "npx -y mirtung-growth-sales-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "y-combinator",
+        "ats-jobs",
+        "lead-enrichment",
+        "shopify",
+        "app-store",
+        "b2b-sales",
+        "gtm",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (free $5/month Apify tier, no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-growth-sales-mcp)."
+    },
+    {
+      "id": "mirtung-seo-media-mcp",
+      "name": "Mirtung SEO, Media & PR Outreach MCP",
+      "category": "Search",
+      "github": "https://github.com/miltung/mirtung-seo-media-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for DNS MX-verified podcast host emails, Google News URL decoding, Technical SEO & AI GEO (llms.txt) audits, Google/YouTube/Amazon autocomplete keywords, and bulk B2B email verification.",
+      "install": "npx -y mirtung-seo-media-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "seo",
+        "geo",
+        "llms-txt",
+        "google-news",
+        "podcast-emails",
+        "email-verifier",
+        "keywords",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (free $5/month Apify tier, no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-seo-media-mcp)."
     }
   ]
 }
