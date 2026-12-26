@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalSkills": 131,
+  "lastUpdated": "2026-12-26",
+  "totalSkills": 132,
   "categories": [
     {
       "name": "Development",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Productivity",
@@ -2454,6 +2454,23 @@
         "remotion",
         "threejs",
         "video"
+      ]
+    },
+    {
+      "id": "jarbird-cost-guard",
+      "name": "Jarbird Cost Guard",
+      "source": "elevenyellow/openrouter-vs-jarbird-live",
+      "category": "Development",
+      "description": "Read-only agent skill that compares live OpenRouter list prices with Jarbird relay prices, including cache-aware break-even and Zero Data Retention checks, using public GET endpoints only.",
+      "install": "npx skills add elevenyellow/openrouter-vs-jarbird-live --skill jarbird-cost-guard",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "cost",
+        "openrouter",
+        "llm-routing",
+        "pricing"
       ]
     }
   ]
