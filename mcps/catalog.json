@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "totalServers": 352,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7383,6 +7383,29 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "linkedcamp",
+      "name": "LinkedCamp",
+      "category": "Marketing",
+      "github": "https://github.com/LinkedCamp/linkedcamp-mcp",
+      "website": "https://www.linkedcamp.com/mcp",
+      "stars": 1,
+      "description": "Hosted MCP server for LinkedCamp: build LinkedIn and email outreach campaigns, manage leads, read and reply to messages, and pull reports.",
+      "install": "claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "linkedin",
+        "email-outreach",
+        "sales",
+        "crm",
+        "remote"
+      ],
+      "notes": "Needs a paid LinkedCamp plan (Pro or Agency); no free plan. OAuth 2.1 or API key. 133 tools; destructive actions ask for confirmation. The MIT repo holds docs and client setup, not the service code. Maker self-submission."
     }
   ]
 }
