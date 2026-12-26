@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -2469,6 +2469,24 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "ai-search-readiness",
+      "name": "AI Search Readiness",
+      "source": "verpeak/ai-search-json-ld-templates",
+      "category": "Marketing",
+      "description": "Agent skill (skills/ai-search-readiness/SKILL.md) and MIT starter templates for SaaS and Shopify Offer/Product JSON-LD, RFC 9309 robots.txt rules for 11 AI crawlers, /llms.txt, and /pricing.md HTTP audits.",
+      "install": "npx skills add verpeak/ai-search-json-ld-templates",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "seo",
+        "geo",
+        "json-ld",
+        "robots-txt",
+        "llms-txt"
       ]
     }
   ]
