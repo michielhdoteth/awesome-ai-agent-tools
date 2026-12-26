@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "lastUpdated": "2026-12-26",
+  "totalServers": 354,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7404,6 +7404,27 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "whichprogram",
+      "name": "whichprogram",
+      "category": "Marketing",
+      "github": "https://github.com/blogmojo/whichprogram-connectors",
+      "stars": 0,
+      "description": "Find affiliate programs by country or network and compare commissions and cookie windows.",
+      "install": "claude mcp add --transport http whichprogram https://www.whichprogram.com/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.whichprogram.com/mcp/help",
+      "tags": [
+        "affiliate-marketing",
+        "market-research",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
     }
   ]
 }
