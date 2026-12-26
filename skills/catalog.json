@@ -3,12 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-<<<<<<< HEAD
-  "lastUpdated": "2026-12-22",
-=======
   "lastUpdated": "2026-12-26",
->>>>>>> upstream/main
-  "totalSkills": 132,
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
@@ -36,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -2461,7 +2457,21 @@
       ]
     },
     {
-<<<<<<< HEAD
+      "id": "spiral",
+      "name": "Spiral",
+      "source": "krautdawg/spiral-self-improvement-loops",
+      "category": "Development",
+      "description": "Ranks the self-improvement loops worth building in a code repo, or says none is.",
+      "install": "npx skills add krautdawg/spiral-self-improvement-loops",
+      "license": "MIT",
+      "tags": [
+        "self-improvement",
+        "feedback-loops",
+        "evals",
+        "code-analysis"
+      ]
+    },
+    {
       "id": "ai-search-readiness",
       "name": "AI Search Readiness",
       "source": "verpeak/ai-search-json-ld-templates",
@@ -2477,20 +2487,6 @@
         "json-ld",
         "robots-txt",
         "llms-txt"
-=======
-      "id": "spiral",
-      "name": "Spiral",
-      "source": "krautdawg/spiral-self-improvement-loops",
-      "category": "Development",
-      "description": "Ranks the self-improvement loops worth building in a code repo, or says none is.",
-      "install": "npx skills add krautdawg/spiral-self-improvement-loops",
-      "license": "MIT",
-      "tags": [
-        "self-improvement",
-        "feedback-loops",
-        "evals",
-        "code-analysis"
->>>>>>> upstream/main
       ]
     }
   ]
