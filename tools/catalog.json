@@ -1500,15 +1500,15 @@
       "name": "Alook",
       "category": "AI Coding CLIs",
       "description": "Open-source (Apache-2.0) team and community chat workspace connecting local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with zero model markup.",
-      "url": "https://alook.ai",
-      "stars": 41,
+      "url": "https://github.com/alookai/alook",
+      "stars": 1703,
       "crossPlatform": true,
       "install": "npm i -g @alook/cli",
       "website": "https://alook.ai",
       "source": "github",
       "sourceType": "official",
       "license": "Apache-2.0",
-      "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+      "notes": "Open-source (Apache-2.0) team and community IM workspace with cross-platform desktop (macOS, Windows, Linux), iOS/Android, and web apps. Connects local Claude Code, Codex, OpenCode, Cursor, Antigravity, Grok, Pi, Copilot, and Qoder agents via @alook/daemon with zero token markup and local privacy filters."
     }
   ]
 }
