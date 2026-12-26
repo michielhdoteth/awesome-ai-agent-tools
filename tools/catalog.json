@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalTools": 133,
+  "lastUpdated": "2026-12-26",
+  "totalTools": 134,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -1494,6 +1494,17 @@
       "crossPlatform": true,
       "install": "pip install neomundi-evidence-verify",
       "license": "Apache-2.0"
+    },
+    {
+      "id": "9routerx",
+      "name": "9RouterX",
+      "category": "AI APIs",
+      "description": "Self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI, Anthropic, and Gemini translation.",
+      "url": "https://github.com/yanstd888/9routerx",
+      "stars": 418,
+      "crossPlatform": true,
+      "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
+      "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
     }
   ]
 }
