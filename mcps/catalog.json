@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "lastUpdated": "2026-12-26",
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Browser Automation",
@@ -7383,6 +7383,30 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "mcp-doctor",
+      "name": "MCP Doctor",
+      "category": "Developer Tools",
+      "github": "https://github.com/chaladshop/mcp-doctor",
+      "stars": 0,
+      "description": "Zero-dependency local stdio MCP server and Agent Skill health auditor, JSON-RPC 2.0 handshake latency benchmarker, and readiness checker.",
+      "install": "git clone https://github.com/chaladshop/mcp-doctor.git && python3 mcp-doctor/mcp_doctor.py mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.chaladshop.store",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "mcp",
+        "benchmark",
+        "audit",
+        "developer-tools",
+        "testing",
+        "stdio"
+      ],
+      "notes": "Pure Python stdlib (zero third-party dependencies, no telemetry, no auto-update). Run locally over stdio (`python3 mcp_doctor.py mcp`) or CLI (`probe-stdio`, `audit-repo`) to benchmark handshake latency and audit MCP/Skill repositories."
     }
   ]
 }
