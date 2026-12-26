@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalTools": 133,
+  "lastUpdated": "2026-12-26",
+  "totalTools": 134,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Agent Memory",
@@ -969,11 +969,11 @@
       "id": "system-one-api",
       "name": "System One API",
       "category": "AI APIs",
-      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars≈2).",
+      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars\u22482).",
       "url": "https://github.com/ziyu/system-one-sdk",
       "stars": 2,
       "crossPlatform": true,
-      "install": "npm install @system-one-ai/core — docs https://system-one.dev/en/api"
+      "install": "npm install @system-one-ai/core \u2014 docs https://system-one.dev/en/api"
     },
     {
       "id": "talavine-code",
@@ -1494,6 +1494,21 @@
       "crossPlatform": true,
       "install": "pip install neomundi-evidence-verify",
       "license": "Apache-2.0"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "AI Coding CLIs",
+      "description": "Open-source (Apache-2.0) team and community chat workspace connecting local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with zero model markup.",
+      "url": "https://alook.ai",
+      "stars": 41,
+      "crossPlatform": true,
+      "install": "npm i -g @alook/cli",
+      "website": "https://alook.ai",
+      "source": "github",
+      "sourceType": "official",
+      "license": "Apache-2.0",
+      "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
     }
   ]
 }
