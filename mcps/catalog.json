@@ -7095,6 +7095,29 @@
       "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     },
     {
+      "id": "blazly",
+      "name": "Blazly",
+      "category": "Marketing",
+      "github": "https://github.com/Blazly/Blazly-cursor-plugin",
+      "website": "https://docs.blazly.ai/docs/blazly/mcp-tools",
+      "stars": 0,
+      "description": "Hosted MCP server that gives Claude Code, Codex and Cursor Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility tracking, blog writing and publishing.",
+      "install": "Remote endpoint: https://app.blazly.ai/mcp (Streamable HTTP, Bearer API key)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "seo",
+        "geo",
+        "ai-visibility",
+        "marketing",
+        "remote"
+      ],
+      "notes": "The Cursor plugin repository is MIT; the MCP server is Blazly's hosted service and needs a Blazly API key (Basic plan or above)."
+    },
+    {
       "id": "sealedin-mcp",
       "name": "SealedIn MCP",
       "category": "AI & Machine Learning",
