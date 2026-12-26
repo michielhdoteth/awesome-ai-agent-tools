@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-25",
-  "totalTools": 133,
+  "totalTools": 134,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -1205,6 +1205,21 @@
       "crossPlatform": true,
       "install": "brew install keenableai/tap/keenable-cli",
       "notes": "Also installable with the shell or PowerShell installer from the releases page, or cargo install --git. Search and fetch work without an account; an API key from Keenable raises the limits. MIT licensed."
+    },
+    {
+      "id": "carbium-ai-sdk",
+      "name": "Carbium AI SDK tools",
+      "category": "AI APIs",
+      "description": "Solana tools for the AI SDK: router quotes, token lookup, unsigned transactions. No key to start.",
+      "url": "https://github.com/carbium-sh/carbium-js",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npm install @carbium/ai-sdk ai zod",
+      "website": "https://carbium.sh/sdk/ai-sdk",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Made by Carbium. Five tools for generateText and streamText on AI SDK 6 and 7, in packages/ai-sdk. Quotes, token lookup and unsigned transactions work with no key at 30 calls a minute per IP address; wallet holdings need a free key. No tool holds a private key, signs or sends."
     },
     {
       "id": "punchtape",
