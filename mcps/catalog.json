@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Finance",
@@ -7383,6 +7383,28 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "creative-workshop",
+      "name": "CreativeWorkshop",
+      "category": "Design",
+      "github": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+      "stars": 89,
+      "description": "Offline MCP toolbox for local image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+      "install": "git clone https://github.com/imagine-art/CreativeWorkshop-for-Agents, then point your MCP client at bin/cw-mcp (bin\\cw-mcp.cmd on Windows)",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "image-editing",
+        "video-editing",
+        "offline",
+        "local-first",
+        "official"
+      ],
+      "notes": "Runs locally on your own files; nothing is uploaded. Each tool engine installs into its own isolated sandbox the first time it is used. An optional cw-sync helper, if installed, checks for new tools in the background every 6 hours and can be removed with cw-sync uninstall. Also ships a CLI (bin/cw) and an agent skill (skills/creative-workshop/SKILL.md)."
     },
     {
       "id": "india-jobs",
