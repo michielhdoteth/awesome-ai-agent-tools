@@ -6044,6 +6044,30 @@
       "notes": "Free MIT server that runs locally. Maker self-submission. Docs: https://github.com/CancelYourSaas/seo-mcp"
     },
     {
+      "id": "ohspotted",
+      "name": "OhSpotted",
+      "category": "Marketing",
+      "github": "https://github.com/ohspotted/ohspotted-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the OhSpotted API: follow LinkedIn profiles, company pages and jobs, and read what changed",
+      "install": "claude mcp add ohspotted -e OHSPOTTED_API_KEY=YOUR_API_KEY -- npx -y @ohspotted/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.ohspotted.com",
+      "npmPackage": "@ohspotted/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "linkedin",
+        "sales-signals",
+        "company-tracking",
+        "job-tracking",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http. Tools: add_target, list_targets, get_target, update_target (pause, mute, mark seen) and remove_target manage the followed public LinkedIn profiles, company pages and jobs; get_signals and list_target_signals return the changes found between two daily reads; mark_signals_seen; get_usage. Requires an OhSpotted API key; calls consume credits. Submitted by the OhSpotted team."
+    },
+    {
       "id": "ai-detector",
       "name": "AI Detector",
       "category": "Marketing",
