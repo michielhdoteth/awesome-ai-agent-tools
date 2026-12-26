@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalSkills": 131,
+  "lastUpdated": "2026-12-26",
+  "totalSkills": 132,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -107,6 +107,12 @@
       "name": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "stars": 5716,
+      "skillCount": 1
+    },
+    {
+      "name": "Chrixtia/open-mograph",
+      "url": "https://github.com/Chrixtia/open-mograph",
+      "stars": 78,
       "skillCount": 1
     }
   ],
@@ -2431,6 +2437,23 @@
         "motion",
         "components",
         "design"
+      ]
+    },
+    {
+      "id": "open-mograph",
+      "name": "open-mograph",
+      "source": "Chrixtia/open-mograph",
+      "category": "Content",
+      "description": "Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas.",
+      "install": "npx skills add Chrixtia/open-mograph",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video"
       ]
     },
     {

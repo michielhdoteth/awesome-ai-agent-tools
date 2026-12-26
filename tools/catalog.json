@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalTools": 132,
+  "lastUpdated": "2026-12-25",
+  "totalTools": 133,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 8
+      "count": 9
     },
     {
       "name": "AI APIs",
@@ -1483,6 +1483,17 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "neomundi-evidence-verify",
+      "name": "NeoMundi Evidence Verify",
+      "category": "Agent Training & Eval",
+      "description": "Verify AI measurement archives offline and use the exit code in CI.",
+      "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install neomundi-evidence-verify",
+      "license": "Apache-2.0"
     }
   ]
 }
