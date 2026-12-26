@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "lastUpdated": "2026-12-25",
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -6246,6 +6246,27 @@
         "official"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://mcp.veille.io/ with the API key in the x-api-key header; the same MIT package runs locally over stdio. Tools: email validation with a 0-100 risk score and an SMTP deliverability check, domain checks (disposable, webmail, MX), IP reputation (VPN, proxy, Tor, datacenter, bots), phone number validation (line type, carrier), EU VAT validation against VIES, IBAN validation with bank details and ECB exchange rates, plus usage. Requires a Veille API key; calls consume credits. Submitted by the Veille team."
+    },
+    {
+      "id": "quorumproof-mcp",
+      "name": "QuorumProof MCP",
+      "category": "Security",
+      "url": "https://quorumproof.com/docs/",
+      "website": "https://quorumproof.com/docs/",
+      "stars": 0,
+      "description": "Free read-only Streamable HTTP MCP server for DMARC/SPF DNS checks and C#/SQL rounding tests",
+      "install": "Remote MCP (Streamable HTTP): https://quorumproof.com/mcp (Registry: com.quorumproof/quorumproof-mcp)",
+      "license": "Proprietary",
+      "verified": false,
+      "sourceType": "official",
+      "tags": [
+        "security",
+        "dns",
+        "dmarc",
+        "spf",
+        "sql",
+        "remote"
+      ]
     },
     {
       "id": "datarelay-web-to-llm",
