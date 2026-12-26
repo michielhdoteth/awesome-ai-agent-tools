@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "totalServers": 353,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Agent Orchestration",
@@ -7404,6 +7404,28 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "neulume-ocr-mcp",
+      "name": "NeuLume OCR MCP",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/neulume/neulume-ocr-mcp",
+      "stars": 0,
+      "description": "Local stdio MCP server (11 tools) plus 7 Agent Skills for hardcoded video subtitle OCR (SRT/WebVTT, timestamp search) and batch image/screenshot OCR.",
+      "install": "uvx neulume-ocr-mcp",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://ocr.neulume.ai/en/",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "ocr",
+        "video",
+        "subtitles",
+        "images",
+        "stdio"
+      ],
+      "notes": "Skills: batch-ocr, image-ocr, screenshot-to-excel, subtitle-extractor, url-ocr, video-ocr, video-text-search. Batch OCR of up to 1,000 files to JSONL/XLSX; Batch OCR API v1. Hosted OCR service: $4.99 one-time purchase for 21,600 images or ~30 hours of video text (1fps), long-term valid, no subscription, free trial without registration. Submitted by the maintainer."
     }
   ]
 }
