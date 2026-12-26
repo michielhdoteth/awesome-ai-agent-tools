@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-25",
-  "totalTools": 134,
+  "totalTools": 135,
   "categories": [
     {
       "name": "Code Analysis",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Docker & Containers",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Cloud & DevOps",
@@ -1507,6 +1507,17 @@
       "crossPlatform": true,
       "install": "pip install neomundi-evidence-verify",
       "license": "Apache-2.0"
+    },
+    {
+      "id": "motsell-compose-check",
+      "name": "MOTSELL Compose Check",
+      "category": "Docker & Containers",
+      "description": "Offline Docker Compose migration checklist and source/destination comparison for normalized JSON configurations. No telemetry.",
+      "url": "https://github.com/motsell/compose-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx -y @motsell/compose-check --help",
+      "license": "MIT"
     }
   ]
 }

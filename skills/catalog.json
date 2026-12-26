@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Productivity",
@@ -2469,6 +2469,22 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "compose-migration-preflight",
+      "name": "Compose Migration Preflight",
+      "source": "motsell/compose-migration-preflight",
+      "category": "Development",
+      "description": "Read-only Docker Compose migration preflight checklist comparing normalized configs, volume/network names, bind mounts, and health checks.",
+      "install": "npx skills add motsell/compose-migration-preflight",
+      "license": "MIT-0",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "postgresql",
+        "preflight"
       ]
     }
   ]
