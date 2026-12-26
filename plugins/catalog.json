@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-11-01",
-  "totalPlugins": 70,
+  "lastUpdated": "2026-12-24",
+  "totalPlugins": 71,
   "categories": [
     {
       "name": "Claude Code",
@@ -16,7 +16,7 @@
     },
     {
       "name": "OpenCode",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Cursor",
@@ -959,6 +959,18 @@
       "sourceType": "official",
       "lastUpdated": "2026-12-21",
       "notes": "Maker self-submission. Needs Python 3.9+ and a free Mario Radar account. Hooks: SessionStart fetches open alerts (at most one call every 4 hours); PostToolUse on Edit/Write/Bash checks locally for new dependencies; PreToolUse on Bash sends the list of tool names (names and versions, never code or secret values) before a deploy or push. The hooks act only in a project connected to Mario Radar and never block. No install scripts, no dependencies."
+    },
+    {
+      "id": "feweroc",
+      "name": "FewerOC",
+      "category": "OpenCode",
+      "platform": "OpenCode",
+      "stars": 12,
+      "installs": null,
+      "description": "OpenCode V2 plugin that deterministically trims redundant old tool output before each model request and keeps digest-verified recovery handles for handle-bearing omissions; free proprietary freeware (not open source).",
+      "websiteUrl": "https://github.com/RUBRIC2013/FewerOC",
+      "installCommand": "opencode plugin add feweroc",
+      "license": "Proprietary"
     }
   ]
 }

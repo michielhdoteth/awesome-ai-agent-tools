@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-15",
-  "totalTools": 131,
+  "lastUpdated": "2026-12-25",
+  "totalTools": 134,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Agent Memory",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 8
+      "count": 9
     },
     {
       "name": "AI APIs",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Media & Video",
@@ -1440,6 +1440,19 @@
       "install": "cargo install claude-limit-saver"
     },
     {
+      "id": "txguard",
+      "name": "txguard",
+      "category": "Agent Security",
+      "description": "Flight recorder for AI agents: journals mutating tool calls outside the workspace, gates destructive shell forms with deterministic policy checks, and verified undo restores the before-state without clobbering later edits. Stdlib-only Python, no model calls, no telemetry.",
+      "url": "https://github.com/aniketatgithub/txguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install git+https://github.com/aniketatgithub/txguard",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
       "id": "trodden",
       "name": "Trodden",
       "category": "Code Analysis",
@@ -1468,6 +1481,32 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "cargo install unsaid"
+    },
+    {
+      "id": "superagent",
+      "name": "Superagent",
+      "category": "AI Coding CLIs",
+      "description": "MIT desktop app (macOS; Windows beta) that runs Claude Code, Codex and Antigravity in parallel, each on its own git worktree, with a Conductor chat that splits work across them and a built-in browser.",
+      "url": "https://github.com/pungme/superagent-desktop",
+      "stars": 41,
+      "crossPlatform": true,
+      "install": "brew install --cask pungme/tap/superagent",
+      "website": "https://superagent.computer",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "neomundi-evidence-verify",
+      "name": "NeoMundi Evidence Verify",
+      "category": "Agent Training & Eval",
+      "description": "Verify AI measurement archives offline and use the exit code in CI.",
+      "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install neomundi-evidence-verify",
+      "license": "Apache-2.0"
     }
   ]
 }
