@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-23",
-  "totalServers": 351,
+  "totalServers": 352,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 28
+      "count": 29
     },
     {
       "name": "AI & Machine Learning",
@@ -7383,6 +7383,27 @@
         "official"
       ],
       "notes": "Remote Streamable HTTP at https://api.martllm.com/mcp, OAuth 2.1 or Bearer key. tools/list on https://api.martllm.com/mcp answers with no key, and https://api.martllm.com/mcp/public is a keyless read-only catalogue (list_models, get_model, quote), so the tools and prices can be read before an account exists. Prepaid, no free tier; nothing forces a confirmation before spending, so quote first. The MIT repo carries client setup and a cookbook, not the service code."
+    },
+    {
+      "id": "india-jobs",
+      "name": "India Jobs",
+      "category": "Search",
+      "url": "https://mcp.apify.com?tools=getascraper/instahyre-jobs-scraper,getascraper/india-job-inventory-feed,getascraper/cutshort-scraper,getascraper/internshala-scraper,getascraper/apna-co-scraper,getascraper/iimjobs-scraper,getascraper/freshersworld-jobs-scraper",
+      "description": "Hosted MCP server on Apify with seven tools for India jobs: search Instahyre, CutShort, Internshala, Apna, IIMJobs and Freshersworld, or pull Naukri, Foundit and other boards through one feed that flags new, updated and closed jobs. Needs an Apify account (OAuth or API token), pay per result.",
+      "install": "claude mcp add --transport http india-jobs \"https://mcp.apify.com?tools=getascraper/instahyre-jobs-scraper,getascraper/india-job-inventory-feed,getascraper/cutshort-scraper,getascraper/internshala-scraper,getascraper/apna-co-scraper,getascraper/iimjobs-scraper,getascraper/freshersworld-jobs-scraper\" --header \"Authorization: Bearer <APIFY_TOKEN>\"",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-23",
+      "website": "https://apify.com/getascraper/instahyre-jobs-scraper",
+      "tags": [
+        "jobs",
+        "job-search",
+        "india",
+        "apify",
+        "remote-mcp"
+      ],
+      "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
     },
     {
       "id": "openingsfirst",
