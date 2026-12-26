@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalSkills": 131,
+  "lastUpdated": "2026-12-26",
+  "totalSkills": 132,
   "categories": [
     {
       "name": "Development",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Productivity",
@@ -2454,6 +2454,21 @@
         "remotion",
         "threejs",
         "video"
+      ]
+    },
+    {
+      "id": "spiral",
+      "name": "Spiral",
+      "source": "krautdawg/spiral-self-improvement-loops",
+      "category": "Development",
+      "description": "Ranks the self-improvement loops worth building in a code repo, or says none is.",
+      "install": "npx skills add krautdawg/spiral-self-improvement-loops",
+      "license": "MIT",
+      "tags": [
+        "self-improvement",
+        "feedback-loops",
+        "evals",
+        "code-analysis"
       ]
     }
   ]
