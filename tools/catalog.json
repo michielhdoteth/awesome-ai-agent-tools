@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalTools": 133,
+  "lastUpdated": "2026-12-26",
+  "totalTools": 134,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -914,6 +914,16 @@
       "stars": 224,
       "crossPlatform": true,
       "install": "uv tool install orbi-cli"
+    },
+    {
+      "id": "mixai",
+      "name": "MixAI",
+      "category": "AI APIs",
+      "description": "Paid gateway for agents using multiple model families. The public catalog lists supported request formats and rates by routing group.",
+      "url": "https://imixai.xyz/",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "Set the OpenAI-compatible base URL to https://imixai.xyz/v1 and use a MixAI API key and a model ID from https://imixai.xyz/pricing"
     },
     {
       "id": "apiclaw",
