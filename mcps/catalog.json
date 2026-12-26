@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 352,
+  "lastUpdated": "2026-12-26",
+  "totalServers": 354,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7070,6 +7070,30 @@
         "codex"
       ],
       "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
+    },
+    {
+      "id": "tokportal",
+      "name": "TokPortal",
+      "category": "Marketing",
+      "github": "https://github.com/tokportal/tokportal-mcp",
+      "website": "https://developers.tokportal.com/mcp",
+      "stars": 2,
+      "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+      "install": "claude mcp add --transport http tokportal https://app.tokportal.com/api/ext/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "tiktok",
+        "instagram",
+        "social-media",
+        "scheduling",
+        "analytics",
+        "remote"
+      ],
+      "notes": "Sign in with OAuth to connect your TokPortal workspace. Start by requesting a quote for one managed account in a specific country without placing an order. Managed accounts are paid services. For local stdio, use npx -y tokportal-mcp with TOKPORTAL_API_KEY. Submitted by TokPortal."
     },
     {
       "id": "bulkpublish",
