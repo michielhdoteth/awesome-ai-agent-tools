@@ -5196,6 +5196,30 @@
       "notes": "The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Unofficial Apify actor, not a Crunchbase product."
     },
     {
+      "id": "waltrack",
+      "name": "Waltrack",
+      "category": "Research & Data",
+      "github": "https://github.com/waltrack/waltrack-mcp",
+      "stars": 0,
+      "description": "Official MCP server for the Waltrack API: Walmart price tracking with a watchlist, price history and alerts",
+      "install": "claude mcp add waltrack -e WALTRACK_API_KEY=YOUR_API_KEY -- npx -y @waltrack/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://www.waltrack.dev",
+      "npmPackage": "@waltrack/mcp",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-09",
+      "tags": [
+        "walmart",
+        "price-tracking",
+        "price-history",
+        "e-commerce",
+        "official"
+      ],
+      "notes": "Runs locally over stdio, or as a self-hosted Streamable HTTP server with --http; Waltrack also hosts it at https://www.waltrack.dev/api/mcp. Tools: search_walmart finds the item ID of a product (free, 30 searches per hour); track_product (item ID, Walmart link or short link), check_product, update_product (target price, drop alerts, check interval, pause), untrack_product and list_products manage the watchlist; get_price_history and get_item_history return price history with the lowest, highest and average; plus get_account. Requires a Waltrack API key; API calls consume credits. Submitted by the Waltrack team."
+    },
+    {
       "id": "kunavo-mcp",
       "name": "Kunavo MCP",
       "category": "AI & Machine Learning",
