@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-12-24",
-  "totalPlugins": 71,
+  "lastUpdated": "2026-12-25",
+  "totalPlugins": 72,
   "categories": [
     {
       "name": "Claude Code",
@@ -16,7 +16,7 @@
     },
     {
       "name": "OpenCode",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Cursor",
@@ -971,6 +971,16 @@
       "websiteUrl": "https://github.com/RUBRIC2013/FewerOC",
       "installCommand": "opencode plugin add feweroc",
       "license": "Proprietary"
+    },
+    {
+      "id": "crewbee",
+      "name": "CrewBee",
+      "category": "OpenCode",
+      "platform": "OpenCode",
+      "stars": 25,
+      "description": "Reusable multi-agent coding Team definition layer (prompts, collaboration policies, isolated parallel subagent contexts, and review gates) for OpenCode, Claude Code, Cursor, and DeepSeek Harness",
+      "license": "MIT",
+      "url": "https://github.com/CrewBeeLab/CrewBee"
     }
   ]
 }
