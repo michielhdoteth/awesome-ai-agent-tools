@@ -7447,6 +7447,32 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "opengrid-mcp",
+      "name": "OpenGrid MCP",
+      "category": "Finance",
+      "github": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+      "website": "https://opengrid.us",
+      "stars": 0,
+      "description": "Hosted remote MCP server (52 tools) for OpenGrid, a non-custodial automated trading platform across virtually every chain and asset, with free paper trading and devnet paper leverage for AI agents",
+      "install": "claude mcp add --transport http opengrid https://mcp.opengrid.us/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "solana",
+        "trading",
+        "grid-bot",
+        "paper-trading",
+        "finance",
+        "remote",
+        "streamable-http"
+      ],
+      "notes": "Submitted on behalf of OpenGrid by its maintainer. Private keys stay in the user's own AWS Policy Signer."
     }
   ]
 }
