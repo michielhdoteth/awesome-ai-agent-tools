@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalServers": 354,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 355,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Finance",
@@ -7404,6 +7404,28 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as io.github.Devansh-365/india-jobs. The Authorization header carries the Apify token, so it appears in shell history and in the client config in plaintext; use a scoped Apify token. Submitted by the publisher of the Actors."
+    },
+    {
+      "id": "thumblifyai",
+      "name": "ThumblifyAI",
+      "category": "Design",
+      "github": "https://github.com/heyalizaid/thumblifyai-plugin",
+      "stars": 2,
+      "description": "Generate and edit YouTube thumbnails from prompts, sketches and reference images.",
+      "install": "claude mcp add --transport http thumblifyai https://api.thumblifyai.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thumblifyai.com/agents/mcp-server",
+      "tags": [
+        "youtube",
+        "thumbnails",
+        "image-generation",
+        "image-editing"
+      ],
+      "notes": "The MIT license covers the plugin configuration. The remote service is proprietary and supports OAuth and bearer API keys. An active Creator, Influencer or Pro Studio subscription is required. Image tools use 1 to 3 credits per successful operation. Inspiration search uses no credits."
     },
     {
       "id": "whichprogram",
