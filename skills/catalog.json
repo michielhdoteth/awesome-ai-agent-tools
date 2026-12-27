@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "lastUpdated": "2026-12-27",
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Content",
@@ -2469,6 +2469,22 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "mary4beauty",
+      "name": "Mary4Beauty",
+      "source": "Mary4Beauty/mary4beauty-skills",
+      "category": "Productivity",
+      "description": "Find verified treatment, first-visit and booking information for a Fellbach skincare studio.",
+      "install": "npx skills add https://github.com/Mary4Beauty/mary4beauty-skills --skill mary4beauty",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "customer-support",
+        "local-business",
+        "research"
       ]
     }
   ]
