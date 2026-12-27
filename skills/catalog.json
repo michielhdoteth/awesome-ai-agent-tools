@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Design",
@@ -2469,6 +2469,24 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "awesome-video",
+      "name": "Awesome Video",
+      "source": "awesome-video-skills/awesome-video-skills",
+      "category": "Content",
+      "description": "Makes finished MP4s from HTML and JavaScript on your machine with headless Chromium and FFmpeg. Each project installs playwright-core from npm; the optional voice-over downloads a local Kokoro speech model.",
+      "install": "npx skills add awesome-video-skills/awesome-video-skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "video",
+        "motion-graphics",
+        "ffmpeg",
+        "html",
+        "animation"
       ]
     }
   ]
