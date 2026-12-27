@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalServers": 354,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 355,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 17
     },
     {
       "name": "Design",
@@ -7426,6 +7426,31 @@
         "image-editing"
       ],
       "notes": "The MIT license covers the plugin configuration. The remote service is proprietary and supports OAuth and bearer API keys. An active Creator, Influencer or Pro Studio subscription is required. Image tools use 1 to 3 credits per successful operation. Inspiration search uses no credits."
+    },
+    {
+      "id": "netapi",
+      "name": "NetAPI",
+      "category": "Security",
+      "description": "Hosted domain intelligence server: find domains registered in the last 1-7 days by keyword, check a domain or IP against phishing and attack lists, and read the popularity rank of a site or the abuse rate of a TLD or registrar.",
+      "github": "https://github.com/coderockers/netapi-mcp",
+      "stars": 1,
+      "install": "claude mcp add --transport http netapi https://mcp.netapi.com/mcp/public",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://netapi.com/help/mcp/",
+      "lastUpdated": "2026-12-27",
+      "tags": [
+        "domains",
+        "phishing",
+        "threat-intelligence",
+        "brand-monitoring",
+        "osint",
+        "remote-mcp"
+      ],
+      "notes": "Ten read-only tools answer without an account or key at the address above, 1,000 requests a day per IP for single lookups and less for list tools. https://mcp.netapi.com/mcp adds sign-in (OAuth or API token) with 50 domain and IP lookups a day on a free account. Download links for full lists need a paid plan. Names and IPs you query are sent to netapi.com. The MIT repository is the source of the MCP server, the data comes from the NetAPI API."
     }
   ]
 }
