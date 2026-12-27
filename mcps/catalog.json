@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 357,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 38
     },
     {
       "name": "Data Engineering",
@@ -7447,6 +7447,50 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "stepthrough-ai-tools-directory",
+      "name": "Stepthrough AI Tools Directory",
+      "category": "Marketing",
+      "github": "https://github.com/rbreen983/stepthrough-mcp",
+      "website": "https://ynteractive.com/content/ai-tools/submit-api",
+      "stars": 0,
+      "description": "Submit an AI tool to a free directory listing (with a dry run), check its status, list categories, and find free launch directories.",
+      "install": "claude mcp add --transport http stepthrough https://ynteractive.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "directory",
+        "launch",
+        "marketing",
+        "remote"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. Rate-limited per IP. Submissions are checked before listing. Listed in the official MCP Registry. Maker self-submission."
+    },
+    {
+      "id": "stepthrough-saas-directory",
+      "name": "Stepthrough SaaS Directory",
+      "category": "Marketing",
+      "github": "https://github.com/rbreen983/stepthrough-saas-mcp",
+      "website": "https://ynteractive.com/content/saas/submit",
+      "stars": 0,
+      "description": "Submit a SaaS product to a free directory listing (with a dry run), check its status, and list categories.",
+      "install": "claude mcp add --transport http stepthrough-saas https://ynteractive.com/saas/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "directory",
+        "saas",
+        "marketing",
+        "remote"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. Rate-limited per IP. Submissions are checked before listing. Listed in the official MCP Registry. Maker self-submission."
     }
   ]
 }
