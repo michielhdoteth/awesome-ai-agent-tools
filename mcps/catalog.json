@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
@@ -7447,6 +7447,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "sharp-poly-cli",
+      "name": "Sharp Polymarket MCP",
+      "category": "Finance",
+      "github": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "stars": 0,
+      "description": "Zero-dependency Node.js CLI and 11-tool stdio MCP server for Polymarket CLOB V2 whale print scanning, wallet mirror/convergence clusters, 89-market Polymarket Perps funding and OI tracking, UMA OracleWatch disputes, orderbook VWAP/EV/Kelly sizing, and non-custodial local EIP-712 order routing (dry-run by default).",
+      "install": "npx -y @moni73/sharp-poly-cli mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "polymarket",
+        "prediction-markets",
+        "finance",
+        "perps",
+        "stdio",
+        "cli",
+        "non-custodial"
+      ],
+      "notes": "Published on the Official MCP Registry as io.github.adityawirawan002/sharp-polymarket and npm as @moni73/sharp-poly-cli. Zero runtime dependencies (Node.js >=20). All EIP-712 signing is local and dry-run by default; read-only tools require no API key or wallet. Submitted by the maintainer."
     }
   ]
 }
