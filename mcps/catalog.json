@@ -4808,7 +4808,7 @@
       "category": "Monitoring",
       "github": "https://github.com/12happyhq/12happy-mcp",
       "stars": 0,
-      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything.",
+      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything. A separate hosted server at https://mcp.12hpy.com/v1 checks any website from three locations, with no account or key.",
       "install": "claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp",
       "license": "MIT",
       "verified": false,
