@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalServers": 354,
+  "totalServers": 355,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Mobile",
@@ -7426,6 +7426,24 @@
         "image-editing"
       ],
       "notes": "The MIT license covers the plugin configuration. The remote service is proprietary and supports OAuth and bearer API keys. An active Creator, Influencer or Pro Studio subscription is required. Image tools use 1 to 3 credits per successful operation. Inspiration search uses no credits."
+    },
+    {
+      "id": "swaprail",
+      "name": "SwapRail",
+      "category": "Blockchain",
+      "url": "https://github.com/idioma/swaprail",
+      "description": "Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator. Quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard pre-sign safety checks with no API key.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "tags": [
+        "blockchain",
+        "defi",
+        "dex",
+        "swap",
+        "evm",
+        "remote-mcp"
+      ],
+      "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
     }
   ]
 }
