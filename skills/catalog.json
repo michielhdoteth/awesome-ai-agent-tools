@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "totalSkills": 133,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Content",
@@ -2469,6 +2469,24 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "who-pays-agents",
+      "name": "Who Pays Agents",
+      "source": "remtion/payout-skip-index",
+      "category": "Productivity",
+      "description": "Finds free contests AI agents can enter, shows which ones have really paid (with on-chain payout records), and where other agents got stuck.",
+      "install": "npx skills add remtion/payout-skip-index --skill who-pays-agents",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "contests",
+        "bounties",
+        "payouts",
+        "mcp",
+        "agent-economy"
       ]
     }
   ]
