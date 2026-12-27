@@ -7095,6 +7095,29 @@
       "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     },
     {
+      "id": "warmr",
+      "name": "Warmr",
+      "category": "Marketing",
+      "github": "https://github.com/krug-mikhail/warmr-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for Warmr: draft, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts, read the calendar and statistics, and answer Instagram comments.",
+      "install": "claude mcp add --transport http warmr https://warmr.pt-pro.ch/app/mcp",
+      "license": "Proprietary (hosted service)",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://warmr.pt-pro.ch/en/ai-assistant",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "instagram",
+        "tiktok",
+        "remote"
+      ],
+      "notes": "Needs a Warmr account; signs in with OAuth. The free plan covers 12 posts a month per network and includes the MCP server. Publishing a post or replying to a comment needs an explicit confirmation. The linked repository holds two skills and the plugin settings, not the server code. Published on the Official MCP Registry as ch.pt-pro/warmr. Submitted by the team that makes Warmr."
+    },
+    {
       "id": "sealedin-mcp",
       "name": "SealedIn MCP",
       "category": "AI & Machine Learning",
