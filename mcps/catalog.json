@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Research & Data",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Data Engineering",
@@ -7426,6 +7426,27 @@
         "image-editing"
       ],
       "notes": "The MIT license covers the plugin configuration. The remote service is proprietary and supports OAuth and bearer API keys. An active Creator, Influencer or Pro Studio subscription is required. Image tools use 1 to 3 credits per successful operation. Inspiration search uses no credits."
+    },
+    {
+      "id": "whichprogram",
+      "name": "whichprogram",
+      "category": "Marketing",
+      "github": "https://github.com/blogmojo/whichprogram-connectors",
+      "stars": 0,
+      "description": "Find affiliate programs by country or network and compare commissions and cookie windows.",
+      "install": "claude mcp add --transport http whichprogram https://www.whichprogram.com/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.whichprogram.com/mcp/help",
+      "tags": [
+        "affiliate-marketing",
+        "market-research",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
     },
     {
       "id": "netapi",
