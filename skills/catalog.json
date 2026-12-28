@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalSkills": 133,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 134,
   "categories": [
     {
       "name": "Development",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Design",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Testing",
@@ -2469,6 +2469,24 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "dopedesign",
+      "name": "dopedesign",
+      "source": "cheesesocrates/dopedesign",
+      "category": "Design",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.",
+      "install": "npx skills add cheesesocrates/dopedesign",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-design",
+        "landing-page",
+        "frontend",
+        "motion",
+        "design"
       ]
     },
     {
