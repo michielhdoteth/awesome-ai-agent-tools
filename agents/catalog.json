@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated index of subagent definitions, agent harnesses, and platform-specific subagent formats",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalAgents": 32,
+  "lastUpdated": "2026-12-28",
+  "totalAgents": 33,
   "categories": [
     {
       "name": "Subagent Collection",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Agent Harness",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Official SDK",
@@ -628,6 +628,22 @@
         "python"
       ],
       "github": "https://github.com/dhyabi2/openai-agents-nano-x402"
+    },
+    {
+      "id": "pacehelm",
+      "name": "PaceHelm",
+      "category": "Agent Harness",
+      "description": "Early-stage (v0.4.0) TypeScript control plane wrapping multi-turn agent hosts outside each turn: preserves Prompt KV-Caches via fixed main-thread model/prefix, enforces read-only planning gates, isolates edits in ephemeral workers with deterministic verification, and includes synthetic offline quota replay and a local loopback AG-UI compare CLI.",
+      "stars": 1,
+      "license": "Apache-2.0",
+      "tags": [
+        "harness",
+        "lifecycle",
+        "kv-cache",
+        "verification",
+        "typescript"
+      ],
+      "github": "https://github.com/vincent-lxc/pacehelm"
     }
   ]
 }
