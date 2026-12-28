@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Search",
@@ -1903,7 +1903,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -7447,6 +7447,29 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "sophiie",
+      "name": "Sophiie",
+      "category": "Communication",
+      "stars": 0,
+      "description": "Hosted OAuth 2.1 remote MCP server for trade and service businesses to read business details, FAQs, services, leads, inquiries, and appointments, and manage leads.",
+      "install": "Remote MCP: https://api.sophiie.ai/mcp (Streamable HTTP, OAuth 2.1)",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "url": "https://docs.sophiie.ai/docs/guides/mcp",
+      "website": "https://docs.sophiie.ai/docs/guides/mcp",
+      "tags": [
+        "remote",
+        "oauth",
+        "communication",
+        "leads",
+        "appointments",
+        "service-businesses"
+      ],
+      "notes": "Requires a Sophiie account and OAuth 2.1 consent. Write tools: create_lead, update_lead, archive_inquiry."
     }
   ]
 }
