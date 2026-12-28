@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7447,6 +7447,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "omnidoc-mcp",
+      "name": "OmniDoc MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/lamg-Chen/omnidoc-mcp",
+      "stars": 0,
+      "description": "Local stdio MCP server to create, read, edit, render, and translate real Word, PDF, PowerPoint, Excel, and .udoc files plus Zotero lookup.",
+      "install": "npx -y github:lamg-Chen/omnidoc-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://omnidoc.top/",
+      "tags": [
+        "pdf",
+        "office",
+        "document-translation",
+        "docx",
+        "pptx",
+        "xlsx",
+        "zotero"
+      ],
+      "notes": "MIT-licensed stdio launcher (44+ documented tools; 56 in latest desktop runtime) connecting to the free OmniDoc desktop app (Windows/macOS/Linux). Local reading, editing, rendering, and conversion require no API key. Cloud whole-document translation (22 formats, 259 languages), web publishing, and signatures require a signed-in OmniDoc account."
     }
   ]
 }
