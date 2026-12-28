@@ -7095,6 +7095,29 @@
       "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     },
     {
+      "id": "publora",
+      "name": "Publora",
+      "category": "Marketing",
+      "github": "https://github.com/publora/mcp-server",
+      "stars": 6,
+      "description": "Hosted MCP server to draft, schedule and publish posts to 10 social networks, with LinkedIn stats",
+      "install": "claude mcp add --transport http publora https://mcp.publora.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://docs.publora.com/mcp/client-setup",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "linkedin",
+        "instagram",
+        "remote"
+      ],
+      "notes": "Needs a Publora account; signs in with OAuth or an API key. The free Starter plan includes the MCP server (3 accounts, 15 posts a month); posting to X needs a paid plan. The linked repository is the official MCP server repo (MIT) with setup docs. Published on the Official MCP Registry as com.publora/mcp-server. Submitted by the Publora team."
+    },
+    {
       "id": "sealedin-mcp",
       "name": "SealedIn MCP",
       "category": "AI & Machine Learning",
