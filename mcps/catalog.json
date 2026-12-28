@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Agent Orchestration",
@@ -7447,6 +7447,26 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "quotemem",
+      "name": "QuoteMem",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/QuoteMem/QuoteMem",
+      "stars": 90,
+      "description": "Search local agent memories and trace decisions to source quotes and earlier versions.",
+      "install": "npx -y --package=quotemem quotemem-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "agent-memory",
+        "stdio",
+        "provenance"
+      ],
+      "notes": "Run npx quotemem setup with Node.js 20.3+ and uv first. The local service sends relevant text to your model provider and needs a model key. It checks npm daily and switches to releases at least 24 hours old when idle. Turn updates off with npx quotemem settings set auto_update off."
     }
   ]
 }
