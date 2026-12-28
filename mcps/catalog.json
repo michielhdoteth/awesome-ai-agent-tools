@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Finance",
@@ -7447,6 +7447,33 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "chroma-audio-mcp",
+      "name": "Chroma Audio MCP",
+      "category": "Design",
+      "description": "MIT-licensed read-only remote Streamable HTTP MCP server and zero-dependency Node.js stdio bridge exposing 9 tools and 3 resources to search 25 native Windows VST3/VST2 plugins and 24 Universal macOS AU / 23 VST3 builds, recommend mixing chains, compare bundle quotes, and fetch published SHA-256 reference checksums.",
+      "github": "https://github.com/haidood/chroma-audio-mcp",
+      "stars": 0,
+      "install": "npx -y github:haidood/chroma-audio-mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://haidood.github.io/chroma-release/",
+      "lastUpdated": "2026-12-28",
+      "tags": [
+        "audio",
+        "music",
+        "vst3",
+        "au",
+        "plugins",
+        "dsp",
+        "remote-mcp",
+        "official"
+      ],
+      "notes": "Public read-only Streamable HTTP endpoint at https://chroma-cdn.chromaaudio.workers.dev/mcp with zero authentication required, plus zero-dependency Node.js stdio bridge in the MIT repo. Glama Grade A verified (https://glama.ai/mcp/servers/haidood/chroma-audio-mcp). Catalog covers 25 native Windows VST3/VST2 plugins and 24 Universal macOS AU / 23 VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok)."
     }
   ]
 }
