@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Data Engineering",
@@ -7447,6 +7447,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "grades-com",
+      "name": "Grades.com Reviews",
+      "category": "Marketing",
+      "description": "Official remote MCP server for review management: read a business's reviews from Google and other review sites, draft and post replies, send review requests and check what AI assistants say about the business.",
+      "github": "https://github.com/smart-sites/grades-reviews-mcp",
+      "stars": 0,
+      "install": "claude mcp add --transport http grades https://mcp.grades.com/mcp",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.grades.com/developers/mcp",
+      "lastUpdated": "2026-12-28",
+      "tags": [
+        "reviews",
+        "review-management",
+        "marketing",
+        "remote",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP at https://mcp.grades.com/mcp. Sign-in is OAuth 2.1 with PKCE in the browser, or a Grades.com secret API key as a Bearer token for agents without a browser. Every tool call needs a signed-in account on a paid plan (14-day trial). Write tools that take a confirm argument only preview until it is set. The Apache-2.0 repo carries client setup (Claude, Cursor, Gemini CLI, plugin manifests) and examples, not the service code. No install hooks; nothing runs locally."
     }
   ]
 }
