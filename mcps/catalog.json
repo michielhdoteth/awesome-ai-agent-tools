@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -72,7 +72,7 @@
     },
     {
       "name": "Data Engineering",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Blockchain",
@@ -7447,6 +7447,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "wtn-reconcile",
+      "name": "WTN Reconcile",
+      "category": "Data Engineering",
+      "github": "https://github.com/kimjooyoon/wtn-agent-plugins",
+      "website": "https://github.com/kimjooyoon/wtn-agent-plugins/releases/tag/reconcile-1.0.0-rc.1",
+      "stars": 2,
+      "description": "Compare two assignment exports offline and flag swapped, missing or duplicate pairs.",
+      "install": "node --permission ./server/reconcile.mjs",
+      "license": "Unknown",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-28",
+      "tags": [
+        "reconciliation",
+        "assignments",
+        "data-quality",
+        "offline",
+        "stdio",
+        "mcpb"
+      ],
+      "notes": "Publisher submission. Preview 1.0.0-rc.1. Verify the MCPB against the official MCP Registry SHA-256 and unpack it first. Run from its root with Node >=22.23.1 <26. Use opaque integer aliases only. wtn_reconcile with {} runs a free synthetic swap. No network, accounts or payment. No license is declared in the linked repository."
     }
   ]
 }
