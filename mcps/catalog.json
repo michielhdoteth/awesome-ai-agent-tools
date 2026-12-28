@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Finance",
@@ -7447,6 +7447,26 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "apimaster-mcp",
+      "name": "APIMaster MCP",
+      "category": "Design",
+      "github": "https://github.com/apimaster-ai/apimaster-mcp",
+      "stars": 0,
+      "description": "Generate images and videos from an MCP client and retrieve pending jobs by task ID.",
+      "install": "claude mcp add --transport http apimaster https://apimaster.ai/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://apimaster.ai/mcp/setup",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "remote"
+      ],
+      "notes": "The license applies to the local connector. The hosted server requires OAuth. Generation uses APIMaster balance."
     }
   ]
 }
