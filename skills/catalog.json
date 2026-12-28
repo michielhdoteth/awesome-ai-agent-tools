@@ -2472,6 +2472,24 @@
       ]
     },
     {
+      "id": "dopedesign",
+      "name": "dopedesign",
+      "source": "cheesesocrates/dopedesign",
+      "category": "Design",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.",
+      "install": "npx skills add cheesesocrates/dopedesign",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-design",
+        "landing-page",
+        "frontend",
+        "motion",
+        "design"
+      ]
+    },
+    {
       "id": "awesome-video",
       "name": "Awesome Video",
       "source": "awesome-video-skills/awesome-video-skills",
