@@ -60,7 +60,7 @@ Top 5 shown:
 | Browser Use MCP | AI-powered browser automation with 100K+ stars. Enables agents to browse the web, fill forms, extract data, and interact with web pages autonomously. | `browser-use/browser-use`      |
 | Filesystem MCP  | Secure file read/write/list/search operations with configurable directory access controls                                                             | `modelcontextprotocol/servers` |
 | Netdata MCP     | Real-time infrastructure monitoring with MCP integration for system metrics                                                                           | `netdata/netdata`              |
-- [IPtorch](https://github.com/NimoRotem/iptorch-mcp) - Free no-key remote MCP server (`https://iptorch.com/mcp/open`) for mechanical prior-art patent search across 7.2M US (1976+) and EP (Dec 1978+) patents.
+- [IPtorch](https://github.com/NimoRotem/iptorch-mcp) - Free no-key remote MCP server (`https://iptorch.com/mcp/open`) for mechanical prior-art patent search across 6.2M US (1976+) and EP (Dec 1978+) patents.
 
 ## Agent Loops
 
