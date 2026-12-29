@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7447,6 +7447,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "socialscrape",
+      "name": "SocialScrape",
+      "category": "Research & Data",
+      "github": "https://github.com/SocialScraper/socialscrape-mcp",
+      "stars": 0,
+      "description": "Read profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms in one JSON format.",
+      "install": "claude mcp add --transport http socialscrape https://api.socialscrape.dev/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://socialscrape.dev",
+      "tags": [
+        "social-media",
+        "transcripts",
+        "ad-library",
+        "remote"
+      ],
+      "notes": "Hosted endpoint with OAuth or an API key in the x-api-key header. The same tools run locally with uvx socialscrape-mcp, which is what the MIT license covers; the API behind both is a paid service with 100 free credits at sign-up. Tools only read, except create_monitor, delete_monitor and send_monitor_event, which act on monitors in the user's own account. Submitted by the developer."
     }
   ]
 }
