@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7447,6 +7447,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "upvotepulse",
+      "name": "UpvotePulse",
+      "category": "Research & Data",
+      "github": "https://github.com/upvotepulse/upvotepulse-mcp",
+      "stars": 0,
+      "description": "Read-only public Reddit data MCP server with 7 tools for subreddit posts, nested comments, keyword search, author snapshots, and saved monitor events. Hosted Streamable HTTP at https://upvotepulse.com/mcp with Bearer API key auth and a recurring cardless Free Developer tier (unaffiliated with Reddit, Inc.).",
+      "install": "Remote Streamable HTTP: https://upvotepulse.com/mcp (Authorization: Bearer <UPVOTEPULSE_API_KEY>)",
+      "license": "MIT",
+      "verified": true,
+      "source": "github",
+      "sourceType": "vendor",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "reddit",
+        "social-media",
+        "monitoring",
+        "research",
+        "remote",
+        "mcp"
+      ]
     }
   ]
 }
