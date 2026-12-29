@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Mobile",
@@ -7447,6 +7447,27 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "category": "Blockchain",
+      "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Compare swap routes, preview cross-chain USDC quotes and check transaction status by hash.",
+      "install": "claude mcp add --transport http bitpont https://www.bitpont.com/api/v1/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "tags": [
+        "usdc",
+        "bridges",
+        "swaps",
+        "transfers"
+      ],
+      "notes": "Public quote discovery works without a wallet or API key. Other operations can require authentication or wallet approval. Route fees can apply."
     }
   ]
 }
