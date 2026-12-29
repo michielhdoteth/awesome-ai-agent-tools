@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Security",
@@ -6961,6 +6961,29 @@
         "proxies"
       ],
       "notes": "Local stdio or remote Streamable HTTP at https://mcp.finedata.ai/mcp. API key or OAuth 2.1. Submitted by the vendor, Quality Networks."
+    },
+    {
+      "id": "evidova",
+      "name": "Evidova MCP",
+      "category": "Monitoring",
+      "github": "https://github.com/Evidova/mcp",
+      "description": "Official remote MCP server for Evidova, which monitors live AI agents: read quality scores, failed rules and the conversations behind them.",
+      "install": "claude mcp add --transport http evidova https://app.evidova.com/mcp",
+      "license": "Proprietary",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "website": "https://evidova.com/docs/mcp",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "agent-monitoring",
+        "evals",
+        "remote",
+        "oauth",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://app.evidova.com/mcp with OAuth sign-in, so an unauthenticated initialize returns 401. An Evidova account is required and workspaces are by invitation. Five read tools; four change tools stay off until a workspace admin opens them. The hosted service is not open source; the linked repo holds the client configs (MIT). Nothing is installed locally."
     },
     {
       "id": "agnost-ai",
