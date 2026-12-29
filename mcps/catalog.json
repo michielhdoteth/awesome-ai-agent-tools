@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
@@ -7447,6 +7447,31 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "finhot-mcp",
+      "name": "FinHot",
+      "category": "Finance",
+      "github": "https://github.com/wangdada8208/finhot-mcp",
+      "stars": 0,
+      "description": "Free remote read-only MCP server for bilingual (English/Chinese) China and global financial news, story clusters, hot topics, and daily/weekly/monthly market briefings from 27 primary sources.",
+      "install": "claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-29",
+      "website": "https://finhot.wangdada8208.xyz/en/agent",
+      "tags": [
+        "finance",
+        "financial-news",
+        "market-intelligence",
+        "bilingual",
+        "read-only",
+        "remote-mcp"
+      ],
+      "notes": "Free anonymous Streamable HTTP endpoint (7 read-only tools) with no account, API key, or paywall. The MIT license covers only the public client/docs/extension repository (wangdada8208/finhot-mcp); the hosted backend is closed-source. Story clustering and digests use AI-assisted summarization with source links. Submitted by the maintainer (wangdada8208)."
     }
   ]
 }
