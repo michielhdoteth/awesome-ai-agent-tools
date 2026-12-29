@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Finance",
@@ -7447,6 +7447,29 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "casulo",
+      "name": "Casulo",
+      "category": "Design",
+      "github": "https://github.com/PDvSilva/casulo",
+      "stars": 0,
+      "description": "Local MCP server for searching, reading and adding free MIT UI components in HTML and React.",
+      "install": "claude mcp add casulo -- node ./casulo-mcp.mjs",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-29",
+      "website": "https://casulo.dev",
+      "tags": [
+        "ui",
+        "components",
+        "html",
+        "react",
+        "design"
+      ],
+      "notes": "Requires Node.js 20 or newer. Save casulo-mcp.mjs in the project before registering the server. Submitted by the author."
     }
   ]
 }
