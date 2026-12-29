@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalSkills": 135,
+  "lastUpdated": "2026-12-29",
+  "totalSkills": 136,
   "categories": [
     {
       "name": "Development",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Productivity",
@@ -2521,6 +2521,24 @@
         "openrouter",
         "llm-routing",
         "pricing"
+      ]
+    },
+    {
+      "id": "vibe-game-publishing",
+      "name": "Vibe Game Publishing",
+      "source": "LumioGames/vibe-game-publishing",
+      "category": "Development",
+      "description": "20-platform game publishing skill (Steam, itch.io, Poki, WeChat) backed by wiki.lumio.games.",
+      "install": "npx skills add LumioGames/vibe-game-publishing",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "gamedev",
+        "publishing",
+        "html5",
+        "steam",
+        "indie-games"
       ]
     }
   ]
