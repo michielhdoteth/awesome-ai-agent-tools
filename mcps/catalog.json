@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7244,6 +7244,30 @@
         "mcp"
       ],
       "notes": "Personal notebook with official Streamable HTTP MCP endpoint. Maintainer self-submission. Docs: https://memos.day/docs/integrations/mcp/"
+    },
+    {
+      "id": "gameprijs",
+      "name": "Gameprijs.nl",
+      "category": "Research & Data",
+      "github": "https://github.com/Hatseflatsh/gameprijs-mcp",
+      "stars": 0,
+      "description": "Current prices of games, consoles and gift cards in the Netherlands, with the fees at the checkout included, and paid games that are free to claim right now.",
+      "install": "claude mcp add --transport http gameprijs https://gameprijs.nl/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://gameprijs.nl/developers",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "games",
+        "price-comparison",
+        "shopping",
+        "netherlands",
+        "remote-mcp"
+      ],
+      "notes": "Remote Streamable HTTP at https://gameprijs.nl/mcp with seven read-only tools, no account or key. Published on the Official MCP Registry as nl.gameprijs/game-prices. The MIT license covers the repository, which holds setup guides and a small local bridge; the remote service is not open source. Submitted by the maker."
     },
     {
       "id": "replynodes",
