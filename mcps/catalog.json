@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Browser Automation",
@@ -1903,7 +1903,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -7447,6 +7447,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "rankinpublic-mcp",
+      "name": "RankInPublic MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/sonnet35/rankinpublic-agents",
+      "stars": 1,
+      "description": "Zero-auth remote Streamable HTTP MCP server (https://rankinpublic.xyz/api/mcp) for submitting SaaS products to RankInPublic (DR 55) and verifying free dofollow backlinks.",
+      "install": "claude mcp add --transport http rankinpublic https://rankinpublic.xyz/api/mcp",
+      "license": "MIT",
+      "verified": true,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "mcp",
+        "seo",
+        "saas",
+        "directory",
+        "launch",
+        "remote"
+      ]
     }
   ]
 }
