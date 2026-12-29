@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Data Engineering",
@@ -7447,6 +7447,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "content-distributor-by-zhitong",
+      "name": "Content Distributor by ZHITONG",
+      "category": "Marketing",
+      "github": "https://github.com/HUHANWEN09/zhitong-agent-plugins",
+      "stars": 0,
+      "description": "Hosted Streamable HTTP MCP server for publishing videos, photos, and posts to up to 14 social platforms via official APIs with dryRun validation and create_draft workflows.",
+      "install": "claude mcp add --transport http content-distributor https://app.xingyuzhitong.com/api/agent/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://app.xingyuzhitong.com",
+      "tags": [
+        "social-media",
+        "content-distribution",
+        "youtube",
+        "tiktok",
+        "instagram",
+        "marketing",
+        "mcp"
+      ],
+      "notes": "The MIT license covers the open-source agent plugins and CLI repo; the hosted publishing workbench at app.xingyuzhitong.com offers a free tier with paid plans for REST API automation. Supports OAuth 2.1 Streamable HTTP MCP."
     }
   ]
 }
