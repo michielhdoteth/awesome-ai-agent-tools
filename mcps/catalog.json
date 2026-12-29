@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 359,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 29
+      "count": 30
     },
     {
       "name": "AI & Machine Learning",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 53
     },
     {
       "name": "Marketing",
@@ -7447,6 +7447,95 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "runsby",
+      "name": "RunsBy.ai",
+      "category": "Research & Data",
+      "github": "https://github.com/TommyTurboTech/runsby-open-data",
+      "stars": 0,
+      "description": "Look up AI businesses with dated revenue, verification status and autonomy grades (A0 to A5).",
+      "install": "claude mcp add --transport http runsby https://www.runsby.ai/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.runsby.ai/mcp/",
+      "tags": [
+        "ai-businesses",
+        "revenue",
+        "open-data",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with 7 read-only tools; no account or API key. Server code is MIT and the dataset is CC BY 4.0. A Python stdio version with the same tools is in the repository. Maker self-submission."
+    },
+    {
+      "id": "mealprepfinder-true-cost",
+      "name": "MealPrepFinder True Cost",
+      "category": "Research & Data",
+      "github": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+      "stars": 0,
+      "description": "Compare US meal delivery prices per meal, with shipping and mandatory fees included where verified.",
+      "install": "claude mcp add --transport http mealprepfinder https://mealprepfinder.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://mealprepfinder.com/mcp/",
+      "tags": [
+        "meal-delivery",
+        "price-comparison",
+        "open-data",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with 6 read-only tools; no account or API key. Server code is MIT and the dataset is CC BY 4.0. Maker self-submission."
+    },
+    {
+      "id": "turbolift-strength-standards",
+      "name": "Turbolift Strength Standards",
+      "category": "Research & Data",
+      "github": "https://github.com/TommyTurboTech/turbolift-mcp",
+      "stars": 0,
+      "description": "One-rep max, barbell plate loading and strength level lookups based on OpenPowerlifting data.",
+      "install": "claude mcp add --transport http turbolift https://getturbolift.com/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://getturbolift.com/mcp/",
+      "tags": [
+        "strength-training",
+        "calculator",
+        "openpowerlifting",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with 4 read-only tools; no account or API key. The MIT license covers only the README, setup guide and server.json in the public repository; the server source is not public. Maker self-submission."
+    },
+    {
+      "id": "ny-latin-dance-directory",
+      "name": "NY Latin Dance Directory",
+      "category": "Search",
+      "github": "https://github.com/TommyTurboTech/ny-latin-dance-mcp",
+      "stars": 0,
+      "description": "Find salsa and bachata socials, classes and live music in New York City and Long Island.",
+      "install": "claude mcp add --transport http ny-latin-dance https://dance-directory.com/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://dance-directory.com/mcp/",
+      "tags": [
+        "events",
+        "salsa",
+        "bachata",
+        "new-york",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free Streamable HTTP endpoint with 4 read-only tools; no account or API key. The MIT license covers only the README, setup guide and server.json in the public repository; the server source is not public. Maker self-submission."
     }
   ]
 }
