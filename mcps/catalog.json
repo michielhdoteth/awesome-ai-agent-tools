@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
@@ -7469,6 +7469,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "shuka-price",
+      "name": "Shuka Price",
+      "category": "Finance",
+      "github": "https://github.com/xwdeshenghuo/shuka-price",
+      "stars": 0,
+      "description": "Compare AI subscription prices across Chinese market samples with source and check-date notes.",
+      "install": "claude mcp add --transport http shuka-price https://shukaplanet.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://shukaplanet.com/developers/mcp/",
+      "tags": [
+        "price-comparison",
+        "ai-subscriptions",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Free read-only endpoint, no account or API key. Disclosure: the operator also runs an AI subscription shop; its own ChatGPT Plus price (¥128/month) is one sample among market listings, not ranked first. Registry: com.shukaplanet/shuka-price. Not affiliated with OpenAI, Anthropic or Google."
     }
   ]
 }
