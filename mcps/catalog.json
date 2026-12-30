@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Data Engineering",
@@ -7469,6 +7469,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "outscraper-mcp",
+      "name": "Outscraper MCP",
+      "category": "Marketing",
+      "github": "https://github.com/outscraper/outscraper-mcp-server",
+      "stars": 4,
+      "description": "Find local businesses, extract Google Maps places and reviews, and enrich company contact data.",
+      "install": "claude mcp add --transport http outscraper https://api.outscraper.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://mcp.outscraper.com/",
+      "tags": [
+        "google-maps",
+        "lead-generation",
+        "reviews",
+        "data-enrichment"
+      ],
+      "notes": "The MIT license covers the Node bridge (npx -y outscraper-mcp). The remote service is proprietary, uses OAuth and is pay-as-you-go with free tiers on many services."
     }
   ]
 }
