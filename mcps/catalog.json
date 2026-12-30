@@ -1903,7 +1903,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -7469,6 +7469,29 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "transcriptfeed-mcp",
+      "name": "TranscriptFeed",
+      "category": "Research & Data",
+      "github": "https://github.com/transcriptfeed/transcriptfeed-mcp",
+      "stars": 0,
+      "description": "YouTube Transcript API and hosted Streamable HTTP MCP server (9 read-only tools) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks, plus metadata, search, comments, playlists, and 0-credit Atom RSS feeds.",
+      "install": "Remote Streamable HTTP: https://transcriptfeed.com/mcp (Bearer TRANSCRIPTFEED_API_KEY)",
+      "license": "MIT (MCP proxy and skills repo); proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://transcriptfeed.com/mcp-guide",
+      "tags": [
+        "youtube",
+        "transcripts",
+        "rag",
+        "mcp",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Listed in the Official MCP Registry as io.github.transcriptfeed/transcriptfeed-mcp (v0.1.0). Discovery (initialize, tools/list) responds unauthenticated; tools/call requires Authorization: Bearer <key> or X-API-Key: <key>. 100 free trial credits for 90 days (no card), then non-expiring PAYG packs ($10/5K to $450/500K). Live Dify Marketplace plugin and MIT n8n community node also available. Unaffiliated with Google LLC or YouTube."
     }
   ]
 }
