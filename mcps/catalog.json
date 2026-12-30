@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-30",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7447,6 +7447,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "openapps",
+      "name": "OpenApps",
+      "category": "Research & Data",
+      "github": "https://github.com/theopenapps/openapps-mcp",
+      "stars": 1,
+      "description": "Rankings, launches and featuring across six AI app stores, including ChatGPT and Claude.",
+      "install": "claude mcp add --transport http openapps https://theopenapps.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://theopenapps.com/docs/mcp",
+      "tags": [
+        "app-stores",
+        "rankings",
+        "market-research",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint; no account or API key needed, and signing in to an OpenApps account with OAuth is optional. Read-only except feedback_send, which sends the OpenApps team a report when the user asks. The MIT license covers the listing files in the public repository; the hosted service's source is not public. Submitted by the publisher."
     }
   ]
 }
