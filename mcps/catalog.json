@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-30",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Databases",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Cloud Platforms",
@@ -7447,6 +7447,24 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "odap-gateway",
+      "name": "ODAP Gateway",
+      "category": "Databases",
+      "github": "https://github.com/open-data-agent-platform/odap-gateway",
+      "stars": 2,
+      "description": "Self-hosted PostgreSQL MCP service for approved COUNT and SUM reads. Delegated agents can execute or inspect an approved request, but cannot approve it themselves.",
+      "install": "npm ci && npm run postgresql:build",
+      "license": "Apache-2.0",
+      "verified": false,
+      "tags": [
+        "postgresql",
+        "governance",
+        "read-only",
+        "streamable-http"
+      ],
+      "notes": "Reference preview. Build from the repository root on Node.js 24.22.1. Requires a configured host, database and signed delegation. Setup: https://github.com/open-data-agent-platform/odap-gateway/blob/main/docs/POSTGRESQL_CONNECTOR.md#configured-service-entry-point"
     }
   ]
 }
