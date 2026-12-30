@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalSkills": 135,
+  "lastUpdated": "2026-12-30",
+  "totalSkills": 136,
   "categories": [
     {
       "name": "Development",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Productivity",
@@ -2522,6 +2522,23 @@
         "llm-routing",
         "pricing"
       ]
+    },
+    {
+      "id": "apimaster",
+      "name": "APIMaster connection diagnostics",
+      "source": "lisaluoyf/agent-skills",
+      "category": "Development",
+      "description": "Check API base paths, authentication and model access before a paid request. Includes setup guidance for Claude Code, Codex and MCP clients.",
+      "install": "npx skills add lisaluoyf/agent-skills --skill apimaster",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "api",
+        "diagnostics",
+        "mcp"
+      ],
+      "website": "https://apimaster.ai/mcp/setup"
     }
   ]
 }
