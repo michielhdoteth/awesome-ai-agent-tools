@@ -7267,7 +7267,7 @@
         "netherlands",
         "remote-mcp"
       ],
-      "notes": "Remote Streamable HTTP at https://gameprijs.nl/mcp with seven read-only tools, no account or key. Published on the Official MCP Registry as nl.gameprijs/game-prices. The MIT license covers the repository, which holds setup guides and a small local bridge; the remote service is not open source. Submitted by the maker."
+      "notes": "Remote Streamable HTTP at https://gameprijs.nl/mcp with read-only tools, no account or key. Published on the Official MCP Registry as nl.gameprijs/game-prices. The MIT license covers the repository, which holds setup guides and a small local bridge; the remote service is not open source. Submitted by the maker."
     },
     {
       "id": "replynodes",
