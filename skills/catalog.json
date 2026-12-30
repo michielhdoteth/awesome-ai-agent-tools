@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-28",
-  "totalSkills": 135,
+  "totalSkills": 136,
   "categories": [
     {
       "name": "Development",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Productivity",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Content",
@@ -2521,6 +2521,22 @@
         "openrouter",
         "llm-routing",
         "pricing"
+      ]
+    },
+    {
+      "id": "automatio-web-research",
+      "name": "Automatio Web Research",
+      "source": "automatio-co/agent-skills",
+      "category": "Productivity",
+      "description": "Hands web research to a separate Automatio agent and returns its written answer; also web search, page reading and screenshots. Needs an Automatio API key; calls cost credits.",
+      "install": "npx skills add automatio-co/agent-skills --skill automatio-web-research",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-research",
+        "search",
+        "screenshots"
       ]
     }
   ]
