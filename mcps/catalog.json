@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 355,
+  "lastUpdated": "2026-12-30",
+  "totalServers": 356,
   "categories": [
     {
       "name": "Official Reference",
@@ -72,7 +72,7 @@
     },
     {
       "name": "Data Engineering",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Blockchain",
@@ -7447,6 +7447,29 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "lodge",
+      "name": "Lodge",
+      "category": "Data Engineering",
+      "github": "https://github.com/lodge-data/lodge",
+      "website": "https://lodgelabs.ai",
+      "stars": 20,
+      "description": "Self-hosted platform and MCP server that models company data as typed business objects for agents",
+      "install": "git clone https://github.com/lodge-data/lodge.git && cd lodge && docker compose -f docker-compose.core.yml up -d",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-30",
+      "tags": [
+        "ontology",
+        "data-platform",
+        "mcp",
+        "governance"
+      ],
+      "notes": "Core is Apache-2.0; backend/enterprise/ is under a separate commercial license and is not in the Community images. Submitted by the Lodge maintainer."
     }
   ]
 }
