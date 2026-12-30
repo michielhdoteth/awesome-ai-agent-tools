@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Marketing",
@@ -1900,6 +1900,23 @@
         "static-site",
         "publish",
         "deployment"
+      ]
+    },
+    {
+      "id": "depot-skills",
+      "name": "Depot Skills",
+      "source": "depot/skills",
+      "category": "DevOps",
+      "description": "Four skills for building Docker images, running GitHub Actions jobs, and debugging CI on Depot. Requires a Depot account.",
+      "install": "npx skills add depot/skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "docker",
+        "github-actions",
+        "ci-cd",
+        "container-builds"
       ]
     },
     {
