@@ -7456,10 +7456,10 @@
       "stars": 0,
       "description": "Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check.",
       "install": "claude mcp add --transport http ralegal https://mcp.ralegal.com.tr/mcp",
-      "license": "Proprietary hosted service",
+      "license": "MIT (plugin configuration and skills); hosted server source not public",
       "verified": false,
-      "source": "official-docs",
-      "sourceType": "official",
+      "source": "github",
+      "sourceType": "registry",
       "website": "https://ralegal.com.tr/tools/ai-assistant",
       "tags": [
         "legal",
@@ -7468,7 +7468,7 @@
         "remote",
         "read-only"
       ],
-      "notes": "Free Streamable HTTP endpoint with no sign-in or API key. The MIT license covers the plugin configuration and skills in the public repository; the hosted server is proprietary."
+      "notes": "Streamable HTTP endpoint with no sign-in or API key. Listed in the MCP Registry as tr.com.ralegal/ralegal."
     }
   ]
 }
