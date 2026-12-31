@@ -4,11 +4,11 @@
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
   "lastUpdated": "2026-12-25",
-  "totalPlugins": 72,
+  "totalPlugins": 73,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Codex",
