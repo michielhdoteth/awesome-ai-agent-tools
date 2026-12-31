@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 385,
+  "totalServers": 386,
   "categories": [
     {
       "name": "Official Reference",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Mobile",
@@ -8116,6 +8116,29 @@
         "non-custodial"
       ],
       "notes": "Published on the Official MCP Registry as io.github.adityawirawan002/sharp-polymarket and npm as @moni73/sharp-poly-cli. Zero runtime dependencies (Node.js >=20). All EIP-712 signing is local and dry-run by default; read-only tools require no API key or wallet. Submitted by the maintainer."
+    },
+    {
+      "id": "txguard",
+      "name": "TxGuard",
+      "category": "Blockchain",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Remote Streamable HTTP MCP server for pre-sign EVM (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC) and Solana transaction simulation, EIP-712 signature screening, and token honeypot/approval checks with EIP-191 signed verdicts. Core checks are free and keyless; full forensic and batch reports are paid per call in USDC on Base via x402.",
+      "install": "claude mcp add --transport http txguard https://txguard.aiutino-sfida.workers.dev/mcp",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "website": "https://txguard.aiutino-sfida.workers.dev",
+      "tags": [
+        "blockchain",
+        "web3",
+        "security",
+        "evm",
+        "solana",
+        "x402",
+        "remote-mcp"
+      ],
+      "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.txguard/txguard. Remote Streamable HTTP at https://txguard.aiutino-sfida.workers.dev/mcp (15+ tools, zero API key for free pre-sign checks; $0.01-$0.03 USDC on Base via x402 for full forensic/batch reports). Open-source MIT. Submitted by the author."
     }
   ]
 }
