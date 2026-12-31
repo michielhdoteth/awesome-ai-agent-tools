@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 408,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 409,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Design",
@@ -8647,6 +8647,29 @@
         "remote"
       ],
       "notes": "Needs a Warmr account; signs in with OAuth. The free plan covers 12 posts a month per network and includes the MCP server. Publishing a post or replying to a comment needs an explicit confirmation. The linked repository holds two skills and the plugin settings, not the server code. Published on the Official MCP Registry as ch.pt-pro/warmr. Submitted by the team that makes Warmr."
+    },
+    {
+      "id": "jev-perspective-video-safety-gate-mcp",
+      "name": "Perspective Migration & Video Safety Gate MCP",
+      "category": "Security",
+      "github": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+      "stars": 0,
+      "description": "Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server with deterministic pre-filtering and confidence-gated evaluation.",
+      "install": "git clone https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp.git && cd jev-perspective-video-safety-gate-mcp && npm install && node src/mcp_stdio.js",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-31",
+      "tags": [
+        "security",
+        "moderation",
+        "safety-gate",
+        "perspective-api",
+        "video-moderation",
+        "mcp"
+      ],
+      "notes": "Runs locally over stdio (JSON-RPC 2.0) with deterministic offline pre-filtering (zero LLM cost) and optional OpenAI-compatible or Gemini evaluation. Submitted by the maintainer."
     }
   ]
 }
