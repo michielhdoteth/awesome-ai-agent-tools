@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalServers": 366,
+  "lastUpdated": "2026-12-25",
+  "totalServers": 367,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Browser Automation",
@@ -7072,6 +7072,29 @@
       "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
     },
     {
+      "id": "warmr",
+      "name": "Warmr",
+      "category": "Marketing",
+      "github": "https://github.com/krug-mikhail/warmr-mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for Warmr: draft, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts, read the calendar and statistics, and answer Instagram comments.",
+      "install": "claude mcp add --transport http warmr https://warmr.pt-pro.ch/app/mcp",
+      "license": "Proprietary (hosted service)",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://warmr.pt-pro.ch/en/ai-assistant",
+      "tags": [
+        "social-media",
+        "scheduler",
+        "instagram",
+        "tiktok",
+        "remote"
+      ],
+      "notes": "Needs a Warmr account; signs in with OAuth. The free plan covers 12 posts a month per network and includes the MCP server. Publishing a post or replying to a comment needs an explicit confirmation. The linked repository holds two skills and the plugin settings, not the server code. Published on the Official MCP Registry as ch.pt-pro/warmr. Submitted by the team that makes Warmr."
+    },
+    {
       "id": "bulkpublish",
       "name": "BulkPublish",
       "category": "Marketing",
@@ -7095,27 +7118,27 @@
       "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     },
     {
-      "id": "warmr",
-      "name": "Warmr",
+      "id": "blazly",
+      "name": "Blazly",
       "category": "Marketing",
-      "github": "https://github.com/krug-mikhail/warmr-mcp",
+      "github": "https://github.com/Blazly/Blazly-cursor-plugin",
+      "website": "https://docs.blazly.ai/docs/blazly/mcp-tools",
       "stars": 0,
-      "description": "Hosted MCP server for Warmr: draft, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts, read the calendar and statistics, and answer Instagram comments.",
-      "install": "claude mcp add --transport http warmr https://warmr.pt-pro.ch/app/mcp",
-      "license": "Proprietary (hosted service)",
+      "description": "Hosted MCP server that gives Claude Code, Codex and Cursor Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility tracking, blog writing and publishing.",
+      "install": "Remote endpoint: https://app.blazly.ai/mcp (Streamable HTTP, Bearer API key)",
+      "license": "MIT",
       "remote": "streamable-http",
       "verified": false,
       "source": "github",
       "sourceType": "official",
-      "website": "https://warmr.pt-pro.ch/en/ai-assistant",
       "tags": [
-        "social-media",
-        "scheduler",
-        "instagram",
-        "tiktok",
+        "seo",
+        "geo",
+        "ai-visibility",
+        "marketing",
         "remote"
       ],
-      "notes": "Needs a Warmr account; signs in with OAuth. The free plan covers 12 posts a month per network and includes the MCP server. Publishing a post or replying to a comment needs an explicit confirmation. The linked repository holds two skills and the plugin settings, not the server code. Published on the Official MCP Registry as ch.pt-pro/warmr. Submitted by the team that makes Warmr."
+      "notes": "The Cursor plugin repository is MIT; the MCP server is Blazly's hosted service and needs a Blazly API key (Basic plan or above)."
     },
     {
       "id": "sealedin-mcp",
@@ -7709,6 +7732,26 @@
         "local"
       ],
       "notes": "Start the app first, then run `python -m proxy_workbench.mcp_status` over stdio. It talks only to 127.0.0.1 and is read-only by default; starting or cancelling a job needs a separate opt-in. A pip install does not update itself. The app contacts GitHub and public server lists; `PROXY_WORKBENCH_UPDATES=off` stops the daily update check."
+    },
+    {
+      "id": "portkey-admin-mcp",
+      "name": "Portkey Admin MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/CodesWhat/portkey-admin-mcp",
+      "stars": 6,
+      "description": "Manage Portkey prompts, configs, keys, analytics and governance",
+      "install": "npx -y portkey-admin-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "portkey",
+        "llmops",
+        "stdio"
+      ],
+      "notes": "Requires Node.js 24+ and a PORTKEY_API_KEY. Maintainer self-submission."
     }
   ]
 }
