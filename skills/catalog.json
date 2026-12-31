@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-31",
-  "totalSkills": 138,
+  "lastUpdated": "2026-12-26",
+  "totalSkills": 139,
   "categories": [
     {
       "name": "Development",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Design",
@@ -113,6 +113,12 @@
       "name": "Chrixtia/open-mograph",
       "url": "https://github.com/Chrixtia/open-mograph",
       "stars": 78,
+      "skillCount": 1
+    },
+    {
+      "name": "yfdcbigb/remotion-launch-kit",
+      "url": "https://github.com/yfdcbigb/remotion-launch-kit",
+      "stars": 0,
       "skillCount": 1
     }
   ],
@@ -2573,6 +2579,24 @@
         "html5",
         "steam",
         "indie-games"
+      ]
+    },
+    {
+      "id": "remotion-launch-kit",
+      "name": "remotion-launch-kit",
+      "source": "yfdcbigb/remotion-launch-kit",
+      "category": "Content",
+      "description": "JSON-driven Remotion 4 starter kit and SKILL.md that renders a 1280x720 SaaS launch teaser MP4 (+faststart, yuv420p, bt709) and poster JPG with a WCAG contrast guard.",
+      "install": "npx skills add yfdcbigb/remotion-launch-kit",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "remotion",
+        "launch-video",
+        "ffmpeg",
+        "video",
+        "saas"
       ]
     }
   ]
