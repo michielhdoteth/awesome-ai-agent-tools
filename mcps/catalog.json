@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-16",
-  "totalServers": 357,
+  "lastUpdated": "2026-12-22",
+  "totalServers": 361,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Search",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 37
+      "count": 39
     },
     {
       "name": "Data Engineering",
@@ -7489,6 +7489,95 @@
         "stdio"
       ],
       "notes": "Zero-dependency MIT Python 3.10+ stdio server (5 read-only tools + 2 confirmation-gated write tools) calling SeedTopic REST API. Maker self-submission. Docs: https://seedtopic.com/api-docs#mcp"
+    },
+    {
+      "id": "seonix",
+      "name": "Seonix",
+      "category": "Marketing",
+      "github": "https://github.com/seonix-ai/mcp",
+      "website": "https://seonix.ai/mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for SEO work on a website: site audit and fix plan, Search Console and GA4 data, keyword research, content plan, article scoring and publishing.",
+      "install": "claude mcp add --transport http seonix https://api.seonix.ai/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "seo",
+        "content",
+        "search-console",
+        "analytics",
+        "remote"
+      ],
+      "notes": "OAuth 2.1 sign-in with a Seonix account; the free plan works. The MIT license covers the client config and skills in the repo; the server itself is hosted and closed source. Some tools change the connected site or account. Maker self-submission."
+    },
+    {
+      "id": "switchboard-chat",
+      "name": "Switchboard",
+      "category": "Communication",
+      "github": "https://github.com/useswitchboard/switchboard",
+      "stars": 4,
+      "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+      "install": "Remote MCP: https://mcp.useswitchboard.chat/mcp",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "website": "https://useswitchboard.chat",
+      "tags": [
+        "telegram",
+        "whatsapp",
+        "messaging",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.useswitchboard.chat/mcp with OAuth sign-in; no local install. Official MCP Registry: chat.useswitchboard/switchboard-chat. Free. Maker self-submission."
+    },
+    {
+      "id": "autotouch-ai-mcp",
+      "name": "Autotouch AI MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "stars": 1,
+      "description": "Hosted OAuth remote MCP server for Autotouch AI B2B sales engagement: run Research Tables, 5-provider verified email and mobile enrichment, and multichannel sequences with human review before messages go out.",
+      "install": "Remote Streamable HTTP MCP endpoint at https://app.autotouch.ai/api/connected-apps/mcp (OAuth)",
+      "license": "Proprietary",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "sales",
+        "b2b",
+        "outbound",
+        "enrichment",
+        "crm",
+        "remote"
+      ],
+      "notes": "Hosted remote MCP endpoint at https://app.autotouch.ai/api/connected-apps/mcp with OAuth authentication. Connects AI assistants to Autotouch AI (https://www.autotouch.ai) for B2B lead enrichment, Research Tables, 2-way Attio/HubSpot CRM sync, and multichannel email/LinkedIn/dialer sequences."
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "category": "Finance",
+      "github": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+      "stars": 0,
+      "description": "Live crypto news ranked by market impact, with search, topics and an AI digest, via a free remote MCP server with no API key.",
+      "install": "Remote Streamable HTTP: https://www.mooncatcherwire.com/mcp (no key or account needed)",
+      "license": "Unknown",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "crypto",
+        "news",
+        "finance",
+        "remote",
+        "no-auth"
+      ],
+      "notes": "Read-only tools. Rate limits without an account: 30 requests a minute and 1,000 a day per IP. Setup: https://www.mooncatcherwire.com/agents/"
     }
   ]
 }
