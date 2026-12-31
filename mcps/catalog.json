@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-31",
-  "totalServers": 357,
+  "totalServers": 364,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Search",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Design",
@@ -60,15 +60,15 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 39
     },
     {
       "name": "Data Engineering",
@@ -7479,6 +7479,155 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "seedtopic-mcp",
+      "name": "SeedTopic MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "stars": 0,
+      "description": "Zero-dependency Python 3.10+ stdio MCP server for Reddit subreddit rule prechecks, order previews, and logged-out visibility verification.",
+      "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp@v0.1.0 seedtopic-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://seedtopic.com/en/home",
+      "tags": [
+        "reddit",
+        "community",
+        "marketing",
+        "python",
+        "stdio"
+      ],
+      "notes": "Zero-dependency MIT Python 3.10+ stdio server (5 read-only tools + 2 confirmation-gated write tools) calling SeedTopic REST API. Maker self-submission. Docs: https://seedtopic.com/api-docs#mcp"
+    },
+    {
+      "id": "seonix",
+      "name": "Seonix",
+      "category": "Marketing",
+      "github": "https://github.com/seonix-ai/mcp",
+      "website": "https://seonix.ai/mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for SEO work on a website: site audit and fix plan, Search Console and GA4 data, keyword research, content plan, article scoring and publishing.",
+      "install": "claude mcp add --transport http seonix https://api.seonix.ai/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "seo",
+        "content",
+        "search-console",
+        "analytics",
+        "remote"
+      ],
+      "notes": "OAuth 2.1 sign-in with a Seonix account; the free plan works. The MIT license covers the client config and skills in the repo; the server itself is hosted and closed source. Some tools change the connected site or account. Maker self-submission."
+    },
+    {
+      "id": "switchboard-chat",
+      "name": "Switchboard",
+      "category": "Communication",
+      "github": "https://github.com/useswitchboard/switchboard",
+      "stars": 4,
+      "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+      "install": "Remote MCP: https://mcp.useswitchboard.chat/mcp",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "website": "https://useswitchboard.chat",
+      "tags": [
+        "telegram",
+        "whatsapp",
+        "messaging",
+        "remote",
+        "oauth"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.useswitchboard.chat/mcp with OAuth sign-in; no local install. Official MCP Registry: chat.useswitchboard/switchboard-chat. Free. Maker self-submission."
+    },
+    {
+      "id": "autotouch-ai-mcp",
+      "name": "Autotouch AI MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "stars": 1,
+      "description": "Hosted OAuth remote MCP server for Autotouch AI B2B sales engagement: run Research Tables, 5-provider verified email and mobile enrichment, and multichannel sequences with human review before messages go out.",
+      "install": "Remote Streamable HTTP MCP endpoint at https://app.autotouch.ai/api/connected-apps/mcp (OAuth)",
+      "license": "Proprietary",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "sales",
+        "b2b",
+        "outbound",
+        "enrichment",
+        "crm",
+        "remote"
+      ],
+      "notes": "Hosted remote MCP endpoint at https://app.autotouch.ai/api/connected-apps/mcp with OAuth authentication. Connects AI assistants to Autotouch AI (https://www.autotouch.ai) for B2B lead enrichment, Research Tables, 2-way Attio/HubSpot CRM sync, and multichannel email/LinkedIn/dialer sequences."
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "category": "Finance",
+      "github": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+      "stars": 0,
+      "description": "Live crypto news ranked by market impact, with search, topics and an AI digest, via a free remote MCP server with no API key.",
+      "install": "Remote Streamable HTTP: https://www.mooncatcherwire.com/mcp (no key or account needed)",
+      "license": "Unknown",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "crypto",
+        "news",
+        "finance",
+        "remote",
+        "no-auth"
+      ],
+      "notes": "Read-only tools. Rate limits without an account: 30 requests a minute and 1,000 a day per IP. Setup: https://www.mooncatcherwire.com/agents/"
+    },
+    {
+      "id": "sophon-mcp",
+      "name": "Sophon MCP",
+      "category": "Security",
+      "github": "https://github.com/Sophon-LLC/sophon-mcp",
+      "website": "https://sophon-llc.github.io/",
+      "stars": 0,
+      "description": "Zero-dependency MIT MCP server (stdio + Streamable HTTP) for local PDF redaction/metadata leak auditing and querying 16 voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures.",
+      "install": "git clone https://github.com/Sophon-LLC/sophon-mcp && node sophon-mcp/src/index.mjs",
+      "transport": [
+        "stdio",
+        "streamable-http"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "openplacerules",
+      "name": "OpenPlaceRules",
+      "category": "Research & Data",
+      "github": "https://github.com/openplacerules/openplacerules.github.io",
+      "website": "https://openplacerules.org",
+      "stars": 1,
+      "description": "Looks up place rules for a location and activity (camera glasses, recording, AI capture, robots, drones) from an open registry of 900+ entries, mostly linked to official sources.",
+      "install": "npx -y github:openplacerules/openplacerules.github.io",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "place-rules",
+        "location",
+        "regulations",
+        "robots",
+        "drones",
+        "open-data",
+        "stdio"
+      ],
+      "notes": "Local stdio server, read-only, no API key. Also runs as docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0 (MCP Registry: org.openplacerules/mcp). Tools: check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Data ODbL-1.0. Information only, not legal advice. Maker self-submission."
     }
   ]
 }
