@@ -4,11 +4,11 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-31",
-  "totalSkills": 140,
+  "totalSkills": 142,
   "categories": [
     {
       "name": "Development",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Productivity",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Content",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Design",
@@ -113,12 +113,6 @@
       "name": "Chrixtia/open-mograph",
       "url": "https://github.com/Chrixtia/open-mograph",
       "stars": 78,
-      "skillCount": 1
-    },
-    {
-      "name": "yfdcbigb/remotion-launch-kit",
-      "url": "https://github.com/yfdcbigb/remotion-launch-kit",
-      "stars": 0,
       "skillCount": 1
     }
   ],
@@ -2597,6 +2591,39 @@
         "ffmpeg",
         "video",
         "saas"
+      ]
+    },
+    {
+      "id": "awesome-video",
+      "name": "Awesome Video",
+      "source": "awesome-video-skills/awesome-video-skills",
+      "category": "Content",
+      "description": "Makes finished MP4s from HTML and JavaScript on your machine with headless Chromium and FFmpeg. Each project installs playwright-core from npm; the optional voice-over downloads a local Kokoro speech model.",
+      "install": "npx skills add awesome-video-skills/awesome-video-skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "video",
+        "motion-graphics",
+        "ffmpeg",
+        "html",
+        "animation"
+      ]
+    },
+    {
+      "id": "agent-prompt-engineer",
+      "name": "Agent Prompt Engineer",
+      "source": "DattaDhebe/ape",
+      "category": "Development",
+      "description": "Turns rough requests into reusable prompt templates and checks for lost constraints.",
+      "install": "npx skills add DattaDhebe/ape --skill agent-prompt-engineer",
+      "license": "MIT",
+      "tags": [
+        "prompt-engineering",
+        "coding-agents",
+        "claude-code",
+        "codex"
       ]
     },
     {
