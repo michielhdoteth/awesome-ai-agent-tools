@@ -2556,6 +2556,24 @@
         "postgresql",
         "preflight"
       ]
+    },
+    {
+      "id": "ward-audit",
+      "name": "ward-audit",
+      "source": "whereisdw/ward",
+      "category": "Security",
+      "description": "Read-only session log audit skills for Claude Code and OpenAI Codex. Audits local logs for secret-file access, masked secret leaks, destructive shell commands, and outbound network calls using the local ward CLI (zero telemetry or network calls).",
+      "install": "npx skills add whereisdw/ward",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "security",
+        "audit",
+        "claude-code",
+        "codex",
+        "secrets"
+      ]
     }
   ]
 }
