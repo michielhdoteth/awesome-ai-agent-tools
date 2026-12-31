@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalServers": 373,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 375,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 30
+      "count": 31
     },
     {
       "name": "AI & Machine Learning",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 54
+      "count": 55
     },
     {
       "name": "Marketing",
@@ -135,6 +135,16 @@
     }
   ],
   "servers": [
+    {
+      "id": "altworthy",
+      "name": "Altworthy",
+      "category": "Research & Data",
+      "github": "https://github.com/robertkeus/altworthy-mcp",
+      "stars": 0,
+      "description": "Find alternatives to Big Tech apps and compare who owns them, pricing and licensing with dated sources. Ten lookup tools need no account. Submissions and corrections require OAuth.",
+      "install": "claude mcp add --transport http altworthy https://altworthy.com/mcp",
+      "license": "Proprietary"
+    },
     {
       "id": "easi-run",
       "name": "easi.run",
