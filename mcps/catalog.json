@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-31",
-  "totalServers": 393,
+  "totalServers": 394,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Research & Data",
@@ -8209,6 +8209,27 @@
       "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
     },
     {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "category": "Blockchain",
+      "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Compare swap routes, preview cross-chain USDC quotes and check transaction status by hash.",
+      "install": "claude mcp add --transport http bitpont https://www.bitpont.com/api/v1/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "tags": [
+        "usdc",
+        "bridges",
+        "swaps",
+        "transfers"
+      ],
+      "notes": "Public quote discovery works without a wallet or API key. Other operations can require authentication or wallet approval. Route fees can apply."
+    },
+    {
       "id": "motsell-vps-catalog-mcp",
       "name": "MOTSELL VPS Catalog MCP",
       "category": "Cloud Platforms",
@@ -8281,25 +8302,28 @@
       "notes": "Supports both hosted Streamable HTTP remote MCP at https://kieapi.com/mcp and local stdio via npx. Docs: https://kieapi.com/api-docs/mcp"
     },
     {
-      "id": "bitpont",
-      "name": "Bitpont",
-      "category": "Blockchain",
-      "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
-      "description": "Compare swap routes, preview cross-chain USDC quotes and check transaction status by hash.",
-      "install": "claude mcp add --transport http bitpont https://www.bitpont.com/api/v1/mcp",
-      "license": "Proprietary hosted service",
+      "id": "aikstockdata",
+      "name": "AI K-Stock Data (aikstockdata)",
+      "category": "Finance",
+      "github": "https://github.com/na77tech-creator/aikstockdata",
+      "stars": 6,
+      "description": "Remote MCP server for Korean listed equities (KOSPI, KOSDAQ, KONEX): T+1 settled closing prices, daily history, DART regulatory filings with minute-level receipt timestamps, and earnings from periodic filings.",
+      "install": "Remote MCP: https://mcp.aikstockdata.com/mcp (Registry: com.aikstockdata/mcp)",
+      "license": "MIT",
       "remote": "streamable-http",
       "verified": false,
-      "source": "official-docs",
+      "source": "github",
       "sourceType": "official",
-      "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "website": "https://aikstockdata.com/en/mcp",
+      "lastUpdated": "2026-12-31",
       "tags": [
-        "usdc",
-        "bridges",
-        "swaps",
-        "transfers"
+        "finance",
+        "korea",
+        "stocks",
+        "dart",
+        "remote"
       ],
-      "notes": "Public quote discovery works without a wallet or API key. Other operations can require authentication or wallet approval. Route fees can apply."
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.aikstockdata.com/mcp with 12 lookup tools and no sign-up or API key. Built on official Korean government feeds (FSC settled closes and DART filings); ETFs and live intraday quotes are not covered, and no recommendations are provided. Non-commercial use with attribution; commercial redistribution is not permitted. Operator self-submission (SB Co., Ltd.)."
     }
   ]
 }
