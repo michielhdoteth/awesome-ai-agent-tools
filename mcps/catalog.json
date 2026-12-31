@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalServers": 369,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 376,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 29
+      "count": 31
     },
     {
       "name": "AI & Machine Learning",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Design",
@@ -64,11 +64,11 @@
     },
     {
       "name": "Research & Data",
-      "count": 53
+      "count": 55
     },
     {
       "name": "Marketing",
-      "count": 40
+      "count": 42
     },
     {
       "name": "Data Engineering",
@@ -135,6 +135,16 @@
     }
   ],
   "servers": [
+    {
+      "id": "altworthy",
+      "name": "Altworthy",
+      "category": "Research & Data",
+      "github": "https://github.com/robertkeus/altworthy-mcp",
+      "stars": 0,
+      "description": "Find alternatives to Big Tech apps and compare who owns them, pricing and licensing with dated sources. Ten lookup tools need no account. Submissions and corrections require OAuth.",
+      "install": "claude mcp add --transport http altworthy https://altworthy.com/mcp",
+      "license": "Proprietary"
+    },
     {
       "id": "easi-run",
       "name": "easi.run",
@@ -6942,6 +6952,31 @@
       "notes": "Keyless hosted Streamable HTTP remote MCP server at https://api.hireoverseas.com/mcp (no API key required for search; OAuth at https://api.hireoverseas.com/mcp/app). Official MCP Registry: io.github.Hire-Overseas/hire-overseas-mcp. Website: https://www.hireoverseas.com"
     },
     {
+      "id": "openingsfirst",
+      "name": "OpeningsFirst",
+      "category": "Search",
+      "description": "Official remote MCP server for job search: lists open jobs read from employers' own career pages, mainly in the US and India, with the posting date and apply link, shows which US employers filed visa applications for a job title, and keeps a resume and tracked applications between chats.",
+      "github": "https://github.com/arpitpatel25/openingsfirst-mcp",
+      "stars": 0,
+      "install": "claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://openingsfirst.com/guides/best-mcp-servers-for-job-search",
+      "lastUpdated": "2026-12-23",
+      "tags": [
+        "jobs",
+        "job-search",
+        "career",
+        "resume",
+        "remote",
+        "official"
+      ],
+      "notes": "Remote Streamable HTTP at https://openingsfirst.com/mcp, OAuth sign-in with an OpeningsFirst account. One full application free, then a paid membership. It stores the resume, searches and applications you save; you can export or delete them. The MIT repo holds the client setup and Claude/Codex skills, not the service code."
+    },
+    {
       "id": "finedata-mcp",
       "name": "FineData MCP Server",
       "category": "Browser Automation",
@@ -7749,6 +7784,132 @@
         "remote",
         "mcp"
       ]
+    },
+    {
+      "id": "tokportal",
+      "name": "TokPortal",
+      "category": "Marketing",
+      "github": "https://github.com/tokportal/tokportal-mcp",
+      "website": "https://developers.tokportal.com/mcp",
+      "stars": 2,
+      "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+      "install": "claude mcp add --transport http tokportal https://app.tokportal.com/api/ext/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "tiktok",
+        "instagram",
+        "social-media",
+        "scheduling",
+        "analytics",
+        "remote"
+      ],
+      "notes": "Sign in with OAuth to connect your TokPortal workspace. Start by requesting a quote for one managed account in a specific country without placing an order. Managed accounts are paid services. For local stdio, use npx -y tokportal-mcp with TOKPORTAL_API_KEY. Submitted by TokPortal."
+    },
+    {
+      "id": "mirtung-b2b-intel-mcp",
+      "name": "Mirtung B2B & Research Intel MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/miltung/mirtung-b2b-intel-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for SEC EDGAR filings (Form D/10-K/13F), unified OpenAlex/arXiv/PubMed RAG papers, Eventbrite/Meetup events, Chrome Web Store Manifest V3 leads, and Hacker News.",
+      "install": "npx -y mirtung-b2b-intel-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "sec-edgar",
+        "arxiv",
+        "pubmed",
+        "openalex",
+        "rag",
+        "chrome-web-store",
+        "hacker-news",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (Apify provides a free $5/month tier with no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-b2b-intel-mcp)."
+    },
+    {
+      "id": "mirtung-growth-sales-mcp",
+      "name": "Mirtung Growth & Sales Intel MCP",
+      "category": "Marketing",
+      "github": "https://github.com/miltung/mirtung-growth-sales-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for Y Combinator startup & hiring signals, Greenhouse/Ashby/Lever ATS jobs, website contacts & tech stack enrichment, Shopify catalogs, and Apple App Store reviews.",
+      "install": "npx -y mirtung-growth-sales-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "y-combinator",
+        "ats-jobs",
+        "lead-enrichment",
+        "shopify",
+        "app-store",
+        "b2b-sales",
+        "gtm",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (free $5/month Apify tier, no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-growth-sales-mcp)."
+    },
+    {
+      "id": "mirtung-seo-media-mcp",
+      "name": "Mirtung SEO, Media & PR Outreach MCP",
+      "category": "Search",
+      "github": "https://github.com/miltung/mirtung-seo-media-mcp",
+      "stars": 0,
+      "description": "5-in-1 MIT stdio MCP server for DNS MX-verified podcast host emails, Google News URL decoding, Technical SEO & AI GEO (llms.txt) audits, Google/YouTube/Amazon autocomplete keywords, and bulk B2B email verification.",
+      "install": "npx -y mirtung-seo-media-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://apify.com/mirtung",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "seo",
+        "geo",
+        "llms-txt",
+        "google-news",
+        "podcast-emails",
+        "email-verifier",
+        "keywords",
+        "apify"
+      ],
+      "notes": "Requires APIFY_TOKEN environment variable (free $5/month Apify tier, no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-seo-media-mcp)."
+    },
+    {
+      "id": "treecreeper",
+      "name": "Treecreeper",
+      "category": "Security",
+      "github": "https://github.com/treecreeper-dev/check",
+      "stars": 0,
+      "description": "Hosted, read-only change history for public agent skills and MCP servers, with no sign-in",
+      "install": "claude mcp add --transport http treecreeper-record https://api.treecreeper.dev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://treecreeper.dev",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-30",
+      "tags": [
+        "security",
+        "supply-chain",
+        "agent-skills",
+        "mcp-security",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint; installing it runs nothing locally. Tools: search_record, skill_history, server_history. Reports recorded changes, not whether a component is safe. The MIT license covers the client in the repository; the record itself is a hosted service. The same repository also has a separate Claude Code plugin that adds a session-start check and a check before MCP calls; this entry does not install it. Submitted by the maker."
     }
   ]
 }
