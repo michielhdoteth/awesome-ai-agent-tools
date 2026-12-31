@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-31",
-  "totalServers": 375,
+  "lastUpdated": "2026-12-23",
+  "totalServers": 377,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Agent Orchestration",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Design",
@@ -7886,6 +7886,53 @@
         "apify"
       ],
       "notes": "Requires APIFY_TOKEN environment variable (free $5/month Apify tier, no credit card required). Published on npm (v1.0.1) and Official MCP Registry (io.github.miltung/mirtung-seo-media-mcp)."
+    },
+    {
+      "id": "treecreeper",
+      "name": "Treecreeper",
+      "category": "Security",
+      "github": "https://github.com/treecreeper-dev/check",
+      "stars": 0,
+      "description": "Hosted, read-only change history for public agent skills and MCP servers, with no sign-in",
+      "install": "claude mcp add --transport http treecreeper-record https://api.treecreeper.dev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://treecreeper.dev",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-30",
+      "tags": [
+        "security",
+        "supply-chain",
+        "agent-skills",
+        "mcp-security",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint; installing it runs nothing locally. Tools: search_record, skill_history, server_history. Reports recorded changes, not whether a component is safe. The MIT license covers the client in the repository; the record itself is a hosted service. The same repository also has a separate Claude Code plugin that adds a session-start check and a check before MCP calls; this entry does not install it. Submitted by the maker."
+    },
+    {
+      "id": "superaligned",
+      "name": "Superaligned",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/superaligned-to/superaligned",
+      "stars": 10,
+      "description": "Self-hosted memory shared by Claude Code, Codex, Cursor and other AI tools, with recall, save and correct tools.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/superaligned-to/superaligned/main/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://superaligned.to",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "memory",
+        "agent-memory",
+        "mcp",
+        "self-hosted",
+        "rust"
+      ],
+      "notes": "The installer adds the `superaligned` command, sets up a local database in ~/.superaligned and connects the AI tools it finds, which includes hooks that look up and save memories automatically. `superaligned service install` keeps the server and a background worker running. MCP is at http://127.0.0.1:8787/mcp or over stdio with `superaligned mcp`. Free and local by default, with an optional paid hosted version."
     }
   ]
 }
