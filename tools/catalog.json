@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalTools": 141,
+  "lastUpdated": "2026-12-23",
+  "totalTools": 142,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Agent Memory",
@@ -1594,6 +1594,16 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Needs Node 22.12 or newer. Runs on macOS and Linux; on Windows the sandbox needs WSL2. No npm install scripts, no account, no telemetry. The audit command reads files and writes a local report; it asks before it starts MCP servers or a model. The test command runs your hooks in a sandbox. The eval command uses your own claude CLI and subscription."
+    },
+    {
+      "id": "taskade-cli",
+      "name": "Taskade CLI",
+      "category": "AI Coding CLIs",
+      "description": "Connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server (OAuth sign-in with a Taskade account). plug lists the clients on the computer, and plug with a client name shows the change before it makes it. doctor shows why a connection fails.",
+      "url": "https://github.com/taskade/cli",
+      "crossPlatform": true,
+      "install": "npx @taskade/cli plug, then npx @taskade/cli plug codex (or claude-code, cursor, vscode)",
+      "license": "MIT"
     }
   ]
 }
