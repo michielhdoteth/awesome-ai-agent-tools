@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 385,
+  "lastUpdated": "2026-12-28",
+  "totalServers": 387,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Finance",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Mobile",
@@ -8139,6 +8139,56 @@
         "non-custodial"
       ],
       "notes": "Published on the Official MCP Registry as io.github.adityawirawan002/sharp-polymarket and npm as @moni73/sharp-poly-cli. Zero runtime dependencies (Node.js >=20). All EIP-712 signing is local and dry-run by default; read-only tools require no API key or wallet. Submitted by the maintainer."
+    },
+    {
+      "id": "txguard",
+      "name": "TxGuard",
+      "category": "Blockchain",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Remote Streamable HTTP MCP server for pre-sign EVM (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC) and Solana transaction simulation, EIP-712 signature screening, and token honeypot/approval checks with EIP-191 signed verdicts. Core checks are free and keyless; full forensic and batch reports are paid per call in USDC on Base via x402.",
+      "install": "claude mcp add --transport http txguard https://txguard.aiutino-sfida.workers.dev/mcp",
+      "verified": false,
+      "source": "official",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "website": "https://txguard.aiutino-sfida.workers.dev",
+      "tags": [
+        "blockchain",
+        "web3",
+        "security",
+        "evm",
+        "solana",
+        "x402",
+        "remote-mcp"
+      ],
+      "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.txguard/txguard. Remote Streamable HTTP at https://txguard.aiutino-sfida.workers.dev/mcp (15+ tools, zero API key for free pre-sign checks; $0.01-$0.03 USDC on Base via x402 for full forensic/batch reports). Open-source MIT. Submitted by the author."
+    },
+    {
+      "id": "chroma-audio-mcp",
+      "name": "Chroma Audio MCP",
+      "category": "Design",
+      "description": "MIT-licensed read-only remote Streamable HTTP MCP server and zero-dependency Node.js stdio bridge exposing 9 tools and 3 resources to search 25 native Windows VST3/VST2 plugins and 24 Universal macOS AU / 23 VST3 builds, recommend mixing chains, compare bundle quotes, and fetch published SHA-256 reference checksums.",
+      "github": "https://github.com/haidood/chroma-audio-mcp",
+      "stars": 0,
+      "install": "npx -y github:haidood/chroma-audio-mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://haidood.github.io/chroma-release/",
+      "lastUpdated": "2026-12-28",
+      "tags": [
+        "audio",
+        "music",
+        "vst3",
+        "au",
+        "plugins",
+        "dsp",
+        "remote-mcp",
+        "official"
+      ],
+      "notes": "Public read-only Streamable HTTP endpoint at https://chroma-cdn.chromaaudio.workers.dev/mcp with zero authentication required, plus zero-dependency Node.js stdio bridge in the MIT repo. Glama Grade A verified (https://glama.ai/mcp/servers/haidood/chroma-audio-mcp). Catalog covers 25 native Windows VST3/VST2 plugins and 24 Universal macOS AU / 23 VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok)."
     }
   ]
 }
