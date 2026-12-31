@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-31",
-  "totalServers": 376,
+  "lastUpdated": "2026-12-23",
+  "totalServers": 378,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Agent Orchestration",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Design",
@@ -7910,6 +7910,52 @@
         "remote"
       ],
       "notes": "Hosted Streamable HTTP endpoint; installing it runs nothing locally. Tools: search_record, skill_history, server_history. Reports recorded changes, not whether a component is safe. The MIT license covers the client in the repository; the record itself is a hosted service. The same repository also has a separate Claude Code plugin that adds a session-start check and a check before MCP calls; this entry does not install it. Submitted by the maker."
+    },
+    {
+      "id": "superaligned",
+      "name": "Superaligned",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/superaligned-to/superaligned",
+      "stars": 10,
+      "description": "Self-hosted memory shared by Claude Code, Codex, Cursor and other AI tools, with recall, save and correct tools.",
+      "install": "curl -fsSL https://raw.githubusercontent.com/superaligned-to/superaligned/main/install.sh | sh",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://superaligned.to",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "memory",
+        "agent-memory",
+        "mcp",
+        "self-hosted",
+        "rust"
+      ],
+      "notes": "The installer adds the `superaligned` command, sets up a local database in ~/.superaligned and connects the AI tools it finds, which includes hooks that look up and save memories automatically. `superaligned service install` keeps the server and a background worker running. MCP is at http://127.0.0.1:8787/mcp or over stdio with `superaligned mcp`. Free and local by default, with an optional paid hosted version."
+    },
+    {
+      "id": "litmiq-mcp-security-server",
+      "name": "Litmiq MCP Security Server",
+      "category": "Security",
+      "github": "https://github.com/litmiq/mcp-security-server",
+      "stars": 0,
+      "description": "Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade, scorecard links and Security Index lookups. No API key.",
+      "install": "claude mcp add --transport http litmiq https://litmiq.com/api/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://litmiq.com/mcp",
+      "lastUpdated": "2026-12-25",
+      "tags": [
+        "security",
+        "mcp-security",
+        "static-analysis",
+        "ai-agents",
+        "remote"
+      ]
     }
   ]
 }
