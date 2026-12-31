@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 388,
+  "totalServers": 391,
   "categories": [
     {
       "name": "Official Reference",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud Platforms",
-      "count": 8
+      "count": 9
     },
     {
       "name": "DevOps",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Research & Data",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Data Engineering",
@@ -8207,6 +8207,55 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
+    },
+    {
+      "id": "motsell-vps-catalog-mcp",
+      "name": "MOTSELL VPS Catalog MCP",
+      "category": "Cloud Platforms",
+      "github": "https://github.com/motsell/vps-catalog-mcp",
+      "stars": 0,
+      "description": "Read-only Go MCP server for filtering live MOTSELL VPS plans by CPU, RAM, disk, and 1/3/6/12-month rental terms from https://motsell.com/catalog.json.",
+      "install": "go install github.com/motsell/vps-catalog-mcp@v0.1.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-18",
+      "website": "https://motsell.com/en/vps-vds",
+      "tags": [
+        "vps",
+        "hosting",
+        "catalog",
+        "mcp",
+        "go",
+        "stdio"
+      ]
+    },
+    {
+      "id": "opengrid-mcp",
+      "name": "OpenGrid MCP",
+      "category": "Finance",
+      "github": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+      "website": "https://opengrid.us",
+      "stars": 0,
+      "description": "Hosted remote MCP server (52 tools) for OpenGrid, a non-custodial automated trading platform across virtually every chain and asset, with free paper trading and devnet paper leverage for AI agents",
+      "install": "claude mcp add --transport http opengrid https://mcp.opengrid.us/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "solana",
+        "trading",
+        "grid-bot",
+        "paper-trading",
+        "finance",
+        "remote",
+        "streamable-http"
+      ],
+      "notes": "Submitted on behalf of OpenGrid by its maintainer. Private keys stay in the user's own AWS Policy Signer."
     }
   ]
 }
