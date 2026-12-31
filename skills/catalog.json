@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalSkills": 140,
+  "lastUpdated": "2026-12-30",
+  "totalSkills": 141,
   "categories": [
     {
       "name": "Development",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Productivity",
@@ -2609,6 +2609,21 @@
         "ffmpeg",
         "html",
         "animation"
+      ]
+    },
+    {
+      "id": "agent-prompt-engineer",
+      "name": "Agent Prompt Engineer",
+      "source": "DattaDhebe/ape",
+      "category": "Development",
+      "description": "Turns rough requests into reusable prompt templates and checks for lost constraints.",
+      "install": "npx skills add DattaDhebe/ape --skill agent-prompt-engineer",
+      "license": "MIT",
+      "tags": [
+        "prompt-engineering",
+        "coding-agents",
+        "claude-code",
+        "codex"
       ]
     }
   ]
