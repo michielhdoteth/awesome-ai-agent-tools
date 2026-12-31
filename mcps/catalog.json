@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 361,
+  "totalServers": 363,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Design",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 50
+      "count": 51
     },
     {
       "name": "Marketing",
@@ -7578,6 +7578,46 @@
         "no-auth"
       ],
       "notes": "Read-only tools. Rate limits without an account: 30 requests a minute and 1,000 a day per IP. Setup: https://www.mooncatcherwire.com/agents/"
+    },
+    {
+      "id": "sophon-mcp",
+      "name": "Sophon MCP",
+      "category": "Security",
+      "github": "https://github.com/Sophon-LLC/sophon-mcp",
+      "website": "https://sophon-llc.github.io/",
+      "stars": 0,
+      "description": "Zero-dependency MIT MCP server (stdio + Streamable HTTP) for local PDF redaction/metadata leak auditing and querying 16 voice-agent benchmarks + 25 PDF/OOXML fidelity fixtures.",
+      "install": "git clone https://github.com/Sophon-LLC/sophon-mcp && node sophon-mcp/src/index.mjs",
+      "transport": [
+        "stdio",
+        "streamable-http"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "openplacerules",
+      "name": "OpenPlaceRules",
+      "category": "Research & Data",
+      "github": "https://github.com/openplacerules/openplacerules.github.io",
+      "website": "https://openplacerules.org",
+      "stars": 1,
+      "description": "Looks up place rules for a location and activity (camera glasses, recording, AI capture, robots, drones) from an open registry of 900+ entries, mostly linked to official sources.",
+      "install": "npx -y github:openplacerules/openplacerules.github.io",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "place-rules",
+        "location",
+        "regulations",
+        "robots",
+        "drones",
+        "open-data",
+        "stdio"
+      ],
+      "notes": "Local stdio server, read-only, no API key. Also runs as docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0 (MCP Registry: org.openplacerules/mcp). Tools: check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Data ODbL-1.0. Information only, not legal advice. Maker self-submission."
     }
   ]
 }
