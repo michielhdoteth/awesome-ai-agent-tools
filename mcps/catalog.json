@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 363,
+  "totalServers": 364,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Marketing",
@@ -7618,6 +7618,29 @@
         "stdio"
       ],
       "notes": "Local stdio server, read-only, no API key. Also runs as docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0 (MCP Registry: org.openplacerules/mcp). Tools: check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Data ODbL-1.0. Information only, not legal advice. Maker self-submission."
+    },
+    {
+      "id": "carsxe",
+      "name": "CarsXE MCP Server",
+      "category": "Research & Data",
+      "github": "https://github.com/carsxe/carsxe-mcp-server",
+      "website": "https://www.carsxe.com",
+      "stars": 1,
+      "description": "CarsXE MCP server for vehicle data: VIN decode, specs, market value, history, plate decode, recalls",
+      "install": "claude mcp add --transport http carsxe https://mcp.carsxe.com/mcp?source=awesome_ai_agent_tools",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "vehicle-data",
+        "vin",
+        "automotive",
+        "remote-mcp"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint https://mcp.carsxe.com/mcp with OAuth 2.1 or API key. Maker self-submission."
     }
   ]
 }
