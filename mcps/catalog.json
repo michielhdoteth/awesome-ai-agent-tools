@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 392,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 393,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Research & Data",
@@ -8279,6 +8279,30 @@
         "remote-mcp"
       ],
       "notes": "Supports both hosted Streamable HTTP remote MCP at https://kieapi.com/mcp and local stdio via npx. Docs: https://kieapi.com/api-docs/mcp"
+    },
+    {
+      "id": "aikstockdata",
+      "name": "AI K-Stock Data (aikstockdata)",
+      "category": "Finance",
+      "github": "https://github.com/na77tech-creator/aikstockdata",
+      "stars": 6,
+      "description": "Remote MCP server for Korean listed equities (KOSPI, KOSDAQ, KONEX): T+1 settled closing prices, daily history, DART regulatory filings with minute-level receipt timestamps, and earnings from periodic filings.",
+      "install": "Remote MCP: https://mcp.aikstockdata.com/mcp (Registry: com.aikstockdata/mcp)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://aikstockdata.com/en/mcp",
+      "lastUpdated": "2026-12-31",
+      "tags": [
+        "finance",
+        "korea",
+        "stocks",
+        "dart",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint at https://mcp.aikstockdata.com/mcp with 12 lookup tools and no sign-up or API key. Built on official Korean government feeds (FSC settled closes and DART filings); ETFs and live intraday quotes are not covered, and no recommendations are provided. Non-commercial use with attribution; commercial redistribution is not permitted. Operator self-submission (SB Co., Ltd.)."
     }
   ]
 }
