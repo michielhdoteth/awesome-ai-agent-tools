@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-31",
-  "totalServers": 399,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 400,
   "categories": [
     {
       "name": "Official Reference",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Communication",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Search",
@@ -8443,6 +8443,29 @@
         "remote"
       ],
       "notes": "Hosted Streamable HTTP MCP endpoint at https://api.appcanto.com/mcp using Personal Bearer token auth (act_...). Free ($0), Pro ($5.99/mo), and Max ($17.99/mo) USD plans. The MIT license in Younkyum/appcanto-mcp covers the public client configuration and documentation. Maker self-submission."
+    },
+    {
+      "id": "sophiie",
+      "name": "Sophiie",
+      "category": "Communication",
+      "stars": 0,
+      "description": "Hosted OAuth 2.1 remote MCP server for trade and service businesses to read business details, FAQs, services, leads, inquiries, and appointments, and manage leads.",
+      "install": "Remote MCP: https://api.sophiie.ai/mcp (Streamable HTTP, OAuth 2.1)",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "url": "https://docs.sophiie.ai/docs/guides/mcp",
+      "website": "https://docs.sophiie.ai/docs/guides/mcp",
+      "tags": [
+        "remote",
+        "oauth",
+        "communication",
+        "leads",
+        "appointments",
+        "service-businesses"
+      ],
+      "notes": "Requires a Sophiie account and OAuth 2.1 consent. Write tools: create_lead, update_lead, archive_inquiry."
     }
   ]
 }
