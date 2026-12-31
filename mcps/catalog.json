@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 405,
+  "lastUpdated": "2026-12-29",
+  "totalServers": 406,
   "categories": [
     {
       "name": "Official Reference",
@@ -40,7 +40,7 @@
     },
     {
       "name": "AI & Machine Learning",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Agent Orchestration",
@@ -8579,6 +8579,26 @@
         "no-api-key"
       ],
       "notes": "Pure Python >=3.10 stdlib with zero runtime pip dependencies. Supports stdio and Streamable HTTP (MCP 2025-03-26) with SSRF/DNS-rebinding IP pinning."
+    },
+    {
+      "id": "quotemem",
+      "name": "QuoteMem",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/QuoteMem/QuoteMem",
+      "stars": 90,
+      "description": "Search local agent memories and trace decisions to source quotes and earlier versions.",
+      "install": "npx -y --package=quotemem quotemem-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-29",
+      "tags": [
+        "agent-memory",
+        "stdio",
+        "provenance"
+      ],
+      "notes": "Run npx quotemem setup with Node.js 20.3+ and uv first. The local service sends relevant text to your model provider and needs a model key. It checks npm daily and switches to releases at least 24 hours old when idle. Turn updates off with npx quotemem settings set auto_update off."
     }
   ]
 }
