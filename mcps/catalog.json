@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalServers": 381,
+  "lastUpdated": "2026-12-23",
+  "totalServers": 382,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Data Engineering",
@@ -8026,6 +8026,29 @@
         "stdio"
       ],
       "notes": "Pure Python stdlib (zero third-party dependencies, no telemetry, no auto-update). Run locally over stdio (`python3 mcp_doctor.py mcp`) or CLI (`probe-stdio`, `audit-repo`) to benchmark handshake latency and audit MCP/Skill repositories."
+    },
+    {
+      "id": "linkedcamp",
+      "name": "LinkedCamp",
+      "category": "Marketing",
+      "github": "https://github.com/LinkedCamp/linkedcamp-mcp",
+      "website": "https://www.linkedcamp.com/mcp",
+      "stars": 1,
+      "description": "Hosted MCP server for LinkedCamp: build LinkedIn and email outreach campaigns, manage leads, read and reply to messages, and pull reports.",
+      "install": "claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "linkedin",
+        "email-outreach",
+        "sales",
+        "crm",
+        "remote"
+      ],
+      "notes": "Needs a paid LinkedCamp plan (Pro or Agency); no free plan. OAuth 2.1 or API key. 133 tools; destructive actions ask for confirmation. The MIT repo holds docs and client setup, not the service code. Maker self-submission."
     }
   ]
 }
