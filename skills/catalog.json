@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-29",
-  "totalSkills": 136,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 137,
   "categories": [
     {
       "name": "Development",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Productivity",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Security",
-      "count": 4
+      "count": 3
     }
   ],
   "sources": [
@@ -2524,21 +2524,37 @@
       ]
     },
     {
-      "id": "ward-audit",
-      "name": "ward-audit",
-      "source": "whereisdw/ward",
-      "category": "Security",
-      "description": "Read-only session log audit skills for Claude Code and OpenAI Codex. Audits local logs for secret-file access, masked secret leaks, destructive shell commands, and outbound network calls using the local ward CLI (zero telemetry or network calls).",
-      "install": "npx skills add whereisdw/ward",
+      "id": "ai-search-readiness",
+      "name": "AI Search Readiness",
+      "source": "verpeak/ai-search-json-ld-templates",
+      "category": "Marketing",
+      "description": "Agent skill (skills/ai-search-readiness/SKILL.md) and MIT starter templates for SaaS and Shopify Offer/Product JSON-LD, RFC 9309 robots.txt rules for 11 AI crawlers, /llms.txt, and /pricing.md HTTP audits.",
+      "install": "npx skills add verpeak/ai-search-json-ld-templates",
       "license": "MIT",
       "verified": false,
       "local": false,
       "tags": [
-        "security",
-        "audit",
-        "claude-code",
-        "codex",
-        "secrets"
+        "seo",
+        "geo",
+        "json-ld",
+        "robots-txt",
+        "llms-txt"
+      ]
+    },
+    {
+      "id": "compose-migration-preflight",
+      "name": "Compose Migration Preflight",
+      "source": "motsell/compose-migration-preflight",
+      "category": "Development",
+      "description": "Read-only Docker Compose migration preflight checklist comparing normalized configs, volume/network names, bind mounts, and health checks.",
+      "install": "npx skills add motsell/compose-migration-preflight",
+      "license": "MIT-0",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "postgresql",
+        "preflight"
       ]
     }
   ]
