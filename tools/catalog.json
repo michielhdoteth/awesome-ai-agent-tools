@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalTools": 140,
+  "lastUpdated": "2026-12-28",
+  "totalTools": 141,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 10
+      "count": 11
     },
     {
       "name": "AI APIs",
@@ -1579,6 +1579,21 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission by a CLAUDECLUB team member. Desktop setup client for Claude Code; sign in with your own Claude account."
+    },
+    {
+      "id": "testbud",
+      "name": "testbud",
+      "category": "Agent Training & Eval",
+      "description": "Like ESLint and Jest for a Claude Code setup: grades it, tests hooks, runs real-model evals.",
+      "url": "https://github.com/zernie/testbud",
+      "stars": 22,
+      "crossPlatform": true,
+      "install": "npm install -D testbud",
+      "website": "https://testbud.dev",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Maker self-submission. Needs Node 22.12 or newer. Runs on macOS and Linux; on Windows the sandbox needs WSL2. No npm install scripts, no account, no telemetry. The audit command reads files and writes a local report; it asks before it starts MCP servers or a model. The test command runs your hooks in a sandbox. The eval command uses your own claude CLI and subscription."
     }
   ]
 }
