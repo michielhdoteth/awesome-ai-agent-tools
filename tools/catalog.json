@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-24",
-  "totalTools": 132,
+  "totalTools": 135,
   "categories": [
     {
       "name": "Code Analysis",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Package Managers",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Docker & Containers",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 9
+      "count": 10
     },
     {
       "name": "AI APIs",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Media & Video",
@@ -969,11 +969,11 @@
       "id": "system-one-api",
       "name": "System One API",
       "category": "AI APIs",
-      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars\u22482).",
+      "description": "Unified multi-provider AI API for agents and apps. Open SDK @system-one-ai/core. Early-stage (GitHub stars≈2).",
       "url": "https://github.com/ziyu/system-one-sdk",
       "stars": 2,
       "crossPlatform": true,
-      "install": "npm install @system-one-ai/core \u2014 docs https://system-one.dev/en/api"
+      "install": "npm install @system-one-ai/core — docs https://system-one.dev/en/api"
     },
     {
       "id": "talavine-code",
@@ -1253,6 +1253,19 @@
       "website": "https://universal-agent-plugins.com/"
     },
     {
+      "id": "skillden",
+      "name": "skillden",
+      "category": "Package Managers",
+      "description": "Package manager for agent skills: discover, vet (security scanner), and install skills into Claude Code, Cursor, or generic agent dirs, with version constraints and project pinning.",
+      "url": "https://github.com/arynull/skillden",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install skillden",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
       "id": "browser-use-permission-layer",
       "name": "Browser use Permission Layer",
       "category": "Agent Security",
@@ -1427,6 +1440,19 @@
       "install": "cargo install claude-limit-saver"
     },
     {
+      "id": "txguard",
+      "name": "txguard",
+      "category": "Agent Security",
+      "description": "Flight recorder for AI agents: journals mutating tool calls outside the workspace, gates destructive shell forms with deterministic policy checks, and verified undo restores the before-state without clobbering later edits. Stdlib-only Python, no model calls, no telemetry.",
+      "url": "https://github.com/aniketatgithub/txguard",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install git+https://github.com/aniketatgithub/txguard",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official"
+    },
+    {
       "id": "trodden",
       "name": "Trodden",
       "category": "Code Analysis",
@@ -1470,6 +1496,17 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Desktop app for macOS (Apple Silicon); the Windows 10/11 build is an unsigned beta from GitHub Releases. Uses the agent CLIs you already have and their own logins; no telemetry. The app checks GitHub Releases every 2 hours, downloads updates in the background and installs them on restart. By default it also updates the agent CLIs twice a day (Settings > Agents turns that off). The iOS Simulator pane is macOS only; the optional iPhone/iPad companion app connects through an end-to-end encrypted relay."
+    },
+    {
+      "id": "neomundi-evidence-verify",
+      "name": "NeoMundi Evidence Verify",
+      "category": "Agent Training & Eval",
+      "description": "Verify AI measurement archives offline and use the exit code in CI.",
+      "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "pip install neomundi-evidence-verify",
+      "license": "Apache-2.0"
     },
     {
       "id": "voice-agent-benchmark-landscape",
