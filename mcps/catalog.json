@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 383,
+  "totalServers": 384,
   "categories": [
     {
       "name": "Official Reference",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud Platforms",
-      "count": 7
+      "count": 8
     },
     {
       "name": "DevOps",
@@ -8066,6 +8066,32 @@
         "servers",
         "billing"
       ]
+    },
+    {
+      "id": "uno-mcp",
+      "name": "Uno MCP",
+      "category": "Cloud Platforms",
+      "github": "https://github.com/bladerz01/uno-mcp",
+      "stars": 0,
+      "description": "Remote Streamable HTTP MCP server (OAuth 2.1) for Uno Firecracker microVM cloud computers, keyless air-gapped Instant Sandboxes, free static sites, Spark serverless functions, and Uno Drive storage.",
+      "install": "claude mcp add --transport http uno https://console.uno4.dev/api/v1/mcp",
+      "license": "Apache-2.0",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://uno.place/how-it-works/api-and-mcp/",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "cloud",
+        "sandboxes",
+        "firecracker",
+        "microvm",
+        "hosting",
+        "remote-mcp",
+        "oauth"
+      ],
+      "notes": "Remote Streamable HTTP endpoint at https://console.uno4.dev/api/v1/mcp (OAuth 2.1 + PKCE S256 + DCR + CIMD). Free tier includes 50 cloud hours/mo for Instant VMs, static sites, 10 GB storage, and 3 Sparks (no card). Persistent plans start from $5/mo ($10 in the Americas, hosted in the Netherlands with a clean US exit IP), + VAT. Keyless Instant Sandboxes also available via POST https://console.uno.place/api/v1/sandboxes with egress_policy: deny by default. The Apache-2.0 repo contains client configs, Claude Code plugin metadata, and setup docs, not the managed cloud backend."
     }
   ]
 }
