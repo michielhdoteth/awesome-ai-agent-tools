@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-31",
-  "totalServers": 394,
+  "totalServers": 395,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Design",
@@ -4818,7 +4818,7 @@
       "category": "Monitoring",
       "github": "https://github.com/12happyhq/12happy-mcp",
       "stars": 0,
-      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything.",
+      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything. A separate hosted server at https://mcp.12hpy.com/v1 checks any website from three locations, with no account or key.",
       "install": "claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp",
       "license": "MIT",
       "verified": false,
@@ -8324,6 +8324,31 @@
         "remote"
       ],
       "notes": "Hosted Streamable HTTP endpoint at https://mcp.aikstockdata.com/mcp with 12 lookup tools and no sign-up or API key. Built on official Korean government feeds (FSC settled closes and DART filings); ETFs and live intraday quotes are not covered, and no recommendations are provided. Non-commercial use with attribution; commercial redistribution is not permitted. Operator self-submission (SB Co., Ltd.)."
+    },
+    {
+      "id": "netapi",
+      "name": "NetAPI",
+      "category": "Security",
+      "description": "Hosted domain intelligence server: find domains registered in the last 1-7 days by keyword, check a domain or IP against phishing and attack lists, and read the popularity rank of a site or the abuse rate of a TLD or registrar.",
+      "github": "https://github.com/coderockers/netapi-mcp",
+      "stars": 1,
+      "install": "claude mcp add --transport http netapi https://mcp.netapi.com/mcp/public",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://netapi.com/help/mcp/",
+      "lastUpdated": "2026-12-27",
+      "tags": [
+        "domains",
+        "phishing",
+        "threat-intelligence",
+        "brand-monitoring",
+        "osint",
+        "remote-mcp"
+      ],
+      "notes": "Ten read-only tools answer without an account or key at the address above, 1,000 requests a day per IP for single lookups and less for list tools. https://mcp.netapi.com/mcp adds sign-in (OAuth or API token) with 50 domain and IP lookups a day on a free account. Download links for full lists need a paid plan. Names and IPs you query are sent to netapi.com. The MIT repository is the source of the MCP server, the data comes from the NetAPI API."
     }
   ]
 }
