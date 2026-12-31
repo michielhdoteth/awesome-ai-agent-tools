@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-22",
-  "totalServers": 363,
+  "totalServers": 365,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 51
+      "count": 53
     },
     {
       "name": "Marketing",
@@ -7618,6 +7618,53 @@
         "stdio"
       ],
       "notes": "Local stdio server, read-only, no API key. Also runs as docker run -i --rm ghcr.io/openplacerules/mcp:0.3.0 (MCP Registry: org.openplacerules/mcp). Tools: check_place_rules, search_place_rules, get_place_rule, validate_place_rules_file. Data ODbL-1.0. Information only, not legal advice. Maker self-submission."
+    },
+    {
+      "id": "carsxe",
+      "name": "CarsXE MCP Server",
+      "category": "Research & Data",
+      "github": "https://github.com/carsxe/carsxe-mcp-server",
+      "website": "https://www.carsxe.com",
+      "stars": 1,
+      "description": "CarsXE MCP server for vehicle data: VIN decode, specs, market value, history, plate decode, recalls",
+      "install": "claude mcp add --transport http carsxe https://mcp.carsxe.com/mcp?source=awesome_ai_agent_tools",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "vehicle-data",
+        "vin",
+        "automotive",
+        "remote-mcp"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint https://mcp.carsxe.com/mcp with OAuth 2.1 or API key. Maker self-submission."
+    },
+    {
+      "id": "exhibitview-legaltech-intelligence",
+      "name": "ExhibitView Legaltech Intelligence",
+      "category": "Research & Data",
+      "github": "https://github.com/exhibitview-net/legaltech-intelligence",
+      "stars": 0,
+      "description": "Search sourced legaltech funding rounds, acquisitions and legal conferences, with a source link on every record.",
+      "install": "claude mcp add --transport http exhibitview https://mcp.exhibitview.net/public/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://mcp.exhibitview.net/",
+      "lastUpdated": "2026-12-24",
+      "tags": [
+        "legaltech",
+        "legal",
+        "funding",
+        "acquisitions",
+        "conferences",
+        "remote"
+      ],
+      "notes": "Hosted read-only Streamable HTTP server at https://mcp.exhibitview.net/public/mcp with no account or API key. 7 read-only tools. Code MIT, data CC BY 4.0."
     }
   ]
 }
