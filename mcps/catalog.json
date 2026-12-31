@@ -7107,6 +7107,29 @@
       "notes": "Local stdio MCP server started with `reevesagents mcp` (npm `reevesagents`). Each CLI keeps its own login; reevesagents stores no API keys and proxies no model traffic."
     },
     {
+      "id": "supermacaw",
+      "name": "SuperMacaw",
+      "category": "Marketing",
+      "github": "https://github.com/heyalizaid/supermacaw-plugin",
+      "website": "https://supermacaw.com/docs/mcp",
+      "stars": 0,
+      "description": "Brand owners can trace partner referrals to sales, commissions and recorded payouts.",
+      "install": "claude mcp add --transport http supermacaw https://api.supermacaw.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "partnerships",
+        "referrals",
+        "commissions",
+        "marketing",
+        "analytics"
+      ],
+      "notes": "First-party submission. The MIT plugin connects to the proprietary hosted server over OAuth. Access to program data requires verified tracking and a live paid program. The owner approves proposed changes separately. Registry ID com.supermacaw/supermacaw."
+    },
+    {
       "id": "bulkpublish",
       "name": "BulkPublish",
       "category": "Marketing",
