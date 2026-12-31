@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 382,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 383,
   "categories": [
     {
       "name": "Official Reference",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Cloud Platforms",
-      "count": 6
+      "count": 7
     },
     {
       "name": "DevOps",
@@ -8049,6 +8049,23 @@
         "remote"
       ],
       "notes": "Needs a paid LinkedCamp plan (Pro or Agency); no free plan. OAuth 2.1 or API key. 133 tools; destructive actions ask for confirmation. The MIT repo holds docs and client setup, not the service code. Maker self-submission."
+    },
+    {
+      "id": "apidly",
+      "name": "Apidly MCP Server",
+      "category": "Cloud Platforms",
+      "github": "https://github.com/apidly-ltd/apidly-mcp",
+      "stars": 2,
+      "description": "Let AI assistants price, launch and manage GPU servers on Apidly. Read-only by default; writes need --allow-writes",
+      "install": "claude mcp add --env APIDLY_API_KEY=your-key --transport stdio apidly -- npx -y --allow-remote=root https://apidly.com/downloads/apidly-mcp.tgz --read-only",
+      "license": "Apache-2.0",
+      "verified": false,
+      "tags": [
+        "gpu",
+        "cloud",
+        "servers",
+        "billing"
+      ]
     }
   ]
 }
