@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 409,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 410,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Data Engineering",
@@ -8669,6 +8669,29 @@
         "remote"
       ],
       "notes": "Hosted endpoint with OAuth or an API key in the x-api-key header. The same tools run locally with uvx socialscrape-mcp, which is what the MIT license covers; the API behind both is a paid service with 100 free credits at sign-up. Tools only read, except create_monitor, delete_monitor and send_monitor_event, which act on monitors in the user's own account. Submitted by the developer."
+    },
+    {
+      "id": "lukaslabs-ecommerce-mcp",
+      "name": "Lukas Labs E-Commerce Risk & GEO MCP",
+      "category": "Marketing",
+      "github": "https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp",
+      "stars": 0,
+      "description": "Four deterministic e-commerce risk and AI-shopping GEO audit tools: EPA/FDA/FTC listing compliance, return photo C2PA/EXIF/DQT forensics, 3-way PO/invoice/BOL matching, and RFC 9309 AI crawler/UCP/JSON-LD readiness.",
+      "install": "npx -y github:oneguo-boop/lukaslabs-ecommerce-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://lukaslabs.top/playground",
+      "tags": [
+        "ecommerce",
+        "seo",
+        "geo",
+        "compliance",
+        "forensics",
+        "apify"
+      ],
+      "notes": "MIT stdio bridge forwarding to 4 hosted Pay-Per-Event Apify Actors (requires APIFY_TOKEN; Apify free tier includes $5/month credits, paid usage is $0.02-$0.05 per event). Free zero-signup client-side demo runs in browser RAM at https://lukaslabs.top/playground. Published on the Official MCP Registry as io.github.oneguo-boop/lukaslabs-ecommerce-mcp. Submitted by the developer."
     }
   ]
 }
