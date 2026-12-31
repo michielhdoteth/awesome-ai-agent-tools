@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalServers": 380,
+  "lastUpdated": "2026-12-23",
+  "totalServers": 382,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Browser Automation",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Data Engineering",
@@ -8002,6 +8002,53 @@
         "stdio"
       ],
       "notes": "Maker self-submission. Zero-dependency Node.js 18+ stdio server: no npm install, no API key, no login. It reads the public catalog JSON/GZIP files under https://dxstudio.dev/prompts/data/ and caches them in memory for 10 minutes. Tools: search_prompts, get_prompt, list_models, catalog_stats. Also published to the official MCP Registry as io.github.dxstudiobiz-oss/motionprompt-mcp v1.1.0 (MCPB bundle on GitHub Releases). Every tool result appends a short links object (gallery, $7 Top-50 PDF pack, sponsor page). Prompt and video rights stay with each original creator; check sourceUrl before reuse."
+    },
+    {
+      "id": "mcp-doctor",
+      "name": "MCP Doctor",
+      "category": "Developer Tools",
+      "github": "https://github.com/chaladshop/mcp-doctor",
+      "stars": 0,
+      "description": "Zero-dependency local stdio MCP server and Agent Skill health auditor, JSON-RPC 2.0 handshake latency benchmarker, and readiness checker.",
+      "install": "git clone https://github.com/chaladshop/mcp-doctor.git && python3 mcp-doctor/mcp_doctor.py mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.chaladshop.store",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "mcp",
+        "benchmark",
+        "audit",
+        "developer-tools",
+        "testing",
+        "stdio"
+      ],
+      "notes": "Pure Python stdlib (zero third-party dependencies, no telemetry, no auto-update). Run locally over stdio (`python3 mcp_doctor.py mcp`) or CLI (`probe-stdio`, `audit-repo`) to benchmark handshake latency and audit MCP/Skill repositories."
+    },
+    {
+      "id": "linkedcamp",
+      "name": "LinkedCamp",
+      "category": "Marketing",
+      "github": "https://github.com/LinkedCamp/linkedcamp-mcp",
+      "website": "https://www.linkedcamp.com/mcp",
+      "stars": 1,
+      "description": "Hosted MCP server for LinkedCamp: build LinkedIn and email outreach campaigns, manage leads, read and reply to messages, and pull reports.",
+      "install": "claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "linkedin",
+        "email-outreach",
+        "sales",
+        "crm",
+        "remote"
+      ],
+      "notes": "Needs a paid LinkedCamp plan (Pro or Agency); no free plan. OAuth 2.1 or API key. 133 tools; destructive actions ask for confirmation. The MIT repo holds docs and client setup, not the service code. Maker self-submission."
     }
   ]
 }
