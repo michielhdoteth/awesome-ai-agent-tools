@@ -7469,6 +7469,28 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "geo-seo-audit",
+      "name": "geo-seo-audit",
+      "category": "Marketing",
+      "github": "https://github.com/tlonaiagent-maker/geo-seo-audit",
+      "stars": 0,
+      "description": "Audit a URL for AI search readiness: AI crawler rules in robots.txt, JSON-LD, sitemap and llms.txt, and generate llms.txt.",
+      "install": "npx -y github:tlonaiagent-maker/geo-seo-audit --mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "community",
+      "website": "https://tlonaiagent-maker.github.io/geo-seo-audit/",
+      "tags": [
+        "seo",
+        "geo",
+        "llms-txt",
+        "robots-txt",
+        "stdio"
+      ],
+      "notes": "Plain HTTP fetches, no headless browser and no API key for single-URL audits. Installed from GitHub, not npm. Also ships a .mcpb bundle and is in the Official MCP Registry. An optional paid Pro bundle exists."
     }
   ]
 }
