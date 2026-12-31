@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 356,
+  "lastUpdated": "2026-12-22",
+  "totalServers": 358,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 38
     },
     {
       "name": "Data Engineering",
@@ -7492,6 +7492,50 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "seedtopic-mcp",
+      "name": "SeedTopic MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "stars": 0,
+      "description": "Zero-dependency Python 3.10+ stdio MCP server for Reddit subreddit rule prechecks, order previews, and logged-out visibility verification.",
+      "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp@v0.1.0 seedtopic-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://seedtopic.com/en/home",
+      "tags": [
+        "reddit",
+        "community",
+        "marketing",
+        "python",
+        "stdio"
+      ],
+      "notes": "Zero-dependency MIT Python 3.10+ stdio server (5 read-only tools + 2 confirmation-gated write tools) calling SeedTopic REST API. Maker self-submission. Docs: https://seedtopic.com/api-docs#mcp"
+    },
+    {
+      "id": "seonix",
+      "name": "Seonix",
+      "category": "Marketing",
+      "github": "https://github.com/seonix-ai/mcp",
+      "website": "https://seonix.ai/mcp",
+      "stars": 0,
+      "description": "Hosted MCP server for SEO work on a website: site audit and fix plan, Search Console and GA4 data, keyword research, content plan, article scoring and publishing.",
+      "install": "claude mcp add --transport http seonix https://api.seonix.ai/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-22",
+      "tags": [
+        "seo",
+        "content",
+        "search-console",
+        "analytics",
+        "remote"
+      ],
+      "notes": "OAuth 2.1 sign-in with a Seonix account; the free plan works. The MIT license covers the client config and skills in the repo; the server itself is hosted and closed source. Some tools change the connected site or account. Maker self-submission."
     }
   ]
 }
