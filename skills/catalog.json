@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-30",
-  "totalSkills": 141,
+  "lastUpdated": "2026-12-31",
+  "totalSkills": 142,
   "categories": [
     {
       "name": "Development",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Marketing",
@@ -745,6 +745,25 @@
         "optimization",
         "cost",
         "performance"
+      ]
+    },
+    {
+      "id": "reduce-ai-costs",
+      "name": "Reduce AI Costs",
+      "source": "cheaper-inference/reduce-ai-costs",
+      "sourceType": "official",
+      "category": "DevOps",
+      "description": "Checks LLM cost changes between revisions and compares usage with Cheaper Inference rates.",
+      "install": "npx skills add cheaper-inference/reduce-ai-costs --skill reduce-ai-costs",
+      "license": "MIT",
+      "stars": 90,
+      "verified": false,
+      "local": false,
+      "tags": [
+        "finops",
+        "llm",
+        "inference",
+        "cost-monitoring"
       ]
     },
     {
