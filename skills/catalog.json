@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalSkills": 130,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 135,
   "categories": [
     {
       "name": "Development",
-      "count": 36
+      "count": 38
     },
     {
       "name": "Productivity",
@@ -16,11 +16,11 @@
     },
     {
       "name": "Content",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Design",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Testing",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Marketing",
@@ -107,6 +107,12 @@
       "name": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "stars": 5716,
+      "skillCount": 1
+    },
+    {
+      "name": "Chrixtia/open-mograph",
+      "url": "https://github.com/Chrixtia/open-mograph",
+      "stars": 78,
       "skillCount": 1
     }
   ],
@@ -1897,6 +1903,23 @@
       ]
     },
     {
+      "id": "depot-skills",
+      "name": "Depot Skills",
+      "source": "depot/skills",
+      "category": "DevOps",
+      "description": "Four skills for building Docker images, running GitHub Actions jobs, and debugging CI on Depot. Requires a Depot account.",
+      "install": "npx skills add depot/skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "docker",
+        "github-actions",
+        "ci-cd",
+        "container-builds"
+      ]
+    },
+    {
       "id": "computefirst",
       "name": "ComputeFirst",
       "source": "321zz321/computefirst-skill",
@@ -2431,6 +2454,73 @@
         "motion",
         "components",
         "design"
+      ]
+    },
+    {
+      "id": "open-mograph",
+      "name": "open-mograph",
+      "source": "Chrixtia/open-mograph",
+      "category": "Content",
+      "description": "Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas.",
+      "install": "npx skills add Chrixtia/open-mograph",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video"
+      ]
+    },
+    {
+      "id": "spiral",
+      "name": "Spiral",
+      "source": "krautdawg/spiral-self-improvement-loops",
+      "category": "Development",
+      "description": "Ranks the self-improvement loops worth building in a code repo, or says none is.",
+      "install": "npx skills add krautdawg/spiral-self-improvement-loops",
+      "license": "MIT",
+      "tags": [
+        "self-improvement",
+        "feedback-loops",
+        "evals",
+        "code-analysis"
+      ]
+    },
+    {
+      "id": "dopedesign",
+      "name": "dopedesign",
+      "source": "cheesesocrates/dopedesign",
+      "category": "Design",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.",
+      "install": "npx skills add cheesesocrates/dopedesign",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-design",
+        "landing-page",
+        "frontend",
+        "motion",
+        "design"
+      ]
+    },
+    {
+      "id": "jarbird-cost-guard",
+      "name": "Jarbird Cost Guard",
+      "source": "elevenyellow/openrouter-vs-jarbird-live",
+      "category": "Development",
+      "description": "Read-only agent skill that compares live OpenRouter list prices with Jarbird relay prices, including cache-aware break-even and Zero Data Retention checks, using public GET endpoints only.",
+      "install": "npx skills add elevenyellow/openrouter-vs-jarbird-live --skill jarbird-cost-guard",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "cost",
+        "openrouter",
+        "llm-routing",
+        "pricing"
       ]
     }
   ]
