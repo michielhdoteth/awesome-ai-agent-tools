@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-22",
-  "totalServers": 402,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 405,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Finance",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 47
+      "count": 48
     },
     {
       "name": "Data Engineering",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Mobile",
@@ -8209,6 +8209,27 @@
       "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
     },
     {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "category": "Blockchain",
+      "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Compare swap routes, preview cross-chain USDC quotes and check transaction status by hash.",
+      "install": "claude mcp add --transport http bitpont https://www.bitpont.com/api/v1/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "tags": [
+        "usdc",
+        "bridges",
+        "swaps",
+        "transfers"
+      ],
+      "notes": "Public quote discovery works without a wallet or API key. Other operations can require authentication or wallet approval. Route fees can apply."
+    },
+    {
       "id": "motsell-vps-catalog-mcp",
       "name": "MOTSELL VPS Catalog MCP",
       "category": "Cloud Platforms",
@@ -8513,6 +8534,51 @@
         "remote"
       ],
       "notes": "Needs a Publora account; signs in with OAuth or an API key. The free Starter plan includes the MCP server (3 accounts, 15 posts a month); posting to X needs a paid plan. The linked repository is the official MCP server repo (MIT) with setup docs. Published on the Official MCP Registry as com.publora/mcp-server. Submitted by the Publora team."
+    },
+    {
+      "id": "apimaster-mcp",
+      "name": "APIMaster MCP",
+      "category": "Design",
+      "github": "https://github.com/apimaster-ai/apimaster-mcp",
+      "stars": 0,
+      "description": "Generate images and videos from an MCP client and retrieve pending jobs by task ID.",
+      "install": "claude mcp add --transport http apimaster https://apimaster.ai/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://apimaster.ai/mcp/setup",
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "remote"
+      ],
+      "notes": "The license applies to the local connector. The hosted server requires OAuth. Generation uses APIMaster balance."
+    },
+    {
+      "id": "geo-seo-mcp",
+      "name": "geo-seo-mcp",
+      "category": "Marketing",
+      "github": "https://github.com/R7lab/geo-seo-mcp",
+      "stars": 0,
+      "description": "Zero-API-key Python stdlib MCP server for AI search GEO/AEO audits, RFC 9309 AI crawler robots.txt checks, llms.txt compliance grading, and ready-to-deploy schema/robots/llms.txt patch generation.",
+      "install": "docker run -i --rm ghcr.io/r7lab/geo-seo-mcp:1.0.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github-repo",
+      "sourceType": "community",
+      "website": "https://r7ai.xyz/geo",
+      "tags": [
+        "seo",
+        "geo",
+        "aeo",
+        "llms-txt",
+        "robots-txt",
+        "python",
+        "read-only",
+        "no-api-key"
+      ],
+      "notes": "Pure Python >=3.10 stdlib with zero runtime pip dependencies. Supports stdio and Streamable HTTP (MCP 2025-03-26) with SSRF/DNS-rebinding IP pinning."
     }
   ]
 }
