@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-31",
-  "totalServers": 395,
+  "totalServers": 397,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 44
+      "count": 46
     },
     {
       "name": "Data Engineering",
@@ -4818,7 +4818,7 @@
       "category": "Monitoring",
       "github": "https://github.com/12happyhq/12happy-mcp",
       "stars": 0,
-      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything. A separate hosted server at https://mcp.12hpy.com/v1 checks any website from three locations, with no account or key.",
+      "description": "MCP server for 12happy uptime monitoring. Lists, creates, updates, pauses and resumes monitors, reads uptime reports and incidents, and starts maintenance windows; a key with only read scopes can't change anything.",
       "install": "claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp",
       "license": "MIT",
       "verified": false,
@@ -8349,6 +8349,50 @@
         "remote-mcp"
       ],
       "notes": "Ten read-only tools answer without an account or key at the address above, 1,000 requests a day per IP for single lookups and less for list tools. https://mcp.netapi.com/mcp adds sign-in (OAuth or API token) with 50 domain and IP lookups a day on a free account. Download links for full lists need a paid plan. Names and IPs you query are sent to netapi.com. The MIT repository is the source of the MCP server, the data comes from the NetAPI API."
+    },
+    {
+      "id": "stepthrough-ai-tools-directory",
+      "name": "Stepthrough AI Tools Directory",
+      "category": "Marketing",
+      "github": "https://github.com/rbreen983/stepthrough-mcp",
+      "website": "https://ynteractive.com/content/ai-tools/submit-api",
+      "stars": 0,
+      "description": "Submit an AI tool to a free directory listing (with a dry run), check its status, list categories, and find free launch directories.",
+      "install": "claude mcp add --transport http stepthrough https://ynteractive.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "directory",
+        "launch",
+        "marketing",
+        "remote"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. Rate-limited per IP. Submissions are checked before listing. Listed in the official MCP Registry. Maker self-submission."
+    },
+    {
+      "id": "stepthrough-saas-directory",
+      "name": "Stepthrough SaaS Directory",
+      "category": "Marketing",
+      "github": "https://github.com/rbreen983/stepthrough-saas-mcp",
+      "website": "https://ynteractive.com/content/saas/submit",
+      "stars": 0,
+      "description": "Submit a SaaS product to a free directory listing (with a dry run), check its status, and list categories.",
+      "install": "claude mcp add --transport http stepthrough-saas https://ynteractive.com/saas/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "directory",
+        "saas",
+        "marketing",
+        "remote"
+      ],
+      "notes": "Free Streamable HTTP endpoint with no account or API key. Rate-limited per IP. Submissions are checked before listing. Listed in the official MCP Registry. Maker self-submission."
     }
   ]
 }
