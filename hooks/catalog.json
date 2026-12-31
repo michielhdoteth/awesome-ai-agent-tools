@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "totalHooks": 28,
-    "lastUpdated": "2026-11-03",
+    "totalHooks": 29,
+    "lastUpdated": "2026-12-27",
     "sources": [
       "https://github.com/karanb192/claude-code-hooks",
       "https://github.com/rohitg00/awesome-claude-code-toolkit",
@@ -10,7 +10,7 @@
     "categories": [
       {
         "name": "Security",
-        "count": 6
+        "count": 7
       },
       {
         "name": "Automation",
@@ -612,6 +612,31 @@
       "lastUpdated": "2026-12-07",
       "github": "https://github.com/TariqDev43/claude-code-skills-lite",
       "notes": "Runs git add -A, commits, rebases with --autostash and pushes after every reply, so anything in the working tree is committed, including untracked files. Keep .env and credential files gitignored before installing it."
+    },
+    {
+      "id": "agent-guardrails-lite",
+      "name": "agent-guardrails-lite",
+      "category": "Security",
+      "description": "Three bash PreToolUse hooks that block destructive rm -rf and disk commands, reading or editing secret files such as .env and key files, and commits or pushes on main/master; installer merges them into settings and can uninstall",
+      "eventType": "PreToolUse",
+      "matcher": "Bash|Read|Grep|Edit|Write|MultiEdit|NotebookEdit",
+      "script": "hooks/guard-destructive.sh, hooks/guard-secrets.sh, hooks/guard-git.sh",
+      "language": "bash",
+      "stars": 0,
+      "tags": [
+        "security",
+        "safety",
+        "destructive-commands",
+        "secrets",
+        "git",
+        "codex",
+        "cursor"
+      ],
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-27",
+      "github": "https://github.com/Nonina-Studios/agent-guardrails-lite",
+      "notes": "Also installs for OpenAI Codex and Cursor. Pattern-based: it reads the command text, so it is a guardrail, not a sandbox. Needs bash, and jq or python3 at runtime."
     }
   ]
 }
