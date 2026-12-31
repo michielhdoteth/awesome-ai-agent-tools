@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 409,
+  "totalServers": 410,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Design",
@@ -8669,6 +8669,22 @@
         "remote"
       ],
       "notes": "Hosted endpoint with OAuth or an API key in the x-api-key header. The same tools run locally with uvx socialscrape-mcp, which is what the MIT license covers; the API behind both is a paid service with 100 free credits at sign-up. Tools only read, except create_monitor, delete_monitor and send_monitor_event, which act on monitors in the user's own account. Submitted by the developer."
+    },
+    {
+      "id": "liveapisec",
+      "name": "LiveAPISec",
+      "category": "Security",
+      "github": "https://github.com/LiveApiSec/liveapisec-mcp",
+      "stars": 0,
+      "description": "API security scanning MCP server: projects, scans, findings, CI verdict, compliance mapping and certificates for AI agents. Read-only by default; write tools require scope and opt-in; Developer plan is free (read-only).",
+      "install": "uvx --from liveapisec-mcp liveapisec-mcp (remote: https://api.liveapisec.com/mcp)",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "api",
+        "scanner",
+        "compliance"
+      ]
     }
   ]
 }
