@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 388,
+  "totalServers": 389,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Browser Automation",
@@ -8184,6 +8184,28 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
+    },
+    {
+      "id": "suzhe-ai-pricing-mcp",
+      "name": "SuZhe AI Pricing MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/suzhe-ai/ai-pricing-mcp",
+      "stars": 0,
+      "description": "Zero-auth read-only MCP server comparing live LLM API token rates (>272K context cliffs, Anthropic prompt-cache breakevens), subscription tiers, 15-min uptime, and 28 error codes.",
+      "install": "claude mcp add --transport http suzhe-ai-pricing https://suzhe.ai/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://suzhe.ai/en/mcp-config-generator",
+      "tags": [
+        "llm-pricing",
+        "token-cost",
+        "error-codes",
+        "remote-mcp"
+      ],
+      "notes": "Published on the Official MCP Registry as io.github.suzhe-ai/ai-pricing-mcp and merged in public-apis/public-apis#10672. Free zero-auth read-only Streamable HTTP endpoint (https://suzhe.ai/mcp) plus local stdio via PyPI (uvx suzhe-ai-pricing). MIT code / CC BY 4.0 data."
     }
   ]
 }
