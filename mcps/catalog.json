@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 384,
+  "totalServers": 385,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Research & Data",
@@ -8115,6 +8115,30 @@
         "oauth"
       ],
       "notes": "Remote Streamable HTTP endpoint at https://console.uno4.dev/api/v1/mcp (OAuth 2.1 + PKCE S256 + DCR + CIMD). Free tier includes 50 cloud hours/mo for Instant VMs, static sites, 10 GB storage, and 3 Sparks (no card). Persistent plans start from $5/mo ($10 in the Americas, hosted in the Netherlands with a clean US exit IP), + VAT. Keyless Instant Sandboxes also available via POST https://console.uno.place/api/v1/sandboxes with egress_policy: deny by default. The Apache-2.0 repo contains client configs, Claude Code plugin metadata, and setup docs, not the managed cloud backend."
+    },
+    {
+      "id": "sharp-poly-cli",
+      "name": "Sharp Polymarket MCP",
+      "category": "Finance",
+      "github": "https://github.com/adityawirawan002/sharp-poly-cli",
+      "stars": 0,
+      "description": "Zero-dependency Node.js CLI and 11-tool stdio MCP server for Polymarket CLOB V2 whale print scanning, wallet mirror/convergence clusters, 89-market Polymarket Perps funding and OI tracking, UMA OracleWatch disputes, orderbook VWAP/EV/Kelly sizing, and non-custodial local EIP-712 order routing (dry-run by default).",
+      "install": "npx -y @moni73/sharp-poly-cli mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-26",
+      "tags": [
+        "polymarket",
+        "prediction-markets",
+        "finance",
+        "perps",
+        "stdio",
+        "cli",
+        "non-custodial"
+      ],
+      "notes": "Published on the Official MCP Registry as io.github.adityawirawan002/sharp-polymarket and npm as @moni73/sharp-poly-cli. Zero runtime dependencies (Node.js >=20). All EIP-712 signing is local and dry-run by default; read-only tools require no API key or wallet. Submitted by the maintainer."
     }
   ]
 }
