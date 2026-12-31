@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalTools": 136,
+  "lastUpdated": "2026-12-27",
+  "totalTools": 137,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -1529,6 +1529,16 @@
       "stars": 4,
       "crossPlatform": true,
       "install": "See the Quick Start section in the GitHub README (one command per platform)"
+    },
+    {
+      "id": "mixai",
+      "name": "MixAI",
+      "category": "AI APIs",
+      "description": "Paid gateway for agents using multiple model families. The public catalog lists supported request formats and rates by routing group.",
+      "url": "https://imixai.xyz/",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "Set the OpenAI-compatible base URL to https://imixai.xyz/v1 and use a MixAI API key and a model ID from https://imixai.xyz/pricing"
     }
   ]
 }
