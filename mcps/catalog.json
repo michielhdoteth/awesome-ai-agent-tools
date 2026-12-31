@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-23",
-  "totalServers": 378,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 379,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Design",
@@ -7954,6 +7954,27 @@
         "mcp-security",
         "static-analysis",
         "ai-agents",
+        "remote"
+      ]
+    },
+    {
+      "id": "quorumproof-mcp",
+      "name": "QuorumProof MCP",
+      "category": "Security",
+      "url": "https://quorumproof.com/docs/",
+      "website": "https://quorumproof.com/docs/",
+      "stars": 0,
+      "description": "Free read-only Streamable HTTP MCP server for DMARC/SPF DNS checks and C#/SQL rounding tests",
+      "install": "Remote MCP (Streamable HTTP): https://quorumproof.com/mcp (Registry: com.quorumproof/quorumproof-mcp)",
+      "license": "Proprietary",
+      "verified": false,
+      "sourceType": "official",
+      "tags": [
+        "security",
+        "dns",
+        "dmarc",
+        "spf",
+        "sql",
         "remote"
       ]
     }
