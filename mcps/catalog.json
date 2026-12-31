@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 356,
+  "lastUpdated": "2026-12-16",
+  "totalServers": 357,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Data Engineering",
@@ -7469,6 +7469,26 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "seedtopic-mcp",
+      "name": "SeedTopic MCP",
+      "category": "Marketing",
+      "github": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "stars": 0,
+      "description": "Zero-dependency Python 3.10+ stdio MCP server for Reddit subreddit rule prechecks, order previews, and logged-out visibility verification.",
+      "install": "uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp@v0.1.0 seedtopic-mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://seedtopic.com/en/home",
+      "tags": [
+        "reddit",
+        "community",
+        "marketing",
+        "python",
+        "stdio"
+      ],
+      "notes": "Zero-dependency MIT Python 3.10+ stdio server (5 read-only tools + 2 confirmation-gated write tools) calling SeedTopic REST API. Maker self-submission. Docs: https://seedtopic.com/api-docs#mcp"
     }
   ]
 }
