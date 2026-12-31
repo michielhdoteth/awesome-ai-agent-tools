@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 391,
+  "totalServers": 392,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 31
+      "count": 32
     },
     {
       "name": "AI & Machine Learning",
@@ -8256,6 +8256,29 @@
         "streamable-http"
       ],
       "notes": "Submitted on behalf of OpenGrid by its maintainer. Private keys stay in the user's own AWS Policy Signer."
+    },
+    {
+      "id": "spideydata-mcp",
+      "name": "SpideyData MCP Server",
+      "category": "Search",
+      "github": "https://github.com/spideydata/spideydata-mcp",
+      "stars": 1,
+      "description": "Remote and local MCP server for structured Google SERP, Google Maps, Amazon, Reddit, YouTube, and web scraping data",
+      "install": "npx -y @spideydata/mcp-server",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "tags": [
+        "search",
+        "serp",
+        "web-scraping",
+        "seo",
+        "mcp",
+        "remote-mcp"
+      ],
+      "notes": "Supports both hosted Streamable HTTP remote MCP at https://kieapi.com/mcp and local stdio via npx. Docs: https://kieapi.com/api-docs/mcp"
     }
   ]
 }
