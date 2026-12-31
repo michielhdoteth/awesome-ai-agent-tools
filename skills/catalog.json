@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalSkills": 132,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 140,
   "categories": [
     {
       "name": "Development",
-      "count": 37
+      "count": 40
     },
     {
       "name": "Productivity",
@@ -16,11 +16,11 @@
     },
     {
       "name": "Content",
-      "count": 16
+      "count": 18
     },
     {
       "name": "Design",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Testing",
@@ -28,11 +28,11 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -1903,6 +1903,23 @@
       ]
     },
     {
+      "id": "depot-skills",
+      "name": "Depot Skills",
+      "source": "depot/skills",
+      "category": "DevOps",
+      "description": "Four skills for building Docker images, running GitHub Actions jobs, and debugging CI on Depot. Requires a Depot account.",
+      "install": "npx skills add depot/skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "docker",
+        "github-actions",
+        "ci-cd",
+        "container-builds"
+      ]
+    },
+    {
       "id": "computefirst",
       "name": "ComputeFirst",
       "source": "321zz321/computefirst-skill",
@@ -2469,6 +2486,129 @@
         "feedback-loops",
         "evals",
         "code-analysis"
+      ]
+    },
+    {
+      "id": "dopedesign",
+      "name": "dopedesign",
+      "source": "cheesesocrates/dopedesign",
+      "category": "Design",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.",
+      "install": "npx skills add cheesesocrates/dopedesign",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-design",
+        "landing-page",
+        "frontend",
+        "motion",
+        "design"
+      ]
+    },
+    {
+      "id": "jarbird-cost-guard",
+      "name": "Jarbird Cost Guard",
+      "source": "elevenyellow/openrouter-vs-jarbird-live",
+      "category": "Development",
+      "description": "Read-only agent skill that compares live OpenRouter list prices with Jarbird relay prices, including cache-aware break-even and Zero Data Retention checks, using public GET endpoints only.",
+      "install": "npx skills add elevenyellow/openrouter-vs-jarbird-live --skill jarbird-cost-guard",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "cost",
+        "openrouter",
+        "llm-routing",
+        "pricing"
+      ]
+    },
+    {
+      "id": "ai-search-readiness",
+      "name": "AI Search Readiness",
+      "source": "verpeak/ai-search-json-ld-templates",
+      "category": "Marketing",
+      "description": "Agent skill (skills/ai-search-readiness/SKILL.md) and MIT starter templates for SaaS and Shopify Offer/Product JSON-LD, RFC 9309 robots.txt rules for 11 AI crawlers, /llms.txt, and /pricing.md HTTP audits.",
+      "install": "npx skills add verpeak/ai-search-json-ld-templates",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "seo",
+        "geo",
+        "json-ld",
+        "robots-txt",
+        "llms-txt"
+      ]
+    },
+    {
+      "id": "compose-migration-preflight",
+      "name": "Compose Migration Preflight",
+      "source": "motsell/compose-migration-preflight",
+      "category": "Development",
+      "description": "Read-only Docker Compose migration preflight checklist comparing normalized configs, volume/network names, bind mounts, and health checks.",
+      "install": "npx skills add motsell/compose-migration-preflight",
+      "license": "MIT-0",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "postgresql",
+        "preflight"
+      ]
+    },
+    {
+      "id": "vibe-game-publishing",
+      "name": "Vibe Game Publishing",
+      "source": "LumioGames/vibe-game-publishing",
+      "category": "Development",
+      "description": "20-platform game publishing skill (Steam, itch.io, Poki, WeChat) backed by wiki.lumio.games.",
+      "install": "npx skills add LumioGames/vibe-game-publishing",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "gamedev",
+        "publishing",
+        "html5",
+        "steam",
+        "indie-games"
+      ]
+    },
+    {
+      "id": "remotion-launch-kit",
+      "name": "remotion-launch-kit",
+      "source": "yfdcbigb/remotion-launch-kit",
+      "category": "Content",
+      "description": "JSON-driven Remotion 4 starter kit and SKILL.md that renders a 1280x720 SaaS launch teaser MP4 (+faststart, yuv420p, bt709) and poster JPG with a WCAG contrast guard.",
+      "install": "npx skills add yfdcbigb/remotion-launch-kit",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "remotion",
+        "launch-video",
+        "ffmpeg",
+        "video",
+        "saas"
+      ]
+    },
+    {
+      "id": "awesome-video",
+      "name": "Awesome Video",
+      "source": "awesome-video-skills/awesome-video-skills",
+      "category": "Content",
+      "description": "Makes finished MP4s from HTML and JavaScript on your machine with headless Chromium and FFmpeg. Each project installs playwright-core from npm; the optional voice-over downloads a local Kokoro speech model.",
+      "install": "npx skills add awesome-video-skills/awesome-video-skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "video",
+        "motion-graphics",
+        "ffmpeg",
+        "html",
+        "animation"
       ]
     }
   ]
