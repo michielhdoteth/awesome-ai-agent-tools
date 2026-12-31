@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 397,
+  "totalServers": 398,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 55
+      "count": 56
     },
     {
       "name": "Marketing",
@@ -8395,6 +8395,30 @@
         "remote"
       ],
       "notes": "Remote Streamable HTTP endpoint https://raisekit.co/api/mcp with OAuth sign-in to the founder's own RaiseKit account. The plugin repository is ISC; the hosted service is not open source. Drafts to investors wait for the founder's approval; nothing is sent automatically. Maker self-submission."
+    },
+    {
+      "id": "dataroute-mcp",
+      "name": "DataRoute",
+      "category": "Research & Data",
+      "github": "https://github.com/dataroute-dev/dataroute-mcp",
+      "stars": 0,
+      "description": "Unified public data API gateway and Streamable HTTP MCP hub for social, sites, web, and SERP.",
+      "install": "claude mcp add --transport http dataroute https://dataroute.dev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "website": "https://dataroute.dev",
+      "tags": [
+        "public-data",
+        "social",
+        "web-capture",
+        "serp",
+        "streamable-http",
+        "remote-mcp"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint https://dataroute.dev/mcp (Bearer API key; $0.10 cardless starter credit, HTTP 200-only USD billing) plus MIT-licensed local stdio bridge and agent skills. Docs: https://dataroute.dev/mcp-docs"
     }
   ]
 }
