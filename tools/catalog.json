@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalTools": 134,
+  "lastUpdated": "2026-12-27",
+  "totalTools": 137,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Agent Memory",
@@ -56,11 +56,11 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 9
+      "count": 10
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -1507,6 +1507,38 @@
       "crossPlatform": true,
       "install": "pip install neomundi-evidence-verify",
       "license": "Apache-2.0"
+    },
+    {
+      "id": "voice-agent-benchmark-landscape",
+      "name": "Voice Agent Benchmark Landscape",
+      "category": "Agent Training & Eval",
+      "description": "MIT/CC0 source-audited catalog and zero-dependency Node CLI validator of 16 public voice-agent, ASR, diarization, and spoken tool-use benchmarks (Zenodo DOI 10.5281/zenodo.25570051).",
+      "url": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
+      "website": "https://sophon-llc.github.io/voice-agent-benchmark-landscape/",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/Sophon-LLC/voice-agent-benchmark-landscape && node scripts/validate-catalog.mjs",
+      "license": "MIT"
+    },
+    {
+      "id": "agent-onboard",
+      "name": "agent-onboard",
+      "category": "AI Coding CLIs",
+      "description": "One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux. No WSL, admin rights, or preinstalled Node.js; bring your own API key. MIT, no telemetry.",
+      "url": "https://github.com/dingjiai/agent-onboard",
+      "stars": 4,
+      "crossPlatform": true,
+      "install": "See the Quick Start section in the GitHub README (one command per platform)"
+    },
+    {
+      "id": "mixai",
+      "name": "MixAI",
+      "category": "AI APIs",
+      "description": "Paid gateway for agents using multiple model families. The public catalog lists supported request formats and rates by routing group.",
+      "url": "https://imixai.xyz/",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "Set the OpenAI-compatible base URL to https://imixai.xyz/v1 and use a MixAI API key and a model ID from https://imixai.xyz/pricing"
     }
   ]
 }
