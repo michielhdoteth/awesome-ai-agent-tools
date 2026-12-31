@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 396,
+  "totalServers": 397,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Research & Data",
@@ -8372,6 +8372,29 @@
         "remote"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. Rate-limited per IP. Submissions are checked before listing. Listed in the official MCP Registry. Maker self-submission."
+    },
+    {
+      "id": "raisekit-find-investors",
+      "name": "RaiseKit: Find Investors",
+      "category": "Finance",
+      "github": "https://github.com/pareen/raisekit-claude-plugin",
+      "website": "https://raisekit.co/mcp",
+      "stars": 0,
+      "description": "Fundraising CRM for founders raising investment: find and match investors, keep the fundraising pipeline current, prep investor meetings, and draft follow-ups the founder approves.",
+      "install": "claude mcp add --transport http raisekit https://raisekit.co/api/mcp",
+      "license": "ISC",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "tags": [
+        "fundraising",
+        "crm",
+        "investors",
+        "oauth",
+        "remote"
+      ],
+      "notes": "Remote Streamable HTTP endpoint https://raisekit.co/api/mcp with OAuth sign-in to the founder's own RaiseKit account. The plugin repository is ISC; the hosted service is not open source. Drafts to investors wait for the founder's approval; nothing is sent automatically. Maker self-submission."
     }
   ]
 }
