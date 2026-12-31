@@ -4,7 +4,7 @@
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
   "lastUpdated": "2026-12-26",
-  "totalTools": 142,
+  "totalTools": 143,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Agent Memory",
@@ -1605,6 +1605,17 @@
       "crossPlatform": true,
       "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
       "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
+    },
+    {
+      "id": "orchbee",
+      "name": "Orchbee",
+      "category": "AI Coding CLIs",
+      "description": "Desktop app, terminal UI and CLI that runs the coding agents you already use, such as Claude Code, Codex and Antigravity CLI, side by side: see which one waits for you, and let one agent start others and wait for them.",
+      "url": "https://github.com/i-need-token/orchbee",
+      "stars": 87,
+      "crossPlatform": true,
+      "install": "Installers for Windows, macOS and Linux at https://orchbee.com",
+      "notes": "MIT licensed. No account, no telemetry."
     }
   ]
 }
