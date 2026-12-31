@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-30",
-  "totalServers": 367,
+  "totalServers": 370,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Browser Automation",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Finance",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Data Engineering",
@@ -829,6 +829,27 @@
         "privacy",
         "web"
       ]
+    },
+    {
+      "id": "thejobsapi",
+      "name": "The Jobs API",
+      "category": "Search",
+      "github": "https://github.com/thejobsapi/mcp-server",
+      "stars": 0,
+      "description": "Search job postings by title, city and work arrangement, with city autocomplete and country statistics.",
+      "install": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thejobsapi.com/docs/mcp",
+      "tags": [
+        "job-search",
+        "careers",
+        "employment",
+        "stdio"
+      ],
+      "notes": "The daily US sample includes 500 postings without credentials. Full search, job details and country statistics require THEJOBSAPI_KEY and use the account allowance."
     },
     {
       "id": "tavily",
@@ -7095,6 +7116,29 @@
       "notes": "Free plan available. Sign in with a BulkPublish API key from app.bulkpublish.com/developer. The repo also has 38 agent skills and the local npm package @bulkpublish/mcp-server. Maker self-submission."
     },
     {
+      "id": "blazly",
+      "name": "Blazly",
+      "category": "Marketing",
+      "github": "https://github.com/Blazly/Blazly-cursor-plugin",
+      "website": "https://docs.blazly.ai/docs/blazly/mcp-tools",
+      "stars": 0,
+      "description": "Hosted MCP server that gives Claude Code, Codex and Cursor Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility tracking, blog writing and publishing.",
+      "install": "Remote endpoint: https://app.blazly.ai/mcp (Streamable HTTP, Bearer API key)",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "seo",
+        "geo",
+        "ai-visibility",
+        "marketing",
+        "remote"
+      ],
+      "notes": "The Cursor plugin repository is MIT; the MCP server is Blazly's hosted service and needs a Blazly API key (Basic plan or above)."
+    },
+    {
       "id": "sealedin-mcp",
       "name": "SealedIn MCP",
       "category": "AI & Machine Learning",
@@ -7688,25 +7732,44 @@
       "notes": "Start the app first, then run `python -m proxy_workbench.mcp_status` over stdio. It talks only to 127.0.0.1 and is read-only by default; starting or cancelling a job needs a separate opt-in. A pip install does not update itself. The app contacts GitHub and public server lists; `PROXY_WORKBENCH_UPDATES=off` stops the daily update check."
     },
     {
-      "id": "thejobsapi",
-      "name": "The Jobs API",
-      "category": "Search",
-      "github": "https://github.com/thejobsapi/mcp-server",
-      "stars": 0,
-      "description": "Search job postings by title, city and work arrangement, with city autocomplete and country statistics.",
-      "install": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "id": "portkey-admin-mcp",
+      "name": "Portkey Admin MCP",
+      "category": "Developer Tools",
+      "github": "https://github.com/CodesWhat/portkey-admin-mcp",
+      "stars": 6,
+      "description": "Manage Portkey prompts, configs, keys, analytics and governance",
+      "install": "npx -y portkey-admin-mcp",
       "license": "MIT",
       "verified": false,
       "source": "github",
-      "sourceType": "official",
-      "website": "https://thejobsapi.com/docs/mcp",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-24",
       "tags": [
-        "job-search",
-        "careers",
-        "employment",
+        "portkey",
+        "llmops",
         "stdio"
       ],
-      "notes": "The daily US sample includes 500 postings without credentials. Full search, job details and country statistics require THEJOBSAPI_KEY and use the account allowance."
+      "notes": "Requires Node.js 24+ and a PORTKEY_API_KEY. Maintainer self-submission."
+    },
+    {
+      "id": "veida-ai",
+      "name": "Veida AI MCP",
+      "category": "Design",
+      "github": "https://github.com/Kirandai/veida-mcp-bridge",
+      "website": "https://veida.ai/",
+      "stars": 0,
+      "description": "Unlimited free AI image generator. Remote Streamable HTTP MCP server for 14-model image generation and 4K photo editing (GPT Image 2.6, Nano Banana 3, Seedream 5.5)",
+      "install": "claude mcp add --transport http veida https://veida.ai/api/mcp",
+      "license": "MIT",
+      "verified": false,
+      "tags": [
+        "image-generation",
+        "photo-editing",
+        "design",
+        "ai-image",
+        "remote",
+        "mcp"
+      ]
     }
   ]
 }
