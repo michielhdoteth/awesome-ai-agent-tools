@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-28",
-  "totalServers": 403,
+  "totalServers": 404,
   "categories": [
     {
       "name": "Official Reference",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Mobile",
@@ -8207,6 +8207,27 @@
         "remote-mcp"
       ],
       "notes": "Published on the Official MCP Registry as dev.workers.aiutino-sfida.swaprail/swaprail (v0.2.0). Remote Streamable HTTP endpoint at https://swaprail.aiutino-sfida.workers.dev/mcp with zero API keys; 0.15% on-chain swap fee applies only when a swap executes. Maintainer submission."
+    },
+    {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "category": "Blockchain",
+      "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Compare swap routes, preview cross-chain USDC quotes and check transaction status by hash.",
+      "install": "claude mcp add --transport http bitpont https://www.bitpont.com/api/v1/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "tags": [
+        "usdc",
+        "bridges",
+        "swaps",
+        "transfers"
+      ],
+      "notes": "Public quote discovery works without a wallet or API key. Other operations can require authentication or wallet approval. Route fees can apply."
     },
     {
       "id": "motsell-vps-catalog-mcp",
