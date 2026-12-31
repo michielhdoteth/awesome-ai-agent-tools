@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalSkills": 135,
+  "lastUpdated": "2026-12-31",
+  "totalSkills": 138,
   "categories": [
     {
       "name": "Development",
-      "count": 38
+      "count": 40
     },
     {
       "name": "Productivity",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -2521,6 +2521,58 @@
         "openrouter",
         "llm-routing",
         "pricing"
+      ]
+    },
+    {
+      "id": "ai-search-readiness",
+      "name": "AI Search Readiness",
+      "source": "verpeak/ai-search-json-ld-templates",
+      "category": "Marketing",
+      "description": "Agent skill (skills/ai-search-readiness/SKILL.md) and MIT starter templates for SaaS and Shopify Offer/Product JSON-LD, RFC 9309 robots.txt rules for 11 AI crawlers, /llms.txt, and /pricing.md HTTP audits.",
+      "install": "npx skills add verpeak/ai-search-json-ld-templates",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "seo",
+        "geo",
+        "json-ld",
+        "robots-txt",
+        "llms-txt"
+      ]
+    },
+    {
+      "id": "compose-migration-preflight",
+      "name": "Compose Migration Preflight",
+      "source": "motsell/compose-migration-preflight",
+      "category": "Development",
+      "description": "Read-only Docker Compose migration preflight checklist comparing normalized configs, volume/network names, bind mounts, and health checks.",
+      "install": "npx skills add motsell/compose-migration-preflight",
+      "license": "MIT-0",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "postgresql",
+        "preflight"
+      ]
+    },
+    {
+      "id": "vibe-game-publishing",
+      "name": "Vibe Game Publishing",
+      "source": "LumioGames/vibe-game-publishing",
+      "category": "Development",
+      "description": "20-platform game publishing skill (Steam, itch.io, Poki, WeChat) backed by wiki.lumio.games.",
+      "install": "npx skills add LumioGames/vibe-game-publishing",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "gamedev",
+        "publishing",
+        "html5",
+        "steam",
+        "indie-games"
       ]
     }
   ]
