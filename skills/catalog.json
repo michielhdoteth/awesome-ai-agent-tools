@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-30",
-  "totalSkills": 136,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 137,
   "categories": [
     {
       "name": "Development",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Productivity",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Marketing",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Data",
@@ -1188,7 +1188,7 @@
     },
     {
       "id": "iuliandita-skills",
-      "name": "Iulian Dit\u0103 Skills",
+      "name": "Iulian Dită Skills",
       "source": "iuliandita/skills",
       "category": "DevOps",
       "installs": 2,
@@ -2539,6 +2539,22 @@
         "json-ld",
         "robots-txt",
         "llms-txt"
+      ]
+    },
+    {
+      "id": "compose-migration-preflight",
+      "name": "Compose Migration Preflight",
+      "source": "motsell/compose-migration-preflight",
+      "category": "Development",
+      "description": "Read-only Docker Compose migration preflight checklist comparing normalized configs, volume/network names, bind mounts, and health checks.",
+      "install": "npx skills add motsell/compose-migration-preflight",
+      "license": "MIT-0",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "postgresql",
+        "preflight"
       ]
     }
   ]
