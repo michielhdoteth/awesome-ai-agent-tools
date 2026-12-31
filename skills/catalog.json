@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalSkills": 139,
+  "lastUpdated": "2026-12-31",
+  "totalSkills": 140,
   "categories": [
     {
       "name": "Development",
@@ -28,7 +28,7 @@
     },
     {
       "name": "DevOps",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Marketing",
@@ -2597,6 +2597,24 @@
         "ffmpeg",
         "video",
         "saas"
+      ]
+    },
+    {
+      "id": "jops-for-jenkins",
+      "name": "JOps for Jenkins",
+      "source": "PerrinYong/jops-for-jenkins",
+      "category": "DevOps",
+      "description": "Agent-first Skill, Plugin, and zero-dependency Go CLI (jops) that lets coding agents set up Jenkins CI/CD, run builds, diagnose failures, and verify delivery with minimal steps and tokens while preserving full Jenkins depth.",
+      "install": "npx skills add PerrinYong/jops-for-jenkins",
+      "license": "Apache-2.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "jenkins",
+        "ci-cd",
+        "devops",
+        "go-cli",
+        "release-engineering"
       ]
     }
   ]
