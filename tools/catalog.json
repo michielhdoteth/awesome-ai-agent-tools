@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-24",
-  "totalTools": 135,
+  "lastUpdated": "2026-12-28",
+  "totalTools": 141,
   "categories": [
     {
       "name": "Code Analysis",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Docker & Containers",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Cloud & DevOps",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 29
+      "count": 32
     },
     {
       "name": "Agent Memory",
@@ -56,11 +56,11 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 10
+      "count": 11
     },
     {
       "name": "AI APIs",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Agent Security",
@@ -1519,6 +1519,81 @@
       "crossPlatform": true,
       "install": "git clone https://github.com/Sophon-LLC/voice-agent-benchmark-landscape && node scripts/validate-catalog.mjs",
       "license": "MIT"
+    },
+    {
+      "id": "agent-onboard",
+      "name": "agent-onboard",
+      "category": "AI Coding CLIs",
+      "description": "One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux. No WSL, admin rights, or preinstalled Node.js; bring your own API key. MIT, no telemetry.",
+      "url": "https://github.com/dingjiai/agent-onboard",
+      "stars": 4,
+      "crossPlatform": true,
+      "install": "See the Quick Start section in the GitHub README (one command per platform)"
+    },
+    {
+      "id": "mixai",
+      "name": "MixAI",
+      "category": "AI APIs",
+      "description": "Paid gateway for agents using multiple model families. The public catalog lists supported request formats and rates by routing group.",
+      "url": "https://imixai.xyz/",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "Set the OpenAI-compatible base URL to https://imixai.xyz/v1 and use a MixAI API key and a model ID from https://imixai.xyz/pricing"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "AI Coding CLIs",
+      "description": "Open-source (Apache-2.0) team and community chat workspace connecting local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with zero model markup.",
+      "url": "https://github.com/alookai/alook",
+      "stars": 1703,
+      "crossPlatform": true,
+      "install": "npm i -g @alook/cli",
+      "website": "https://alook.ai",
+      "source": "github",
+      "sourceType": "official",
+      "license": "Apache-2.0",
+      "notes": "Open-source (Apache-2.0) team and community IM workspace with cross-platform desktop (macOS, Windows, Linux), iOS/Android, and web apps. Connects local Claude Code, Codex, OpenCode, Cursor, Antigravity, Grok, Pi, Copilot, and Qoder agents via @alook/daemon with zero token markup and local privacy filters."
+    },
+    {
+      "id": "motsell-compose-check",
+      "name": "MOTSELL Compose Check",
+      "category": "Docker & Containers",
+      "description": "Offline Docker Compose migration checklist and source/destination comparison for normalized JSON configurations. No telemetry.",
+      "url": "https://github.com/motsell/compose-check",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "npx -y @motsell/compose-check --help",
+      "license": "MIT"
+    },
+    {
+      "id": "claude-kk",
+      "name": "claude-kk",
+      "category": "AI Coding CLIs",
+      "description": "One-click desktop setup client for Claude Code: installs prerequisites, writes a working configuration, and lets you sign in and start building without manual environment setup. MIT licensed.",
+      "url": "https://github.com/kk43994/claude-kk",
+      "stars": 0,
+      "crossPlatform": false,
+      "install": "Download the desktop client from the project page",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Maker self-submission by a CLAUDECLUB team member. Desktop setup client for Claude Code; sign in with your own Claude account."
+    },
+    {
+      "id": "testbud",
+      "name": "testbud",
+      "category": "Agent Training & Eval",
+      "description": "Like ESLint and Jest for a Claude Code setup: grades it, tests hooks, runs real-model evals.",
+      "url": "https://github.com/zernie/testbud",
+      "stars": 22,
+      "crossPlatform": true,
+      "install": "npm install -D testbud",
+      "website": "https://testbud.dev",
+      "source": "github",
+      "sourceType": "official",
+      "license": "MIT",
+      "notes": "Maker self-submission. Needs Node 22.12 or newer. Runs on macOS and Linux; on Windows the sandbox needs WSL2. No npm install scripts, no account, no telemetry. The audit command reads files and writes a local report; it asks before it starts MCP servers or a model. The test command runs your hooks in a sandbox. The eval command uses your own claude CLI and subscription."
     }
   ]
 }
