@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-12-24",
-  "totalPlugins": 71,
+  "lastUpdated": "2026-12-31",
+  "totalPlugins": 72,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Codex",
@@ -971,6 +971,18 @@
       "websiteUrl": "https://github.com/RUBRIC2013/FewerOC",
       "installCommand": "opencode plugin add feweroc",
       "license": "Proprietary"
+    },
+    {
+      "id": "breaking-changes-check",
+      "name": "Claude Code Breaking Changes",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": 0,
+      "installs": null,
+      "description": "Claude Code plugin that checks breaking changes, removed flags, and changed defaults since your installed version using a curated changelog JSON feed.",
+      "websiteUrl": "https://github.com/whereisdw/claude-code-breaking-changes",
+      "installCommand": "claude plugin marketplace add whereisdw/claude-code-breaking-changes && claude plugin install breaking-changes-check@late-edition",
+      "license": "MIT"
     }
   ]
 }
