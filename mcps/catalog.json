@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 397,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 399,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,11 +60,11 @@
     },
     {
       "name": "Finance",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Research & Data",
-      "count": 55
+      "count": 56
     },
     {
       "name": "Marketing",
@@ -8395,6 +8395,54 @@
         "remote"
       ],
       "notes": "Remote Streamable HTTP endpoint https://raisekit.co/api/mcp with OAuth sign-in to the founder's own RaiseKit account. The plugin repository is ISC; the hosted service is not open source. Drafts to investors wait for the founder's approval; nothing is sent automatically. Maker self-submission."
+    },
+    {
+      "id": "dataroute-mcp",
+      "name": "DataRoute",
+      "category": "Research & Data",
+      "github": "https://github.com/dataroute-dev/dataroute-mcp",
+      "stars": 0,
+      "description": "Unified public data API gateway and Streamable HTTP MCP hub for social, sites, web, and SERP.",
+      "install": "claude mcp add --transport http dataroute https://dataroute.dev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2026-12-27",
+      "website": "https://dataroute.dev",
+      "tags": [
+        "public-data",
+        "social",
+        "web-capture",
+        "serp",
+        "streamable-http",
+        "remote-mcp"
+      ],
+      "notes": "Hosted Streamable HTTP endpoint https://dataroute.dev/mcp (Bearer API key; $0.10 cardless starter credit, HTTP 200-only USD billing) plus MIT-licensed local stdio bridge and agent skills. Docs: https://dataroute.dev/mcp-docs"
+    },
+    {
+      "id": "appcanto",
+      "name": "Appcanto",
+      "category": "Finance",
+      "github": "https://github.com/Younkyum/appcanto-mcp",
+      "stars": 0,
+      "description": "Query unified mobile app revenue, downloads, and payouts across App Store Connect, Google Play, AdMob, AdSense, and GA4 through 21 tools (12 read-only Finance and 9 Admin).",
+      "install": "claude mcp add --transport http appcanto https://api.appcanto.com/mcp --header \"Authorization: Bearer act_YOUR_TOKEN\"",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://appcanto.com/en",
+      "tags": [
+        "app-store-connect",
+        "google-play",
+        "admob",
+        "adsense",
+        "ga4",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP MCP endpoint at https://api.appcanto.com/mcp using Personal Bearer token auth (act_...). Free ($0), Pro ($5.99/mo), and Max ($17.99/mo) USD plans. The MIT license in Younkyum/appcanto-mcp covers the public client configuration and documentation. Maker self-submission."
     }
   ]
 }
