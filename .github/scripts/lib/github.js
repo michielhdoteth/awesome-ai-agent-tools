@@ -74,22 +74,57 @@ async function paginate(path, { maxPages = 10, perPage = 100 } = {}) {
   return out;
 }
 
+const GRAPHQL_ATTEMPTS = 5;
+
+/**
+ * Run a GraphQL query, retrying transient failures (5xx/HTML responses from
+ * the edge, network errors) with backoff. A non-retryable error - HTTP 4xx or
+ * a GraphQL `errors` payload - fails immediately.
+ */
 async function graphql(query, variables = {}) {
-  const res = await fetch(`${API}/graphql`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${token()}`,
-      'Content-Type': 'application/json',
-      'User-Agent': 'awesome-ai-agent-tools-pr-automation',
-    },
-    body: JSON.stringify({ query, variables }),
-  });
-  const text = await res.text();
-  const data = JSON.parse(text || '{}');
-  if (!res.ok || data.errors) {
-    throw new Error(`GitHub GraphQL failed: ${JSON.stringify(data.errors || data).slice(0, 400)}`);
+  let lastError;
+  for (let attempt = 1; attempt <= GRAPHQL_ATTEMPTS; attempt += 1) {
+    let res;
+    let text;
+    try {
+      res = await fetch(`${API}/graphql`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token()}`,
+          'Content-Type': 'application/json',
+          'User-Agent': 'awesome-ai-agent-tools-pr-automation',
+        },
+        body: JSON.stringify({ query, variables }),
+      });
+      text = await res.text();
+    } catch (e) {
+      lastError = e;
+      if (attempt < GRAPHQL_ATTEMPTS) {
+        await sleep(2000 * attempt);
+        continue;
+      }
+      throw e;
+    }
+
+    let data;
+    try {
+      data = JSON.parse(text || '{}');
+    } catch {
+      data = null;
+    }
+
+    if (data && res.status < 500) {
+      if (!res.ok || data.errors) {
+        throw new Error(`GitHub GraphQL failed: ${JSON.stringify(data.errors || data).slice(0, 400)}`);
+      }
+      return data.data;
+    }
+
+    // 5xx or a non-JSON body (an HTML error page from the edge): transient.
+    lastError = new Error(`GitHub GraphQL failed: HTTP ${res.status} ${String(text || '').replace(/\s+/g, ' ').slice(0, 120)}`);
+    if (attempt < GRAPHQL_ATTEMPTS) await sleep(2000 * attempt);
   }
-  return data.data;
+  throw lastError;
 }
 
 /** Fetch a text file via the Contents API at a specific ref. */
