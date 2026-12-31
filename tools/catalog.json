@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalTools": 137,
+  "lastUpdated": "2026-12-28",
+  "totalTools": 138,
   "categories": [
     {
       "name": "Code Analysis",
@@ -28,7 +28,7 @@
     },
     {
       "name": "AI Coding CLIs",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Agent Memory",
@@ -1539,6 +1539,21 @@
       "stars": 0,
       "crossPlatform": true,
       "install": "Set the OpenAI-compatible base URL to https://imixai.xyz/v1 and use a MixAI API key and a model ID from https://imixai.xyz/pricing"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "AI Coding CLIs",
+      "description": "Open-source (Apache-2.0) team and community chat workspace connecting local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with zero model markup.",
+      "url": "https://github.com/alookai/alook",
+      "stars": 1703,
+      "crossPlatform": true,
+      "install": "npm i -g @alook/cli",
+      "website": "https://alook.ai",
+      "source": "github",
+      "sourceType": "official",
+      "license": "Apache-2.0",
+      "notes": "Open-source (Apache-2.0) team and community IM workspace with cross-platform desktop (macOS, Windows, Linux), iOS/Android, and web apps. Connects local Claude Code, Codex, OpenCode, Cursor, Antigravity, Grok, Pi, Copilot, and Qoder agents via @alook/daemon with zero token markup and local privacy filters."
     }
   ]
 }
