@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalServers": 404,
+  "lastUpdated": "2026-12-27",
+  "totalServers": 405,
   "categories": [
     {
       "name": "Official Reference",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 47
+      "count": 48
     },
     {
       "name": "Data Engineering",
@@ -8554,6 +8554,31 @@
         "remote"
       ],
       "notes": "The license applies to the local connector. The hosted server requires OAuth. Generation uses APIMaster balance."
+    },
+    {
+      "id": "geo-seo-mcp",
+      "name": "geo-seo-mcp",
+      "category": "Marketing",
+      "github": "https://github.com/R7lab/geo-seo-mcp",
+      "stars": 0,
+      "description": "Zero-API-key Python stdlib MCP server for AI search GEO/AEO audits, RFC 9309 AI crawler robots.txt checks, llms.txt compliance grading, and ready-to-deploy schema/robots/llms.txt patch generation.",
+      "install": "docker run -i --rm ghcr.io/r7lab/geo-seo-mcp:1.0.0",
+      "license": "MIT",
+      "verified": false,
+      "source": "github-repo",
+      "sourceType": "community",
+      "website": "https://r7ai.xyz/geo",
+      "tags": [
+        "seo",
+        "geo",
+        "aeo",
+        "llms-txt",
+        "robots-txt",
+        "python",
+        "read-only",
+        "no-api-key"
+      ],
+      "notes": "Pure Python >=3.10 stdlib with zero runtime pip dependencies. Supports stdio and Streamable HTTP (MCP 2025-03-26) with SSRF/DNS-rebinding IP pinning."
     }
   ]
 }
