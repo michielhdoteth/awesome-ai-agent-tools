@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '../..');
-const CATALOGS = ['skills', 'mcps', 'loops', 'subagents', 'hooks', 'plugins', 'prompts', 'tools', 'mods'];
+const CATALOGS = ['skills', 'mcps', 'loops', 'agents', 'hooks', 'plugins', 'prompts', 'tools', 'mods'];
 const SLUG_RE = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 const GH_URL_RE = /github\.com\/([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)/;
 

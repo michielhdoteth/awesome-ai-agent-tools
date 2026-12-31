@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2026-11-28",
-  "totalSkills": 124,
+  "lastUpdated": "2026-12-28",
+  "totalSkills": 135,
   "categories": [
     {
       "name": "Development",
-      "count": 36
+      "count": 38
     },
     {
       "name": "Productivity",
@@ -16,11 +16,11 @@
     },
     {
       "name": "Content",
-      "count": 13
+      "count": 16
     },
     {
       "name": "Design",
-      "count": 14
+      "count": 16
     },
     {
       "name": "Testing",
@@ -28,15 +28,15 @@
     },
     {
       "name": "DevOps",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Marketing",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Data",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Security",
@@ -107,6 +107,12 @@
       "name": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "stars": 5716,
+      "skillCount": 1
+    },
+    {
+      "name": "Chrixtia/open-mograph",
+      "url": "https://github.com/Chrixtia/open-mograph",
+      "stars": 78,
       "skillCount": 1
     }
   ],
@@ -1897,6 +1903,23 @@
       ]
     },
     {
+      "id": "depot-skills",
+      "name": "Depot Skills",
+      "source": "depot/skills",
+      "category": "DevOps",
+      "description": "Four skills for building Docker images, running GitHub Actions jobs, and debugging CI on Depot. Requires a Depot account.",
+      "install": "npx skills add depot/skills",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "docker",
+        "github-actions",
+        "ci-cd",
+        "container-builds"
+      ]
+    },
+    {
       "id": "computefirst",
       "name": "ComputeFirst",
       "source": "321zz321/computefirst-skill",
@@ -2330,6 +2353,174 @@
         "tree-sitter",
         "ast",
         "indexing"
+      ]
+    },
+    {
+      "id": "magic-hour-skills",
+      "name": "Magic Hour AI Media Skills",
+      "source": "magichourhq/skills",
+      "category": "Content",
+      "description": "Official collection of 22 AI video, image, and audio generation skills for coding agents using the Magic Hour MCP server or API (requires a Magic Hour API key/account).",
+      "install": "npx skills add magichourhq/skills",
+      "license": "MIT",
+      "tags": [
+        "video",
+        "image-generation",
+        "audio",
+        "media",
+        "mcp"
+      ]
+    },
+    {
+      "id": "scrapingrabbit",
+      "name": "ScrapingRabbit",
+      "source": "scrapingrabbit/scrapingrabbit-skills",
+      "category": "Data",
+      "description": "Fetch YouTube, TikTok, Instagram, Amazon, Google Search and Maps data as JSON through the ScrapingRabbit API.",
+      "install": "npx skills add scrapingrabbit/scrapingrabbit-skills",
+      "license": "MIT",
+      "tags": [
+        "scraping",
+        "youtube",
+        "social-media",
+        "ecommerce",
+        "serp"
+      ]
+    },
+    {
+      "id": "humanpen-skill",
+      "name": "HumanPen",
+      "source": "humanpen/humanpen-skill",
+      "category": "Content",
+      "description": "Rewrites .docx/.pptx documents natively in their original language (35 languages, incl. Arabic), whole file or selected/flagged passages, keeping formatting, tables, citations and formulas; HumanPen account and credits required.",
+      "install": "npx skills add humanpen/humanpen-skill",
+      "license": "Apache-2.0",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "documents",
+        "docx",
+        "pptx",
+        "writing",
+        "rewriting",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "youtube-transcript",
+      "name": "YouTube Transcript",
+      "source": "Plainprobe/plainprobe-skills",
+      "category": "Data",
+      "description": "Fetches YouTube transcripts for videos, playlists, channels or searches as text, timestamped segments or RAG-ready chunks via a paid Apify Actor.",
+      "install": "npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript",
+      "license": "MIT",
+      "tags": [
+        "youtube",
+        "transcripts",
+        "rag",
+        "apify",
+        "video"
+      ]
+    },
+    {
+      "id": "firstsales",
+      "name": "FirstSales",
+      "source": "firstsalesio/firstsales-skills",
+      "category": "Marketing",
+      "description": "Runs FirstSales cold email work through its CLI: campaign results, contacts, reply inbox and lead signals, with each write shown as a dry run first.",
+      "install": "npx skills add firstsalesio/firstsales-skills",
+      "license": "MIT",
+      "tags": [
+        "cold-email",
+        "sales",
+        "outreach",
+        "cli",
+        "lead-generation"
+      ]
+    },
+    {
+      "id": "mova-ui",
+      "name": "Mova UI",
+      "source": "Undertone0809/mova-ui",
+      "category": "Design",
+      "description": "Agent skill (skills/mova-ui/SKILL.md) and offline source-copy CLI for 220+ MIT-licensed interactive React motion components and View Transitions effects.",
+      "install": "npx skills add Undertone0809/mova-ui",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "react",
+        "ui",
+        "motion",
+        "components",
+        "design"
+      ]
+    },
+    {
+      "id": "open-mograph",
+      "name": "open-mograph",
+      "source": "Chrixtia/open-mograph",
+      "category": "Content",
+      "description": "Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas.",
+      "install": "npx skills add Chrixtia/open-mograph",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video"
+      ]
+    },
+    {
+      "id": "spiral",
+      "name": "Spiral",
+      "source": "krautdawg/spiral-self-improvement-loops",
+      "category": "Development",
+      "description": "Ranks the self-improvement loops worth building in a code repo, or says none is.",
+      "install": "npx skills add krautdawg/spiral-self-improvement-loops",
+      "license": "MIT",
+      "tags": [
+        "self-improvement",
+        "feedback-loops",
+        "evals",
+        "code-analysis"
+      ]
+    },
+    {
+      "id": "dopedesign",
+      "name": "dopedesign",
+      "source": "cheesesocrates/dopedesign",
+      "category": "Design",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with notes for 17 kinds of site and a Node script that picks layout, palette, type and motion.",
+      "install": "npx skills add cheesesocrates/dopedesign",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "web-design",
+        "landing-page",
+        "frontend",
+        "motion",
+        "design"
+      ]
+    },
+    {
+      "id": "jarbird-cost-guard",
+      "name": "Jarbird Cost Guard",
+      "source": "elevenyellow/openrouter-vs-jarbird-live",
+      "category": "Development",
+      "description": "Read-only agent skill that compares live OpenRouter list prices with Jarbird relay prices, including cache-aware break-even and Zero Data Retention checks, using public GET endpoints only.",
+      "install": "npx skills add elevenyellow/openrouter-vs-jarbird-live --skill jarbird-cost-guard",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "cost",
+        "openrouter",
+        "llm-routing",
+        "pricing"
       ]
     }
   ]

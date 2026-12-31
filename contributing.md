@@ -39,7 +39,7 @@ This repo uses a catalog-first workflow so counts stay consistent:
 | **Skills** | `skills/catalog.json` | External SKILL.md repos with install commands |
 | **MCP Servers** | `mcps/catalog.json` | MCP servers with GitHub links and install commands |
 | **Agent Loops** | `loops/catalog.json` | Workflow patterns with source attribution |
-| **Subagents** | `subagents/catalog.json` | Agent frameworks, SDKs, collections |
+| **Agents** | `agents/catalog.json` | Agent frameworks, SDKs, collections |
 | **Hooks** | `hooks/catalog.json` | Claude Code hooks for automation, security, quality |
 | **Plugins** | `plugins/catalog.json` | Extensions for AI coding agents |
 | **Prompts** | `prompts/catalog.json` | Curated prompt collections and libraries |
@@ -100,7 +100,7 @@ Per-catalog link fields:
 | skills | `source` | `"owner/repo"` |
 | mcps | `github` | `"https://github.com/owner/repo"` |
 | loops | `sourceRepo`, `source`, `author` | `"owner/repo"`, URL, author name |
-| subagents | *(none - stars/tags/license)* | |
+| agents | *(none - stars/tags/license)* | |
 | hooks | `source`, `sourceType` | `"github"`, `"official"` / `"community"` / `"registry"` |
 | plugins | `websiteUrl`, `installCommand` | URL + platform install command |
 | prompts | `source` | `"owner/repo"` |
@@ -161,7 +161,7 @@ Starred the project? If you find this list useful, you may star it or mention it
 1. **Ask for the project URL** if not provided
 2. **Inspect the project** - verify its README, source, license, compatibility, and installation method; do not run its code
 3. **Fetch metadata** - name, description, stars, topics, and canonical source
-4. **Choose the correct catalog** - skills, mcps, loops, subagents, hooks, plugins, prompts, tools, or mods
+4. **Choose the correct catalog** - skills, mcps, loops, agents, hooks, plugins, prompts, tools, or mods
 5. **Check for duplicates** and use the existing schema
 6. **Make only the catalog change requested** unless the contributor asks for more
 7. **Show the diff and validation results**. Never stage/commit, push, create a PR, or change GitHub settings without explicit user instruction.
@@ -197,7 +197,7 @@ Read the existing catalog to understand the format:
 cat skills/catalog.json | jq '.skills[0]'  # See example entry
 cat mcps/catalog.json | jq '.servers[0]'
 cat loops/catalog.json | jq '.loops[0]'
-cat subagents/catalog.json | jq '.subagents[0]'
+cat agents/catalog.json | jq '.agents[0]'
 cat plugins/catalog.json | jq '.plugins[0]'
 cat hooks/catalog.json | jq '.hooks[0]'
 cat mods/catalog.json | jq '.mods[0]'

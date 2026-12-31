@@ -33,7 +33,7 @@ const CATALOGS = [
   { folder: 'skills',    key: 'skills',    totalKey: 'totalSkills' },
   { folder: 'mcps',      key: 'servers',   totalKey: 'totalServers' },
   { folder: 'loops',     key: 'loops',     totalKey: 'totalLoops' },
-  { folder: 'subagents', key: 'subagents', totalKey: 'totalSubagents' },
+  { folder: 'agents', key: 'agents', totalKey: 'totalAgents' },
   { folder: 'hooks',     key: 'hooks',     totalKey: 'totalHooks', metadataWrapper: 'metadata' },
   { folder: 'plugins',   key: 'plugins',   totalKey: 'totalPlugins' },
   { folder: 'prompts',   key: 'prompts',   totalKey: 'totalPrompts' },
@@ -44,8 +44,8 @@ const CATALOGS = [
 const REQUIRED_FIELDS = ['id', 'description'];
 const NAME_FIELDS = ['name', 'title'];
 
-const ALLOWED_CATALOG_PATH = /^(skills|mcps|loops|subagents|hooks|plugins|prompts|tools|mods)\/catalog\.json$/;
-const ALLOWED_README_PATH = /^(readme\.md|(skills|mcps|loops|subagents|hooks|plugins|prompts|tools|mods)\/README\.md)$/;
+const ALLOWED_CATALOG_PATH = /^(skills|mcps|loops|agents|hooks|plugins|prompts|tools|mods)\/catalog\.json$/;
+const ALLOWED_README_PATH = /^(readme\.md|(skills|mcps|loops|agents|hooks|plugins|prompts|tools|mods)\/README\.md)$/;
 const ALLOWED_DOC_PATH = /^(contributing\.md|AGENTS\.md|SKILL\.md)$/;
 
 /** Catalog definition for a folder, or undefined. */

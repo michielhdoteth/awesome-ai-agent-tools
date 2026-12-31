@@ -1,10 +1,10 @@
 {
-  "name": "Subagents Catalog",
+  "name": "Agents Catalog",
   "version": "2026.08",
   "description": "Curated index of subagent definitions, agent harnesses, and platform-specific subagent formats",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalSubagents": 32,
+  "totalAgents": 32,
   "categories": [
     {
       "name": "Subagent Collection",
@@ -129,7 +129,7 @@
       "stars": 425
     }
   ],
-  "subagents": [
+  "agents": [
     {
       "id": "awesome-claude-code-subagents",
       "name": "awesome-claude-code-subagents",
