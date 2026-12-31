@@ -2,11 +2,15 @@
   "version": "2026.11",
   "description": "Curated Claude Code mods that customize the Claude Code experience",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalMods": 1,
+  "lastUpdated": "2026-12-31",
+  "totalMods": 2,
   "categories": [
     {
       "name": "Security",
+      "count": 1
+    },
+    {
+      "name": "Productivity",
       "count": 1
     }
   ],
@@ -26,6 +30,22 @@
         "function-hooks",
         "nextjs",
         "vite"
+      ]
+    },
+    {
+      "id": "usage-band",
+      "name": "usage-band",
+      "source": "KhadeerBasha1232/claude-usage-mod",
+      "category": "Productivity",
+      "description": "Shows the 5-hour and weekly Claude plan limits above the prompt, with reset times, a run-out forecast, context fill and estimated session cost. Hooks run during each session to read local usage files; no network requests.",
+      "installCommand": "claude plugin marketplace add KhadeerBasha1232/claude-usage-mod && claude plugin install usage-band@claude-usage-mod",
+      "compatibility": "Tested on Claude Code 2.1.354; desktop app (Code tab) and terminal",
+      "license": "MIT",
+      "tags": [
+        "usage",
+        "rate-limits",
+        "context",
+        "cost"
       ]
     }
   ]
