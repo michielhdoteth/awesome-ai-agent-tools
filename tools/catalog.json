@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-28",
-  "totalTools": 141,
+  "lastUpdated": "2026-12-26",
+  "totalTools": 142,
   "categories": [
     {
       "name": "Code Analysis",
@@ -60,7 +60,7 @@
     },
     {
       "name": "AI APIs",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Agent Security",
@@ -1594,6 +1594,17 @@
       "sourceType": "official",
       "license": "MIT",
       "notes": "Maker self-submission. Needs Node 22.12 or newer. Runs on macOS and Linux; on Windows the sandbox needs WSL2. No npm install scripts, no account, no telemetry. The audit command reads files and writes a local report; it asks before it starts MCP servers or a model. The test command runs your hooks in a sandbox. The eval command uses your own claude CLI and subscription."
+    },
+    {
+      "id": "9routerx",
+      "name": "9RouterX",
+      "category": "AI APIs",
+      "description": "Self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI, Anthropic, and Gemini translation.",
+      "url": "https://github.com/yanstd888/9routerx",
+      "stars": 418,
+      "crossPlatform": true,
+      "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
+      "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
     }
   ]
 }
