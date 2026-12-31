@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 356,
+  "lastUpdated": "2026-12-31",
+  "totalServers": 357,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Research & Data",
@@ -7469,6 +7469,30 @@
         "read-only"
       ],
       "notes": "Free Streamable HTTP endpoint with no account or API key. The MIT license covers only README.md, cursor.json, server.json and vscode.json in the public client repository."
+    },
+    {
+      "id": "appcanto",
+      "name": "Appcanto",
+      "category": "Finance",
+      "github": "https://github.com/Younkyum/appcanto-mcp",
+      "stars": 0,
+      "description": "Query unified mobile app revenue, downloads, and payouts across App Store Connect, Google Play, AdMob, AdSense, and GA4 through 21 tools (12 read-only Finance and 9 Admin).",
+      "install": "claude mcp add --transport http appcanto https://api.appcanto.com/mcp --header \"Authorization: Bearer act_YOUR_TOKEN\"",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://appcanto.com/en",
+      "tags": [
+        "app-store-connect",
+        "google-play",
+        "admob",
+        "adsense",
+        "ga4",
+        "remote"
+      ],
+      "notes": "Hosted Streamable HTTP MCP endpoint at https://api.appcanto.com/mcp using Personal Bearer token auth (act_...). Free ($0), Pro ($5.99/mo), and Max ($17.99/mo) USD plans. The MIT license in Younkyum/appcanto-mcp covers the public client configuration and documentation. Maker self-submission."
     }
   ]
 }
