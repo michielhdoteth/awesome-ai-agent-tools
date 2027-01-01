@@ -4,7 +4,7 @@
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
   "lastUpdated": "2026-12-30",
-  "totalSkills": 141,
+  "totalSkills": 142,
   "categories": [
     {
       "name": "Development",
@@ -40,7 +40,7 @@
     },
     {
       "name": "Security",
-      "count": 3
+      "count": 4
     }
   ],
   "sources": [
@@ -2624,6 +2624,24 @@
         "coding-agents",
         "claude-code",
         "codex"
+      ]
+    },
+    {
+      "id": "ward-audit",
+      "name": "ward-audit",
+      "source": "whereisdw/ward",
+      "category": "Security",
+      "description": "Read-only session log audit skills for Claude Code and OpenAI Codex. Audits local logs for secret-file access, masked secret leaks, destructive shell commands, and outbound network calls using the local ward CLI (zero telemetry or network calls).",
+      "install": "npx skills add whereisdw/ward",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "security",
+        "audit",
+        "claude-code",
+        "codex",
+        "secrets"
       ]
     }
   ]
