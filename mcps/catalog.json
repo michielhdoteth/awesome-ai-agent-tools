@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 411,
+  "totalServers": 412,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 32
+      "count": 33
     },
     {
       "name": "AI & Machine Learning",
@@ -8720,6 +8720,28 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "socketlist",
+      "name": "Socketlist",
+      "category": "Search",
+      "github": "https://github.com/socketlist/socketlist-mcp",
+      "website": "https://socketlist.com/mcp-server/",
+      "stars": 1,
+      "description": "Hosted MCP server to search MCP servers scored for security, maintenance and adoption, with score breakdowns and setup snippets.",
+      "install": "claude mcp add --transport http socketlist https://socketlist.com/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "mcp",
+        "search",
+        "discovery",
+        "registry",
+        "remote"
+      ]
     }
   ]
 }
