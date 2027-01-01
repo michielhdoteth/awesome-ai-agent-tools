@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 410,
+  "totalServers": 411,
   "categories": [
     {
       "name": "Official Reference",
@@ -48,7 +48,7 @@
     },
     {
       "name": "Monitoring",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Security",
@@ -8718,6 +8718,33 @@
         "streamable-http"
       ],
       "notes": "Remote Streamable HTTP MCP 2025-03-26 endpoint (15 annotated tools including 4 zero-signup read-only tools, 5 Agent Swarm prompts, 13 live chronovm:// resources) plus zero-dependency local stdio bridge. Registered on Official MCP Registry (io.github.apenugon/chronovm@0.4.0) and Glama Verified."
+    },
+    {
+      "id": "heartbell",
+      "name": "Heartbell",
+      "category": "Monitoring",
+      "github": "https://github.com/jarbaslabs/heartbell",
+      "stars": 0,
+      "description": "Hosted heartbeat (dead man's switch) monitoring for AI agents and cron jobs, plus timers, a webhook inbox and ask-a-human approvals. Remote MCP; the first heartbeat or timer call creates an anonymous account.",
+      "install": "claude mcp add --transport http heartbell https://heartbell.dev/mcp",
+      "remote": "streamable-http",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://heartbell.dev/?ref=awesome-ai-agent-tools",
+      "tags": [
+        "heartbeat",
+        "dead-mans-switch",
+        "cron",
+        "monitoring",
+        "timers",
+        "webhooks",
+        "human-in-the-loop",
+        "remote"
+      ],
+      "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
+      "lastUpdated": "2026-12-30"
     }
   ]
 }
