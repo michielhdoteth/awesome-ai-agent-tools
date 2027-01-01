@@ -496,7 +496,7 @@
       "id": "agent-qa",
       "name": "Agent QA",
       "category": "Browser Automation",
-      "github": "https://github.com/vostride/agent-qa",
+      "github": "https://github.com/vostride/vostride",
       "stars": 812,
       "description": "Natural-language web and mobile test execution with persistent test memory, self-healing flows, structured evidence, and failure triage",
       "install": "npx -y agent-qa mcp",
