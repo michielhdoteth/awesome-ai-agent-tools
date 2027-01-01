@@ -8693,6 +8693,29 @@
         "streamable-http"
       ],
       "notes": "Remote Streamable HTTP MCP 2025-03-26 endpoint (15 annotated tools including 4 zero-signup read-only tools, 5 Agent Swarm prompts, 13 live chronovm:// resources) plus zero-dependency local stdio bridge. Registered on Official MCP Registry (io.github.apenugon/chronovm@0.4.0) and Glama Verified."
+    },
+    {
+      "id": "mcp-desk",
+      "name": "MCP Desk",
+      "category": "DevOps",
+      "github": "https://github.com/mcpdesk/mcpdesk-connectors",
+      "stars": 0,
+      "description": "Run commands, edit files, manage processes and services, and view the screen on your own Windows, macOS, Linux and Android machines.",
+      "install": "claude mcp add --transport http mcpdesk https://mcp.mcpdesk.ai/oauth/mcp",
+      "license": "Proprietary hosted service and agent (MIT Claude plugin)",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://mcpdesk.ai/docs",
+      "tags": [
+        "remote-access",
+        "devops",
+        "desktop",
+        "command-line",
+        "remote"
+      ],
+      "notes": "Hosted endpoint with OAuth sign-in. Each computer also needs the MCP Desk agent, a closed-source program from mcpdesk.ai that connects outbound only. It starts with full access (commands and file writes); playbooks and readonly modes are available. Linking a computer needs approval on that computer, except that a newly installed service approves its first link by itself unless told not to. The agent updates itself from signed releases by default (mcpdeskagent update off stops that) and sends a heartbeat, but no usage analytics. Free for individuals, up to 5 computers through the gateway. The GitHub repository holds the Claude and Codex plugins, not the server source. Submitted by the developer."
     }
   ]
 }
