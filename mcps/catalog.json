@@ -8720,6 +8720,29 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "filefeed",
+      "name": "FileFeed",
+      "category": "Cloud Platforms",
+      "github": "https://github.com/filefeed/filefeed-mcp",
+      "stars": 0,
+      "description": "Create hosted SFTP logins for clients, read and share the files they send, and set up pipelines that turn recurring files into JSON.",
+      "install": "claude mcp add --transport http filefeed https://api.sftpsync.io/mcp",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://docs.filefeed.io/mcp-server/overview",
+      "tags": [
+        "sftp",
+        "file-transfer",
+        "file-sharing",
+        "webhooks",
+        "remote"
+      ],
+      "notes": "Hosted endpoint with OAuth sign-in; needs a FileFeed account, and the free plan is enough. 80 tools, some of them write or delete. The MIT license covers the stdio bridge in the public repository; the service behind it is proprietary. Submitted by the vendor."
     }
   ]
 }
