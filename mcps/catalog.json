@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 409,
+  "totalServers": 410,
   "categories": [
     {
       "name": "Official Reference",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Agent Orchestration",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Monitoring",
@@ -8669,6 +8669,30 @@
         "remote"
       ],
       "notes": "Hosted endpoint with OAuth or an API key in the x-api-key header. The same tools run locally with uvx socialscrape-mcp, which is what the MIT license covers; the API behind both is a paid service with 100 free credits at sign-up. Tools only read, except create_monitor, delete_monitor and send_monitor_event, which act on monitors in the user's own account. Submitted by the developer."
+    },
+    {
+      "id": "chronovm",
+      "name": "ChronoVM",
+      "category": "Agent Orchestration",
+      "github": "https://github.com/apenugon/chronovm",
+      "stars": 0,
+      "description": "Live Linux 6.12 KVM microVMs for parallel coding agent swarms: 2.75 ms 4-vCPU SMP RAM+disk forks, 50 ms 3-way Merkle merge, live zero-reboot CPU/RAM scaling, Tier-0 Wasm isolates, and $0/hr HITL freeze.",
+      "install": "claude mcp add --transport http chronovm https://chronovm.com/mcp",
+      "license": "Proprietary hosted service (MIT SDKs & MCP bridge)",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://chronovm.com/docs/mcp",
+      "tags": [
+        "agent-swarms",
+        "microvm",
+        "sandbox",
+        "kvm",
+        "wasm",
+        "remote",
+        "streamable-http"
+      ],
+      "notes": "Remote Streamable HTTP MCP 2025-03-26 endpoint (15 annotated tools including 4 zero-signup read-only tools, 5 Agent Swarm prompts, 13 live chronovm:// resources) plus zero-dependency local stdio bridge. Registered on Official MCP Registry (io.github.apenugon/chronovm@0.4.0) and Glama Verified."
     }
   ]
 }
