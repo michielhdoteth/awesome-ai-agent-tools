@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-12-25",
-  "totalPlugins": 72,
+  "lastUpdated": "2027-01-02",
+  "totalPlugins": 73,
   "categories": [
     {
       "name": "Claude Code",
@@ -48,6 +48,10 @@
     },
     {
       "name": "Antigravity",
+      "count": 1
+    },
+    {
+      "name": "DeepSeek Harness",
       "count": 1
     }
   ],
@@ -981,6 +985,22 @@
       "description": "Reusable multi-agent coding Team definition layer (prompts, collaboration policies, isolated parallel subagent contexts, and review gates) for OpenCode, Claude Code, Cursor, and DeepSeek Harness",
       "license": "MIT",
       "url": "https://github.com/CrewBeeLab/CrewBee"
+    },
+    {
+      "id": "dsh-explore",
+      "name": "DSH Explore",
+      "category": "DeepSeek Harness",
+      "platform": "DeepSeek Harness",
+      "stars": 80,
+      "description": "Search an online gallery from chat, try interactive projects in the sidebar and draft attributed prompts for supported remixes. New installs auto-update by default (configurable).",
+      "github": "https://github.com/beacon-ai-labs/dsh-explore",
+      "websiteUrl": "https://dshapp.ai/plugin?lang=en",
+      "installCommand": "dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore",
+      "license": "Proprietary",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2027-01-02",
+      "notes": "Requires a compatible DeepSeek Harness host and Node.js 22 or newer. No npm lifecycle scripts. Previews load from a separate host. With auto-update enabled, leaving Explore while Harness is running can trigger a full npm package update. Turn it off in the Explore menu."
     }
   ]
 }
