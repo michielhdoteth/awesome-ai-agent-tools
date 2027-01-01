@@ -8727,7 +8727,7 @@
       "category": "DevOps",
       "github": "https://github.com/mcpdesk/mcpdesk-connectors",
       "stars": 0,
-      "description": "Run commands, edit files, manage processes and services, and view the screen on your own Windows, macOS, Linux and Android machines.",
+      "description": "Run commands, edit files, manage processes and services, and view the screen on your own Windows, macOS and Linux machines.",
       "install": "claude mcp add --transport http mcpdesk https://mcp.mcpdesk.ai/oauth/mcp",
       "license": "Proprietary hosted service and agent (MIT Claude plugin)",
       "remote": "streamable-http",
@@ -8742,7 +8742,7 @@
         "command-line",
         "remote"
       ],
-      "notes": "Hosted endpoint with OAuth sign-in. Each computer also needs the MCP Desk agent, a closed-source program from mcpdesk.ai that connects outbound only. It starts with full access (commands and file writes); playbooks and readonly modes are available. Linking a computer needs approval on that computer, except that a newly installed service approves its first link by itself unless told not to. The agent updates itself from signed releases by default (mcpdeskagent update off stops that) and sends a heartbeat, but no usage analytics. Free for individuals, up to 5 computers through the gateway. The GitHub repository holds the Claude and Codex plugins, not the server source. Submitted by the developer."
+      "notes": "Hosted endpoint with OAuth sign-in. Each computer also needs the MCP Desk agent, a closed-source program from mcpdesk.ai that connects outbound only. It starts with full access (commands and file writes); playbooks and readonly modes are available. Linking a computer needs approval on that computer, except that a newly installed service approves its first link by itself unless told not to. The agent updates itself from signed releases by default (mcpdeskagent update off stops that) and sends a heartbeat, but no usage analytics. Free for individuals, up to 5 computers through the gateway. The GitHub repository holds the Claude and Codex plugins, not the server source. The agent also runs on Android, without service management; the screen there needs the Android app with that permission on. Submitted by the developer."
     }
   ]
 }
