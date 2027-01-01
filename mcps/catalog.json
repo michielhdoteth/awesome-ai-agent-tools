@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2026-12-27",
-  "totalServers": 411,
+  "totalServers": 413,
   "categories": [
     {
       "name": "Official Reference",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Browser Automation",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Databases",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Marketing",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Data Engineering",
@@ -7354,6 +7354,28 @@
       "notes": "Hosted Streamable HTTP endpoint at https://mcp.replynodes.com/mcp with OAuth or a ReplyNodes API key; the same MIT package runs locally over stdio. Free plan: 500 one-time credits, no card. Submitted by the ReplyNodes team."
     },
     {
+      "id": "black-label-browser",
+      "name": "Black Label Browser",
+      "category": "Browser Automation",
+      "github": "https://github.com/mthburnsbarber-web/black-label-plugins",
+      "stars": 0,
+      "description": "Runs web tasks in a hidden Chromium or WebKit on macOS, with its own profile, mouse and keyboard",
+      "install": "claude plugin marketplace add https://github.com/mthburnsbarber-web/black-label-plugins.git && claude plugin install black-label-browser@black-label-public",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/black-label-browser",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2027-01-01",
+      "tags": [
+        "browser",
+        "headless",
+        "macos",
+        "local"
+      ],
+      "notes": "macOS 13 or later. Needs Node.js, Playwright and Apple's Command Line Tools; the installer compiles a small helper on your Mac. Submitted by the maker."
+    },
+    {
       "id": "blenderapi",
       "name": "BlenderAPI",
       "category": "Design",
@@ -8647,6 +8669,29 @@
         "remote"
       ],
       "notes": "Needs a Warmr account; signs in with OAuth. The free plan covers 12 posts a month per network and includes the MCP server. Publishing a post or replying to a comment needs an explicit confirmation. The linked repository holds two skills and the plugin settings, not the server code. Published on the Official MCP Registry as ch.pt-pro/warmr. Submitted by the team that makes Warmr."
+    },
+    {
+      "id": "business-site-audit",
+      "name": "Business Site Audit",
+      "category": "Marketing",
+      "github": "https://github.com/mthburnsbarber-web/black-label-plugins",
+      "stars": 0,
+      "description": "Checks a public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding",
+      "install": "claude mcp add --transport http business-site-audit https://audit-mcp.blacklabelbots.com/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2027-01-01",
+      "tags": [
+        "seo",
+        "website-audit",
+        "remote",
+        "read-only"
+      ],
+      "notes": "Hosted, read-only, no account or key. Published on the Official MCP Registry as io.github.mthburnsbarber-web/business-site-audit. Submitted by the maker."
     },
     {
       "id": "socialscrape",
