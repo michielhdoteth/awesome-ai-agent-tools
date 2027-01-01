@@ -8720,6 +8720,16 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "veselo-ai",
+      "name": "Veselo AI",
+      "category": "AI & Machine Learning",
+      "github": "https://github.com/KOLAYDER69/veselo-ai",
+      "stars": 0,
+      "description": "Remote Streamable HTTP MCP server with OAuth 2.1 (PKCE + DCR) exposing 13 multimodal AI tools (video, image, TTS, music, STT, reranking, and 304 live LLMs across 40 providers) plus MIT SDKs and CLI configs.",
+      "install": "claude mcp add --transport http veselo https://veselo.ai/mcp",
+      "license": "MIT"
     }
   ]
 }
