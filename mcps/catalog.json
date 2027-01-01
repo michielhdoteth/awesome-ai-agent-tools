@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 411,
+  "lastUpdated": "2027-01-01",
+  "totalServers": 412,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Marketing",
@@ -8720,6 +8720,34 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "fieldgrid",
+      "name": "FieldGrid",
+      "category": "Research & Data",
+      "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
+      "stars": 0,
+      "description": "Key-free remote Streamable HTTP MCP server with 20 read-only web data tools (Google Ads Transparency, Apple App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky) and native Skills over MCP.",
+      "install": "claude mcp add --transport http fieldgrid https://fg-api.viewcourier.com/mcp",
+      "remote": "streamable-http",
+      "license": "MIT",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://fieldgrid-mcp.pages.dev",
+      "tags": [
+        "web-data",
+        "scraping",
+        "app-store",
+        "shopify",
+        "google-ads",
+        "jobs",
+        "mcp-skills",
+        "remote",
+        "streamable-http"
+      ],
+      "notes": "Hosted Streamable HTTP MCP at https://fg-api.viewcourier.com/mcp (free 15 calls/day per IP, no account or API key; optional $9 Credit Pack or $19/mo Pro key via Bearer header or ?api_key=). Registered on Official MCP Registry (io.github.fieldgridapi/fieldgrid-mcp@0.1.8) and Glama Verified.",
+      "lastUpdated": "2027-01-01"
     }
   ]
 }
