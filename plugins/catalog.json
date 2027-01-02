@@ -981,6 +981,23 @@
       "description": "Reusable multi-agent coding Team definition layer (prompts, collaboration policies, isolated parallel subagent contexts, and review gates) for OpenCode, Claude Code, Cursor, and DeepSeek Harness",
       "license": "MIT",
       "url": "https://github.com/CrewBeeLab/CrewBee"
+    },
+    {
+      "id": "fuelmyagent",
+      "name": "FuelMyAgent",
+      "category": "Cross-Tool",
+      "platform": "Cross-Tool",
+      "stars": 0,
+      "installs": null,
+      "description": "Twelve skills for live web data: parcel tracking, local business leads, competitor ads, product prices, property, licenses, jobs, travel fares, used cars and resale. Runs paid Apify scrapers through Apify's hosted MCP server.",
+      "websiteUrl": "https://fuelmyagent.com",
+      "installCommand": "claude plugin marketplace add FuelMyAgent/fuelmyagent\nclaude plugin install fuelmyagent@fuelmyagent",
+      "license": "MIT",
+      "github": "https://github.com/FuelMyAgent/fuelmyagent",
+      "source": "github",
+      "sourceType": "community",
+      "lastUpdated": "2026-12-29",
+      "notes": "Maker self-submission. Needs an Apify account (OAuth sign-in). The plugin is free; each scraper run is billed to the user's Apify account and pays the maker. The skills ask before runs estimated above USD 0.50 together. No hooks or install scripts."
     }
   ]
 }
