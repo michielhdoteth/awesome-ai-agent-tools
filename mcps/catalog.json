@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-12-27",
-  "totalServers": 411,
+  "lastUpdated": "2027-01-01",
+  "totalServers": 412,
   "categories": [
     {
       "name": "Official Reference",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 32
+      "count": 33
     },
     {
       "name": "AI & Machine Learning",
@@ -839,6 +839,27 @@
         "privacy",
         "web"
       ]
+    },
+    {
+      "id": "thejobsapi",
+      "name": "The Jobs API",
+      "category": "Search",
+      "github": "https://github.com/thejobsapi/mcp-server",
+      "stars": 0,
+      "description": "Search job postings by title, city and work arrangement, with city autocomplete and country statistics.",
+      "install": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thejobsapi.com/docs/mcp",
+      "tags": [
+        "job-search",
+        "careers",
+        "employment",
+        "stdio"
+      ],
+      "notes": "The daily US sample includes 500 postings without credentials. Full search, job details and country statistics require THEJOBSAPI_KEY and use the account allowance."
     },
     {
       "id": "tavily",
