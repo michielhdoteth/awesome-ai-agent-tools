@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2027-01-01",
-  "totalSkills": 142,
+  "lastUpdated": "2027-01-02",
+  "totalSkills": 143,
   "categories": [
     {
       "name": "Development",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Testing",
-      "count": 6
+      "count": 7
     },
     {
       "name": "DevOps",
@@ -2642,6 +2642,26 @@
         "mcp"
       ],
       "website": "https://apimaster.ai/mcp/setup"
+    },
+    {
+      "id": "readme-replay",
+      "name": "Readme Replay",
+      "source": "jsksjosk199-lang/readme-replay",
+      "sourceType": "official",
+      "category": "Testing",
+      "description": "Run a reviewed README command at two Git commits and check its output even when both exit 0.",
+      "install": "npx skills add jsksjosk199-lang/readme-replay --skill readme-replay",
+      "license": "MIT",
+      "verified": false,
+      "local": false,
+      "tags": [
+        "testing",
+        "documentation",
+        "readme",
+        "git"
+      ],
+      "githubUrl": "https://github.com/jsksjosk199-lang/readme-replay",
+      "stars": 1
     }
   ]
 }
