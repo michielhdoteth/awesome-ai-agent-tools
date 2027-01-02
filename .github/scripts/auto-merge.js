@@ -35,6 +35,7 @@ query($owner: String!, $name: String!, $number: Int!) {
       number
       isDraft
       mergeable
+      headRefOid
       mergeStateStatus
       reviewDecision
       autoMergeRequest { mergeMethod enabledAt }
@@ -204,12 +205,19 @@ async function decide(owner, name, number, state = { mergedOne: false }) {
     // "clean status" means the PR can merge right now, so GitHub will not
     // queue it. Merge it directly, one per sweep: the next merge would make
     // every remaining PR behind base until sync-branches runs again.
-    if (/clean status/i.test(e.message)) {
+    // "unstable status" can also mean ready; recheck for a clean, eligible head.
+    if (/clean status|unstable status/i.test(e.message)) {
+      const latestData = await graphql(QUERY, { owner, name, number });
+      const latest = latestData.repository && latestData.repository.pullRequest;
+      if (!latest || !latest.headRefOid || latest.mergeStateStatus !== 'CLEAN' || !evaluate(latest).eligible) {
+        console.log(`PR #${number}: not clean after auto-merge rejection; next run`);
+        return;
+      }
       if (state.mergedOne) {
         console.log(`PR #${number}: already mergeable, but one direct merge happened this sweep; next run`);
         return;
       }
-      await graphql(MERGE, { input: { pullRequestId: pr.id, mergeMethod: 'SQUASH' } });
+      await graphql(MERGE, { input: { pullRequestId: latest.id, mergeMethod: 'SQUASH', expectedHeadOid: latest.headRefOid } });
       state.mergedOne = true;
       console.log(`PR #${number}: already mergeable; merged directly (squash)`);
       return;
