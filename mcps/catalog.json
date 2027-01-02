@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Marketing",
@@ -8786,6 +8786,30 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "tianji-ziwei",
+      "name": "Tianji Ziwei",
+      "category": "Research & Data",
+      "github": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+      "stars": 6,
+      "description": "Free, zero-auth remote Streamable HTTP MCP server for deterministic Chinese lunar-solar calendar math (including 1986-1991 China DST), Zi Wei Dou Shu 12-palace birth charts, 2027 annual transits, and I Ching 64-hexagram casting.",
+      "install": "claude mcp add --transport http tianji-ziwei https://tianji-ziwei-a26.pages.dev/mcp",
+      "license": "MIT",
+      "verified": false,
+      "website": "https://tianji-ziwei-a26.pages.dev/?lang=en",
+      "remote": "streamable-http",
+      "source": "github",
+      "sourceType": "official",
+      "lastUpdated": "2027-01-01",
+      "tags": [
+        "calendar",
+        "chinese-astrology",
+        "ziwei-doushu",
+        "i-ching",
+        "remote"
+      ],
+      "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
     }
   ]
 }
