@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalTools": 142,
+  "lastUpdated": "2027-01-02",
+  "totalTools": 143,
   "categories": [
     {
       "name": "Code Analysis",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Agent Training & Eval",
-      "count": 11
+      "count": 12
     },
     {
       "name": "AI APIs",
@@ -1605,6 +1605,20 @@
       "crossPlatform": true,
       "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
       "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
+    },
+    {
+      "id": "patchtrial",
+      "name": "PatchTrial",
+      "category": "Agent Training & Eval",
+      "description": "Alpha Python CLI that compares the same checks before and after a coding-agent instruction change, reporting regressions and missing evidence.",
+      "url": "https://github.com/tamurtariq/patchtrial",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "python -m pip install --no-deps https://github.com/tamurtariq/patchtrial/releases/download/v0.1.0a1/patchtrial-0.1.0a1-py3-none-any.whl",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "community",
+      "notes": "Alpha 0.1.0a1, Python 3.11+, zero runtime dependencies. The demo runs offline with no model credentials. Optional live runs call a configured coding-agent client and can be billable."
     }
   ]
 }
