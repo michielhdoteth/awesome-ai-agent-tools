@@ -8765,6 +8765,28 @@
         "remote"
       ],
       "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
+    },
+    {
+      "id": "plugmcp-directory",
+      "name": "PlugMCP directory",
+      "category": "Search",
+      "github": "https://github.com/plugmcp-ai/plugmcp-mcp",
+      "website": "https://plugmcp.ai",
+      "stars": 2,
+      "description": "Search MCP servers and agent skills, compare them, and get install configs for your client.",
+      "install": "claude mcp add --transport http plugmcp https://plugmcp.ai/mcp-server",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "tags": [
+        "mcp",
+        "directory",
+        "search",
+        "agent-skills",
+        "remote"
+      ]
     }
   ]
 }
