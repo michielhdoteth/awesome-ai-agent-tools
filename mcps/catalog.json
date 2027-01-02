@@ -8741,6 +8741,29 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mcp-desk",
+      "name": "MCP Desk",
+      "category": "DevOps",
+      "github": "https://github.com/mcpdesk/mcpdesk-connectors",
+      "stars": 0,
+      "description": "Run commands, edit files, manage processes and services, and view the screen on your own Windows, macOS and Linux machines.",
+      "install": "claude mcp add --transport http mcpdesk https://mcp.mcpdesk.ai/oauth/mcp",
+      "license": "Proprietary hosted service and agent (MIT Claude plugin)",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "website": "https://mcpdesk.ai/docs",
+      "tags": [
+        "remote-access",
+        "devops",
+        "desktop",
+        "command-line",
+        "remote"
+      ],
+      "notes": "Hosted endpoint with OAuth sign-in. Each computer also needs the MCP Desk agent, a closed-source program from mcpdesk.ai that connects outbound only. It starts with full access (commands and file writes); playbooks and readonly modes are available. Linking a computer needs approval on that computer, except that a newly installed service approves its first link by itself unless told not to. The agent updates itself from signed releases by default (mcpdeskagent update off stops that) and sends a heartbeat, but no usage analytics. Free for individuals, up to 5 computers through the gateway. The GitHub repository holds the Claude and Codex plugins, not the server source. The agent also runs on Android, without service management; the screen there needs the Android app with that permission on. Submitted by the developer."
     }
   ]
 }
