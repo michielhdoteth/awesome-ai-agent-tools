@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalTools": 142,
+  "lastUpdated": "2027-01-01",
+  "totalTools": 143,
   "categories": [
     {
       "name": "Code Analysis",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Agent Security",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Media & Video",
@@ -1605,6 +1605,19 @@
       "crossPlatform": true,
       "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
       "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
+    },
+    {
+      "id": "guards-md",
+      "name": "GUARDS.md",
+      "category": "Agent Security",
+      "description": "Installs repository hooks that check coding agent tool calls against file access and approval rules.",
+      "url": "https://github.com/framerslab/guards.md",
+      "stars": 1,
+      "install": "npx guards-md@1.6.1 init --hooks",
+      "installCommand": "npx guards-md@1.6.1 init --hooks",
+      "source": "github",
+      "sourceType": "official",
+      "notes": "Apache-2.0. The setup command writes project settings and installs local hooks. Approve the hook in Codex using /hooks. Run npx guards-md@1.6.1 uninstall to remove managed hooks."
     }
   ]
 }
