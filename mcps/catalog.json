@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "lastUpdated": "2027-01-02",
+  "totalServers": 414,
   "categories": [
     {
       "name": "Official Reference",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Security",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Design",
@@ -8765,6 +8765,29 @@
         "remote"
       ],
       "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
+    },
+    {
+      "id": "remmap",
+      "name": "RemMap",
+      "category": "Security",
+      "github": "https://github.com/remmapai/remmap",
+      "installCommand": "uvx remmap mcp",
+      "install": "uvx remmap mcp",
+      "description": "Local MCP server that audits AI agents, MCP configurations, and agent skills for security issues and identifies context and token optimization opportunities.",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://remmap.com",
+      "tags": [
+        "security",
+        "optimization",
+        "mcp",
+        "ai-agents",
+        "static-analysis"
+      ],
+      "notes": "Local stdio server; requires uv. Local audits need no account or API key.",
+      "lastUpdated": "2027-01-02"
     }
   ]
 }
