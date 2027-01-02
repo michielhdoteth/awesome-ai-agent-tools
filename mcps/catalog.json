@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "totalServers": 414,
   "categories": [
     {
       "name": "Official Reference",
@@ -1934,7 +1934,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -8765,6 +8765,24 @@
         "remote"
       ],
       "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
+    },
+    {
+      "id": "crawlapi",
+      "name": "crawlapi MCP",
+      "category": "Browser Automation",
+      "github": "https://github.com/crawlapi-dev/crawl",
+      "stars": 2,
+      "description": "Web scraping API, Rust CLI, and hosted OAuth 2.1 MCP server turning public web pages, JS sites, PDFs, Office docs, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema",
+      "install": "npx crawlapi mcp",
+      "license": "MIT OR Apache-2.0",
+      "verified": false,
+      "tags": [
+        "scraping",
+        "crawling",
+        "javascript",
+        "markdown",
+        "json-schema"
+      ]
     }
   ]
 }
