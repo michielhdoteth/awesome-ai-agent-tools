@@ -2,12 +2,12 @@
 
 Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 
-**70** entries across **11** categories.
+**72** entries across **11** categories.
 
 ## Categories
 
 - **Claude Code** (23)
-- **OpenCode** (10)
+- **OpenCode** (12)
 - **Cross-Tool** (10)
 - **VS Code AI** (6)
 - **Cursor** (5)
@@ -18,7 +18,7 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 - **Hermes Agent** (1)
 - **Antigravity** (1)
 
-## All 70 plugins
+## All 72 plugins
 
 | Name                              | Category     | Description                                                                                                                                                                                                                                                                          | Source                                                                                                                      | Badges                                                                                                                                                                                                                                                     |
 | --------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -92,6 +92,8 @@ Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms
 | Rush for Claude Code              | Claude Code  | Hands a task to an agent on Rush's hosted cloud through a remote MCP server and brings back a pull request, review, report or files; six skills, including fix-a-bug and review-a-pr.                                                                                                | [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp)                                                                 | ![Stars](https://img.shields.io/github/stars/phnx-labs/rush-mcp?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/phnx-labs/rush-mcp?style=flat)                                                                 |
 | Agent Roundtable                  | Codex        | Read-only multidisciplinary decision-review plugin with 20 workflow skills, separately installable native role definitions, and offline roster/report controls.                                                                                                                      | [amirrezaardebili/agent-roundtable](https://github.com/amirrezaardebili/agent-roundtable)                                   | ![Stars](https://img.shields.io/github/stars/amirrezaardebili/agent-roundtable?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/amirrezaardebili/agent-roundtable?style=flat)                                   |
 | Mario Radar                       | Claude Code  | Tells the agent about breaches and flaws in the online services and packages a project uses, checks each alert against the code, and fixes it when asked. Includes an MCP server and a skill.                                                                                        | [SimplibotAI/mario-plugin](https://github.com/SimplibotAI/mario-plugin)                                                     | ![Stars](https://img.shields.io/github/stars/SimplibotAI/mario-plugin?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/SimplibotAI/mario-plugin?style=flat)                                                     |
+| FewerOC                           | OpenCode     | OpenCode V2 plugin that deterministically trims redundant old tool output before each model request and keeps digest-verified recovery handles for handle-bearing omissions; free proprietary freeware (not open source).                                                            | [RUBRIC2013/FewerOC](https://github.com/RUBRIC2013/FewerOC)                                                                 | ![Stars](https://img.shields.io/github/stars/RUBRIC2013/FewerOC?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/RUBRIC2013/FewerOC?style=flat)                                                                 |
+| CrewBee                           | OpenCode     | Reusable multi-agent coding Team definition layer (prompts, collaboration policies, isolated parallel subagent contexts, and review gates) for OpenCode, Claude Code, Cursor, and DeepSeek Harness                                                                                   | [CrewBeeLab/CrewBee](https://github.com/CrewBeeLab/CrewBee)                                                                 | ![Stars](https://img.shields.io/github/stars/CrewBeeLab/CrewBee?style=flat&label=Stars&color=gold) ![Last Commit](https://img.shields.io/github/last-commit/CrewBeeLab/CrewBee?style=flat)                                                                 |
 
 ---
 
