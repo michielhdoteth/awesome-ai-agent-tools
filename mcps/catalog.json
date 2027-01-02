@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "lastUpdated": "2027-01-02",
+  "totalServers": 414,
   "categories": [
     {
       "name": "Official Reference",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Travel",
-      "count": 2
+      "count": 3
     }
   ],
   "sources": [
@@ -8765,6 +8765,30 @@
         "remote"
       ],
       "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
+    },
+    {
+      "id": "shelf-travel",
+      "name": "Shelf Travel",
+      "category": "Travel",
+      "github": "https://github.com/CYSCYS14/seoulshelf-mcp",
+      "stars": 0,
+      "description": "Read-only hosted MCP server for day-by-day trip plans in Korea and 21 other countries, with estimated costs, travel times, duty-free rules and booking links. No account or API key; 7 tools.",
+      "install": "claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all",
+      "license": "MIT",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://tripshelf.pages.dev/connect/",
+      "tags": [
+        "travel",
+        "itinerary",
+        "korea",
+        "duty-free",
+        "remote"
+      ],
+      "notes": "No authentication. All seven tools are read-only: seoulshelf_search_courses, seoulshelf_get_course_detail, tripshelf_search_courses, tripshelf_get_course_detail, get_duty_free_rules, get_booking_links and build_itinerary_link. Some booking links are affiliate links and are flagged with affiliate: true in the tool output. Docs: https://tripshelf.pages.dev/connect/. Submitted by the maintainer.",
+      "lastUpdated": "2027-01-02"
     }
   ]
 }
