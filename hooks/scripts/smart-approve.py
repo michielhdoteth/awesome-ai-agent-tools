@@ -299,7 +299,7 @@ def _skip_shell_value(cmd, i):
     paren_depth = 0
     while i < len(cmd):
         ch = cmd[i]
-        if ch == '$' and i + 1 < len(cmd) and command[i + 1] == '(':
+        if ch == '$' and i + 1 < len(cmd) and cmd[i + 1] == '(':
             paren_depth += 1
             i += 2
             continue
