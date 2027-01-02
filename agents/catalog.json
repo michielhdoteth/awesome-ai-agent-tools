@@ -4,7 +4,7 @@
   "description": "Curated index of subagent definitions, agent harnesses, and platform-specific subagent formats",
   "license": "MIT",
   "lastUpdated": "2026-11-02",
-  "totalAgents": 32,
+  "totalAgents": 33,
   "categories": [
     {
       "name": "Subagent Collection",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Agent Harness",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Official SDK",
@@ -628,6 +628,22 @@
         "python"
       ],
       "github": "https://github.com/dhyabi2/openai-agents-nano-x402"
+    },
+    {
+      "id": "next-vibe",
+      "name": "next-vibe",
+      "category": "Agent Harness",
+      "description": "Self-hosted TypeScript framework and chat app with its own agent loop that calls tools and starts background sub-agents. Runs signed-in Codex, Claude Code and Antigravity CLIs or an own model server. The postinstall script installs a global vibe command and writes project MCP config files.",
+      "stars": 20,
+      "license": "GPL-3.0",
+      "tags": [
+        "typescript",
+        "self-hosted",
+        "sub-agents",
+        "mcp",
+        "harness"
+      ],
+      "github": "https://github.com/techfreaque/next-vibe"
     }
   ]
 }
