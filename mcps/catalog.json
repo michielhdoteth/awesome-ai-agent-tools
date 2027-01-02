@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "totalServers": 413,
   "categories": [
     {
       "name": "Official Reference",
@@ -64,7 +64,7 @@
     },
     {
       "name": "Research & Data",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Marketing",
@@ -8741,6 +8741,16 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "medicare-npi-provider-data-mcp",
+      "name": "Medicare NPI & Provider Data MCP",
+      "category": "Research & Data",
+      "github": "https://github.com/npidatalab/medicare-npi-mcp",
+      "stars": 0,
+      "description": "Hosted remote MCP server for US public Medicare and NPI data: NPI lookup, billing-provider verification, 2020-2024 Medicare payment stats and ICD-10-CM/HCPCS code search; 5 read-only tools, OAuth 2.1 via MCPize.",
+      "install": "claude mcp add --transport http medicare-npi https://medicare-npi-mcp.mcpize.run/mcp",
+      "license": "Unknown"
     }
   ]
 }
