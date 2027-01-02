@@ -36,7 +36,7 @@
     },
     {
       "name": "Search",
-      "count": 32
+      "count": 33
     },
     {
       "name": "AI & Machine Learning",
@@ -839,6 +839,27 @@
         "privacy",
         "web"
       ]
+    },
+    {
+      "id": "thejobsapi",
+      "name": "The Jobs API",
+      "category": "Search",
+      "github": "https://github.com/thejobsapi/mcp-server",
+      "stars": 0,
+      "description": "Search job postings by title, city and work arrangement, with city autocomplete and country statistics.",
+      "install": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "license": "MIT",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://thejobsapi.com/docs/mcp",
+      "tags": [
+        "job-search",
+        "careers",
+        "employment",
+        "stdio"
+      ],
+      "notes": "The daily US sample includes 500 postings without credentials. Full search, job details and country statistics require THEJOBSAPI_KEY and use the account allowance."
     },
     {
       "id": "tavily",
@@ -1913,7 +1934,7 @@
       "category": "Blockchain",
       "github": "https://github.com/vbkotecha/agentservices-api",
       "stars": 0,
-      "description": "Paid data APIs for AI agents — crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
+      "description": "Paid data APIs for AI agents \u2014 crypto prices, DeFi yields, on-chain analytics, whale tracking, market intelligence via x402 nanopayments",
       "install": "Remote endpoint: https://agentservices.to/mcp",
       "license": "MIT",
       "verified": true,
@@ -8722,32 +8743,28 @@
       "lastUpdated": "2026-12-30"
     },
     {
-      "id": "fieldgrid",
-      "name": "FieldGrid",
+      "id": "tianji-ziwei",
+      "name": "Tianji Ziwei",
       "category": "Research & Data",
-      "github": "https://github.com/fieldgridapi/fieldgrid-mcp",
-      "stars": 0,
-      "description": "Key-free remote Streamable HTTP MCP server with 20 read-only web data tools (Google Ads Transparency, Apple App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky) and native Skills over MCP.",
-      "install": "claude mcp add --transport http fieldgrid https://fg-api.viewcourier.com/mcp",
-      "remote": "streamable-http",
+      "github": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+      "stars": 6,
+      "description": "Free, zero-auth remote Streamable HTTP MCP server for deterministic Chinese lunar-solar calendar math (including 1986-1991 China DST), Zi Wei Dou Shu 12-palace birth charts, 2027 annual transits, and I Ching 64-hexagram casting.",
+      "install": "claude mcp add --transport http tianji-ziwei https://tianji-ziwei-a26.pages.dev/mcp",
       "license": "MIT",
       "verified": false,
-      "source": "official-docs",
+      "website": "https://tianji-ziwei-a26.pages.dev/?lang=en",
+      "remote": "streamable-http",
+      "source": "github",
       "sourceType": "official",
-      "website": "https://fieldgrid-mcp.pages.dev",
+      "lastUpdated": "2027-01-01",
       "tags": [
-        "web-data",
-        "scraping",
-        "app-store",
-        "shopify",
-        "google-ads",
-        "jobs",
-        "mcp-skills",
-        "remote",
-        "streamable-http"
+        "calendar",
+        "chinese-astrology",
+        "ziwei-doushu",
+        "i-ching",
+        "remote"
       ],
-      "notes": "Hosted Streamable HTTP MCP at https://fg-api.viewcourier.com/mcp (free 15 calls/day per IP, no account or API key; optional $9 Credit Pack or $19/mo Pro key via Bearer header or ?api_key=). Registered on Official MCP Registry (io.github.fieldgridapi/fieldgrid-mcp@0.1.8) and Glama Verified.",
-      "lastUpdated": "2027-01-01"
+      "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
     }
   ]
 }
