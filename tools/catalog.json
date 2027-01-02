@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalTools": 142,
+  "lastUpdated": "2026-12-31",
+  "totalTools": 143,
   "categories": [
     {
       "name": "Code Analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Agent Memory",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Formatting & Linting",
@@ -1605,6 +1605,21 @@
       "crossPlatform": true,
       "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
       "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
+    },
+    {
+      "id": "turncrate",
+      "name": "TurnCrate",
+      "category": "Agent Memory",
+      "description": "Search local Claude Code and Codex transcript backups by project and restore a single session.",
+      "url": "https://github.com/libi-dev/turncrate",
+      "stars": 1,
+      "crossPlatform": true,
+      "install": "go install github.com/libi-dev/turncrate@v0.2.0",
+      "license": "MIT",
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://libi-dev.github.io/turncrate/codex/",
+      "notes": "Maintainer submission. Go 1.25+ to build, or download a Windows, macOS or Linux binary. Reads recorded working directories and verifies every archived file before showing matches. Backups are unencrypted. Restoring a JSONL file does not reopen it in the app."
     }
   ]
 }
