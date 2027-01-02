@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "totalServers": 414,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Research & Data",
@@ -8765,6 +8765,30 @@
         "remote"
       ],
       "notes": "Zero-auth, read-only hosted Streamable HTTP endpoint backed by a deterministic TypeScript calendar engine (<200ms, no LLM math hallucinations). Published on the Official MCP Registry as io.github.xuejinwei97/tianji-ziwei-skill. Submitted by the author."
+    },
+    {
+      "id": "deductiondiff",
+      "name": "DeductionDiff",
+      "category": "Finance",
+      "url": "https://deductiondiff.com/mcp",
+      "website": "https://deductiondiff.com/mcp-server/?ref=awesome-ai-agent-tools",
+      "stars": 0,
+      "description": "Look up retailer deduction and chargeback codes (Walmart, Target, UNFI, KeHE, Kroger, Macy's and 5 more): what the code means, the dispute window when sourced, and where to dispute, with sources.",
+      "install": "claude mcp add --transport http deductiondiff https://deductiondiff.com/mcp",
+      "license": "Proprietary hosted service",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "official-docs",
+      "sourceType": "official",
+      "tags": [
+        "deductions",
+        "chargebacks",
+        "accounts-receivable",
+        "cpg",
+        "retail",
+        "remote"
+      ],
+      "notes": "Free read-only Streamable HTTP endpoint, no account or API key. Tools: lookup_deduction_code, search_deductions, list_retailers. 972 codes across 11 retailers as of 2026-12-31. Official MCP Registry id com.deductiondiff/deductiondiff. By Factota. Informational only, not affiliated with any retailer. Submitted by the developer."
     }
   ]
 }
