@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "lastUpdated": "2027-01-02",
+  "totalServers": 413,
   "categories": [
     {
       "name": "Official Reference",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Finance",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Research & Data",
@@ -1605,6 +1605,29 @@
         "products",
         "orders"
       ]
+    },
+    {
+      "id": "agent-storefront",
+      "name": "Agent Storefront",
+      "category": "Finance",
+      "github": "https://github.com/roamloop/agent-storefront",
+      "stars": 0,
+      "description": "Local stdio MCP server and bilingual offline studio for exact SKU pricing, variant stock checks, UCP/ACP previews, and merchant checkout links with zero third-party Python runtime dependencies.",
+      "install": "uvx agent-storefront==1.0.0 mcp --source demo",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://roamloop.github.io/storefront/",
+      "lastUpdated": "2027-01-02",
+      "tags": [
+        "ecommerce",
+        "shopify",
+        "ucp",
+        "acp",
+        "stdio"
+      ],
+      "notes": "Runs in a local demo sandbox by default with no real orders or payments. Pass an authorized storefront URL with `mount` to inspect a live store catalog."
     },
     {
       "id": "voidpay",
