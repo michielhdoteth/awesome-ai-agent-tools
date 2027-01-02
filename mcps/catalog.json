@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "totalServers": 414,
   "categories": [
     {
       "name": "Official Reference",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Design",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Finance",
@@ -7808,6 +7808,24 @@
         "stdio"
       ],
       "notes": "Requires Node.js 24+ and a PORTKEY_API_KEY. Maintainer self-submission."
+    },
+    {
+      "id": "genplenty",
+      "name": "GenPlenty",
+      "category": "Design",
+      "github": "https://github.com/CreativeValue/genplenty-mcp",
+      "website": "https://genplenty.com/",
+      "stars": 0,
+      "description": "Hosted MCP server for image and video generation. Find models, preview credit costs, submit paid jobs and retrieve outputs over Streamable HTTP with OAuth.",
+      "install": "claude mcp add --transport http --client-id genplenty-claude genplenty https://genplenty.com/api/mcp",
+      "license": "Proprietary hosted service",
+      "verified": false,
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "remote",
+        "oauth"
+      ]
     },
     {
       "id": "veida-ai",
