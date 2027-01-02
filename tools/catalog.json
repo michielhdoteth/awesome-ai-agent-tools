@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-12-26",
-  "totalTools": 142,
+  "lastUpdated": "2027-01-01",
+  "totalTools": 143,
   "categories": [
     {
       "name": "Code Analysis",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Git Utilities",
@@ -1605,6 +1605,19 @@
       "crossPlatform": true,
       "install": "Download single binary from GitHub Releases or run via Docker — docs https://9routerx.yanstd.dev/docs",
       "notes": "MIT licensed. Supports Claude Code, Codex, Cursor, Cline, and local Ollama/LM Studio backends."
+    },
+    {
+      "id": "agent-context-diff",
+      "name": "Agent Context Diff",
+      "category": "Code Analysis",
+      "description": "Compare Codex startup instructions across Git worktrees and flag missing overrides.",
+      "url": "https://github.com/shengtenghou4-star/agent-context-diff",
+      "stars": 0,
+      "install": "npm install -g https://github.com/shengtenghou4-star/agent-context-diff/releases/download/v0.8.0/agent-context-diff-0.8.0.tgz",
+      "installCommand": "npm install -g https://github.com/shengtenghou4-star/agent-context-diff/releases/download/v0.8.0/agent-context-diff-0.8.0.tgz",
+      "source": "github",
+      "sourceType": "github",
+      "notes": "Node.js 22+. Compare saved receipts offline. Live capture requires Git and Codex CLI with debug prompt-input."
     }
   ]
 }
