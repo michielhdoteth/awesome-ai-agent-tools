@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Reusable AI agent skills following the SKILL.md standard",
   "license": "MIT",
-  "lastUpdated": "2027-01-01",
-  "totalSkills": 142,
+  "lastUpdated": "2027-01-02",
+  "totalSkills": 143,
   "categories": [
     {
       "name": "Development",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Design",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Testing",
@@ -2642,6 +2642,24 @@
         "mcp"
       ],
       "website": "https://apimaster.ai/mcp/setup"
+    },
+    {
+      "id": "hospitality-lighting-spec",
+      "name": "Hospitality Lighting Spec",
+      "source": "shijie617/hospitality-lighting-spec-skill",
+      "category": "Design",
+      "description": "Estimate hotel fixture counts, chandelier clearances and crated freight volume offline.",
+      "install": "npx skills add shijie617/hospitality-lighting-spec-skill --skill hospitality-lighting-spec",
+      "license": "MIT",
+      "stars": 0,
+      "verified": false,
+      "local": false,
+      "tags": [
+        "lighting",
+        "hospitality",
+        "interior-design"
+      ],
+      "website": "https://github.com/shijie617/hospitality-lighting-spec-skill"
     }
   ]
 }
