@@ -4,7 +4,7 @@
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
   "lastUpdated": "2027-01-01",
-  "totalServers": 412,
+  "totalServers": 413,
   "categories": [
     {
       "name": "Official Reference",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developer Tools",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Browser Automation",
@@ -8741,6 +8741,25 @@
       ],
       "notes": "Streamable HTTP with no API key or signup. Tools: heartbell_heartbeat, heartbell_checks, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_claim. OAuth 2.1 variant at https://heartbell.dev/mcp/oauth. Ping URLs are Healthchecks.io-compatible. The MIT license covers the docs, agent skill, GitHub Action and examples in the public repository.",
       "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "prdmanager",
+      "name": "prdmanager",
+      "category": "Developer Tools",
+      "github": "https://github.com/centurionhq/prdmanager",
+      "stars": 3,
+      "description": "Self-hosted product graph from business case to commit, so coding agents build knowing why a task exists. Claude Code plugin with an MCP server.",
+      "install": "claude plugin marketplace add <your-server>/plugins/centurion.git && claude plugin install centurion@centurion",
+      "license": "Apache-2.0",
+      "verified": false,
+      "source": "github",
+      "tags": [
+        "sdlc",
+        "work-orders",
+        "self-hosted",
+        "claude-code"
+      ],
+      "notes": "Needs your own prdmanager server. The plugin runs a local Node MCP proxy and two PreToolUse hooks: on Bash calls it requires a Refs: trailer in commit messages, and before completing a work order it checks the commit."
     }
   ]
 }
