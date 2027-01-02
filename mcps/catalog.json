@@ -8747,7 +8747,6 @@
       "name": "Medicare NPI & Provider Data MCP",
       "category": "Research & Data",
       "github": "https://github.com/npidatalab/medicare-npi-mcp",
-      "website": "https://medicare-npi-mcp-hub.pages.dev/",
       "stars": 0,
       "description": "Hosted remote MCP server for US public Medicare and NPI data: NPI lookup, billing-provider verification, 2020-2024 Medicare payment stats and ICD-10-CM/HCPCS code search; 5 read-only tools, OAuth 2.1 via MCPize.",
       "install": "claude mcp add --transport http medicare-npi https://medicare-npi-mcp.mcpize.run/mcp",
